@@ -91,8 +91,10 @@ Partial dates are handled honestly: a `2025` record is treated as a range (Jan 1
 | `pbs` | Psychological & Brain Sciences |
 | `biology` | Biology (neuroscience-related) |
 | `devbio` | Developmental Biology (neuroscience-related) |
+| `ese` | Electrical & Systems Engineering (neuroscience-related) |
+| `genetics` | Genetics (neuroscience-related) |
 
-`biology` means neuroscience-related work led from Biology. The site filter shows `Biology (neuroscience-related)`. `devbio` is used only for neuroscience-related work led from Developmental Biology (tools, methods, instruments, software, datasets or assays with neuroscience application); the site filter shows `Developmental Biology (neuroscience-related)`. `pbs` is Psychological & Brain Sciences.
+`biology` means neuroscience-related work led from Biology. The site filter shows `Biology (neuroscience-related)`. `devbio` is used only for neuroscience-related work led from Developmental Biology (tools, methods, instruments, software, datasets or assays with neuroscience application); the site filter shows `Developmental Biology (neuroscience-related)`. `ese` is used only for neuroscience-related work led from Electrical & Systems Engineering (tools, methods, instruments, software, datasets or assays with neuroscience application); the site filter shows `Electrical & Systems Engineering (neuroscience-related)`. `genetics` is used only for neuroscience-related work led from Genetics (tools, methods, instruments, software, datasets or assays with neuroscience application); the site filter shows `Genetics (neuroscience-related)`. `pbs` is Psychological & Brain Sciences.
 
 **Keep `lead_don_status` in step with `don`.**
 

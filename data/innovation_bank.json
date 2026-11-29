@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-11-22",
+  "generated": "2026-11-29",
   "scope": "DoN pilot",
   "extensible_scopes": [
     "DoN",
@@ -124,7 +124,7 @@
       "first_public_date": "2026-02-17",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -232,7 +232,7 @@
       "first_public_date": "2025-04-15",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ]
@@ -353,7 +353,7 @@
       "first_public_date": "2026-09-06",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ],
@@ -463,7 +463,7 @@
       "first_public_date": "2025-05-03",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ],
@@ -608,7 +608,7 @@
       "first_public_date": "2024-12-13",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -629,6 +629,7 @@
       "category": "software/analysis method",
       "domain": "software",
       "source_evidence": [
+        "https://doi.org/10.1038/s41467-026-79123-2",
         "https://doi.org/10.64898/2026.01.26.701583",
         "https://doi.org/10.5281/zenodo.22262736",
         "https://github.com/GoodhillLab/leaky-decoder"
@@ -636,7 +637,7 @@
       "problem_solved": "Common cross-validation mistakes inflate reported decoding",
       "technical_advantage": "Prevents inflated decoding accuracy from train/test leakage",
       "difference_from_prior": "Explicit leakage-aware pipeline and benchmarks",
-      "maturity": "Preprint (bioRxiv Jan 2026); public code (Zenodo, GitHub)",
+      "maturity": "Peer-reviewed (Nature Communications Nov 2026); preprint (bioRxiv Jan 2026; v2 Jun 2026); public code (Zenodo, GitHub)",
       "stage_code_estimate": "s3",
       "scientific_utility": {
         "novelty": 65,
@@ -654,7 +655,7 @@
         "score": 42
       },
       "confidence": "High",
-      "observations_validated": "Public record: Code public (Zenodo/GitHub 2026); paper status to confirm. Claims as stated in abstract/source.",
+      "observations_validated": "Public record: Code public (Zenodo/GitHub 2026); paper status to confirm. Claims as stated in abstract/source. Update 2026-11-29: published in Nature Communications (10.1038/s41467-026-79123-2, online 2026-11-25, CC BY 4.0); authors Wong, McCullough (ANU), Lu, Zhu, Goodhill (corresponding).",
       "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims.",
       "translational_pathway": "Open-source; community best-practice guidance",
       "recommended_resources": [
@@ -676,7 +677,7 @@
       "next_action": "Adopt the leakage-safe decoding checklist as a departmental analysis standard and training module.",
       "top10": true,
       "discovery_date": "2026-10-24",
-      "last_review_date": "2026-11-10",
+      "last_review_date": "2026-11-29",
       "reviewed_by": "Innovation Scout (automated pilot)",
       "human_confirmed": false,
       "scope": [
@@ -725,6 +726,11 @@
           "old": "Medium",
           "new": "High",
           "reason": "The preprint plus public code corroborate the claims"
+        },
+        {
+          "date": "2026-11-29",
+          "event": "updated: Nature Communications journal version added; publication_date set to 2026-11-25",
+          "by": "Innovation Scout (weekly run 2026-11-29)"
         }
       ],
       "lead_don_status": "core",
@@ -747,12 +753,12 @@
         "flags": [],
         "note": "Do not contact automatically. Respect the investigator's goals; open dissemination is a valid outcome."
       },
-      "publication_date": "2026-01-27",
+      "publication_date": "2026-11-25",
       "image_url": "images/don-2026-006.jpg",
       "first_public_date": "2026-01-27",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -863,7 +869,7 @@
       "first_public_date": "2026-05-23",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ]
@@ -986,7 +992,7 @@
       "first_public_date": "2025",
       "date_precision": "year",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ],
@@ -1111,7 +1117,7 @@
       "first_public_date": "2026-05-20",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "lead_department_id": "don",
       "participating_department_ids": [],
       "score_flags": [
@@ -1346,7 +1352,7 @@
       "first_public_date": "2026-08-31",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ],
@@ -1507,7 +1513,7 @@
       "first_public_date": "2026-10-12",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "lead_department_id": "don",
       "participating_department_ids": [],
       "score_flags": [
@@ -1627,7 +1633,7 @@
       "first_public_date": "2025-05-09",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -1727,7 +1733,7 @@
       "first_public_date": "2026-03-16",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ]
@@ -1847,7 +1853,7 @@
       "first_public_date": "2024-08-16",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -1980,7 +1986,7 @@
       "first_public_date": "2026-01-30",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -2077,7 +2083,7 @@
       "first_public_date": "2026-01-09",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ]
@@ -2176,7 +2182,7 @@
       "first_public_date": "2026-02-09",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ]
@@ -2284,7 +2290,7 @@
       "first_public_date": "2025",
       "date_precision": "year",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ]
@@ -2423,7 +2429,7 @@
       "first_public_date": "2025-10-01",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ],
@@ -2541,7 +2547,7 @@
       "first_public_date": "2024-12-28",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ]
@@ -2665,7 +2671,7 @@
       "first_public_date": "2026-09-24",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ],
@@ -2767,7 +2773,7 @@
       "first_public_date": "2026-07-27",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ]
@@ -2867,7 +2873,7 @@
       "first_public_date": "2024-12-24",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ]
@@ -2983,7 +2989,7 @@
       "first_public_date": "2025-07-16",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ],
@@ -3083,7 +3089,7 @@
       "first_public_date": "2026-02-24",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "biology",
         "don",
@@ -3215,7 +3221,7 @@
       "first_public_date": "2025-03-24",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ],
@@ -3326,7 +3332,7 @@
       "first_public_date": "2025-08-26",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ],
@@ -3438,7 +3444,7 @@
       "first_public_date": "2026-01",
       "date_precision": "month",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "anesthesiology",
         "don"
@@ -3540,7 +3546,7 @@
       "first_public_date": "2025-05-03",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ]
@@ -3656,7 +3662,7 @@
       "first_public_date": "2025-08-28",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ]
@@ -3796,7 +3802,7 @@
       "first_public_date": "2026-08-23",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -3889,7 +3895,7 @@
       "first_public_date": "2024-08-15",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -3997,7 +4003,7 @@
       "first_public_date": "2025-04-20",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ]
@@ -4095,7 +4101,7 @@
       "first_public_date": "2024-05-17",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "participating_department_ids": [
         "don"
       ]
@@ -4229,7 +4235,7 @@
       "first_public_date": "2024-03-03",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "lead_department_id": "don",
       "participating_department_ids": [],
       "investigator_brief": {
@@ -4334,7 +4340,7 @@
       "first_public_date": "2026-04-13",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -4454,7 +4460,7 @@
       "first_public_date": "2025-06-17",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -4560,7 +4566,7 @@
       "first_public_date": "2023-12-21",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -4648,7 +4654,7 @@
       "first_public_date": "2024-11-27",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -4663,7 +4669,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-10-27",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-10-27",
@@ -4817,7 +4823,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-10-27",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-10-27",
@@ -4980,7 +4986,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-10-27",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-10-27",
@@ -5134,7 +5140,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-10-27",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-10-27",
@@ -5254,7 +5260,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-01",
@@ -5386,7 +5392,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-01",
@@ -5527,7 +5533,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-01",
@@ -5663,7 +5669,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-01",
@@ -5787,7 +5793,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-01",
@@ -5894,7 +5900,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-01",
@@ -6018,7 +6024,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-01",
@@ -6143,7 +6149,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-02",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-02",
@@ -6249,7 +6255,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-02",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-02",
@@ -6367,7 +6373,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-02",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-02",
@@ -6481,7 +6487,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-08",
@@ -6634,7 +6640,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-08",
@@ -6744,7 +6750,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-08",
@@ -6887,7 +6893,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-08",
@@ -7007,7 +7013,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-08",
@@ -7139,7 +7145,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-10",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-10",
@@ -7234,7 +7240,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-10",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-10",
@@ -7334,7 +7340,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-10",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-10",
@@ -7451,7 +7457,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-15",
@@ -7557,7 +7563,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-15",
@@ -7649,7 +7655,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-15",
@@ -7757,7 +7763,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-15",
@@ -7852,7 +7858,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-15",
@@ -7961,7 +7967,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-15",
@@ -8067,7 +8073,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-15",
@@ -8160,7 +8166,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-15",
@@ -8258,7 +8264,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-15",
@@ -8350,7 +8356,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-15",
@@ -8441,7 +8447,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-22",
@@ -8567,7 +8573,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-22",
@@ -8685,7 +8691,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-22",
@@ -8788,7 +8794,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-22",
@@ -8899,12 +8905,17 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-22",
           "event": "created",
           "by": "Innovation Scout (weekly run 2026-11-22)"
+        },
+        {
+          "date": "2026-11-29",
+          "event": "lead_department_id set to ese after Matt approved registering Electrical & Systems Engineering (neuroscience-related)",
+          "actor": "Innovation Scout"
         }
       ],
       "recommended_resources": [],
@@ -8997,12 +9008,12 @@
       "lead_don_status": "external/co-author only",
       "lead_home_department": "Electrical & Systems Engineering",
       "lead_flags": [
-        "Electrical & Systems Engineering is not a registered department id; Anesthesiology (Palanca) participates",
         "no DoN author identified"
       ],
       "participating_department_ids": [
         "anesthesiology"
-      ]
+      ],
+      "lead_department_id": "ese"
     },
     {
       "discovery_date": "2026-11-22",
@@ -9015,7 +9026,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-22",
@@ -9125,7 +9136,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-22",
@@ -9230,7 +9241,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-22",
@@ -9335,7 +9346,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-22",
@@ -9443,7 +9454,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-22",
@@ -9553,7 +9564,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-22",
+      "last_checked_at": "2026-11-29",
       "history": [
         {
           "date": "2026-11-22",
@@ -9646,6 +9657,477 @@
         "psychiatry"
       ],
       "image_url": "images/don-2026-082.jpg"
+    },
+    {
+      "discovery_date": "2026-11-29",
+      "last_review_date": "2026-11-29",
+      "reviewed_by": "Innovation Scout (weekly run 2026-11-29)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "first_seen_at": "2026-11-29",
+      "last_checked_at": "2026-11-29",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-11-29)"
+        },
+        {
+          "date": "2026-11-29",
+          "event": "lead_department_id set to genetics after Matt approved registering Genetics (neuroscience-related)",
+          "actor": "Innovation Scout"
+        }
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "innovation_id": "DON-2026-083",
+      "name": "ISOMPRA massively parallel reporter assay separating transcriptional from RNA-stability effects of variants, including in vivo in brain cell types",
+      "description": "Inferred Stability Optimized Massively Parallel Reporter Assay (ISOMPRA) measures pre-spliced RNA as a readout of transcription rate and spliced RNA, corrected for transcription, as a readout of RNA stability, so the same library can separate transcriptional from post-transcriptional effects of enhancer and 3-prime-UTR variants. It was benchmarked on predicted enhancers and UTRs including autism patient mutations, and adapted for cell-type-specific in vivo use in mouse brain, including measurement of sex effects.",
+      "investigators": [
+        {
+          "name": "Joseph D. Dougherty",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Genetics; Psychiatry)",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": true
+        },
+        {
+          "name": "Anthony D. Fischer",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Genetics; Psychiatry)",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Dougherty lab (Departments of Genetics and Psychiatry, WashU School of Medicine)",
+      "category": "massively parallel reporter assay",
+      "domain": "research-tool",
+      "source_evidence": [
+        "https://doi.org/10.1038/s41592-026-03302-8"
+      ],
+      "problem_solved": "Classic MPRAs cannot tell whether a variant changes transcription or RNA stability, producing false positives and negatives in variant interpretation",
+      "technical_advantage": "Parallel pre-spliced and spliced RNA readouts from one library; benchmarked on enhancers and 3-prime UTRs with autism-linked variants; cell-type-specific in vivo version for brain",
+      "difference_from_prior": "Disambiguates transcriptional and post-transcriptional effects that standard MPRA and PTRE-seq-style designs conflate",
+      "maturity": "Peer-reviewed (Nature Methods Nov 2026)",
+      "first_public_date": "2026-11-24",
+      "date_precision": "day",
+      "publication_date": "2026-11-24",
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 70,
+        "usefulness": 70,
+        "reproducibility": 70,
+        "adoption": 60,
+        "score": 68,
+        "confidence": "Medium"
+      },
+      "commercial_potential": {
+        "novelty": 55,
+        "customer_need": 50,
+        "feasibility": 60,
+        "market": 45,
+        "scalability": 55,
+        "score": 52,
+        "confidence": "Low"
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public record: Nature Methods article online 2026-11-24 (Crossref; CC BY 4.0). All nine authors list the Departments of Genetics and Psychiatry, WashU School of Medicine; corresponding author Joseph D. Dougherty. No earlier preprint found (Europe PMC, OpenAlex). Figure illustrations in every main figure are credited to BioRender. Results as stated in the abstract.",
+      "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Lead taken as Genetics (Dougherty, Atlas department Genetics, not on the registry), so lead_department_id is omitted; Psychiatry participates through the joint appointments listed on the paper. No DoN core or affiliate author identified.",
+      "translational_pathway": "Research assay for functional interpretation of neurodevelopmental-disorder variants; possible core-facility or service offering (hypothesis)",
+      "next_action": "Check for public code and plasmid/library availability (Addgene) before outreach.",
+      "neurotech_hub_relevant": false,
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Genetics",
+      "lead_flags": [],
+      "participating_department_ids": [
+        "psychiatry"
+      ],
+      "lead_department_id": "genetics"
+    },
+    {
+      "discovery_date": "2026-11-29",
+      "last_review_date": "2026-11-29",
+      "reviewed_by": "Innovation Scout (weekly run 2026-11-29)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "first_seen_at": "2026-11-29",
+      "last_checked_at": "2026-11-29",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-11-29)"
+        }
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "innovation_id": "DON-2026-084",
+      "name": "DCEPrep automated DCE-MRI pipeline with integrated QC for multi-site blood-brain barrier permeability",
+      "description": "DCEPrep is a fully automated, Docker-packaged processing pipeline for dynamic contrast-enhanced MRI that performs bias-field correction, slice intensity normalization, arterial input function selection, brain segmentation, head-motion correction and pharmacokinetic modeling, with an integrated quality-control report. Applied to a four-site, two-vendor aging cohort (834 of 920 sessions processed), with ComBat harmonization, it reduced Ktrans variance within subjects and across the population and showed age and sex effects on blood-brain barrier permeability.",
+      "investigators": [
+        {
+          "name": "Samuel R. Barnes",
+          "affiliation": "Loma Linda University",
+          "don_role": "none (external)",
+          "authorship_role": "first/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Daniel A. Nation",
+          "affiliation": "University of Southern California",
+          "don_role": "none (external)",
+          "authorship_role": "senior author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Tammie L. S. Benzinger",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Radiology)",
+          "authorship_role": "co-author",
+          "atlas_verified": true
+        }
+      ],
+      "originating_lab": "Barnes lab (Radiology, Loma Linda University) and Nation lab (USC) with the Benzinger group (Mallinckrodt Institute of Radiology, WashU)",
+      "category": "MRI processing pipeline",
+      "domain": "software",
+      "source_evidence": [
+        "https://doi.org/10.1162/imag.a.1498"
+      ],
+      "problem_solved": "DCE-MRI blood-brain barrier measures vary across sites, vendors and processing choices, limiting multi-site biomarker validation",
+      "technical_advantage": "End-to-end automated processing with QC reports; Docker packaging for consistent versions; validated on a large multi-site, multi-vendor cohort with reduced Ktrans variance",
+      "difference_from_prior": "Standardized automated pipeline with integrated QC vs. site-specific manual DCE-MRI workflows",
+      "maturity": "Peer-reviewed (Imaging Neuroscience Nov 2026)",
+      "first_public_date": "2026-11-25",
+      "date_precision": "day",
+      "publication_date": "2026-11-25",
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 60,
+        "usefulness": 70,
+        "reproducibility": 65,
+        "adoption": 55,
+        "score": 63,
+        "confidence": "Medium"
+      },
+      "commercial_potential": {
+        "novelty": 50,
+        "customer_need": 60,
+        "feasibility": 65,
+        "market": 50,
+        "scalability": 60,
+        "score": 57,
+        "confidence": "Medium"
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public record: Imaging Neuroscience article 2026-11-25 (Crossref published-online and print 2026-11-25; CC BY 4.0). Corresponding author Samuel R. Barnes (Radiology, Loma Linda University); last author Daniel A. Nation (USC); WashU co-author Tammie L. S. Benzinger (Mallinckrodt Institute of Radiology; Knight ADRC). No earlier preprint found. Results as stated in the abstract.",
+      "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Lead external (Loma Linda University / USC); WashU Radiology participates. Public code location not confirmed from the abstract.",
+      "translational_pathway": "Open research pipeline for multi-site BBB imaging studies and trials (hypothesis)",
+      "next_action": "Confirm code/Docker availability; add a CC BY figure via browser.",
+      "neurotech_hub_relevant": false,
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "External (Loma Linda University / University of Southern California)",
+      "lead_flags": [
+        "lead external (Loma Linda University / USC); WashU Radiology co-author; no DoN core or affiliate author identified"
+      ],
+      "participating_department_ids": [
+        "radiology"
+      ]
+    },
+    {
+      "discovery_date": "2026-11-29",
+      "last_review_date": "2026-11-29",
+      "reviewed_by": "Innovation Scout (weekly run 2026-11-29)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "first_seen_at": "2026-11-29",
+      "last_checked_at": "2026-11-29",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-11-29)"
+        }
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "innovation_id": "DON-2026-085",
+      "name": "ZipAEr dual-compression convolutional autoencoder for segmentation-free analysis of subcellular spatial transcriptomics in brain tissue",
+      "description": "ZipAEr is a deep-learning autoencoder that compresses high-plex, subcellular-resolution spatial omics images along both the spatial and channel axes, avoiding the memory blow-up of standard convolutional autoencoders. On the CosMx human frontal cortex dataset (more than 6,000 genes) it cut memory needs by 195x to 1,649x while preserving biological information, and a classifier trained on its latent space identified MAPT-positive neurons with higher precision and specificity than one trained on raw data.",
+      "investigators": [
+        {
+          "name": "Habil Zare",
+          "affiliation": "Oncinfo Laboratory; Haba Businesses, LLC",
+          "don_role": "none (external)",
+          "authorship_role": "senior/co-corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Soroosh Solhjoo",
+          "affiliation": "Uniformed Services University (F. Edward Hebert School of Medicine)",
+          "don_role": "none (external)",
+          "authorship_role": "co-corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Shiva Kazempour",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurology)",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Miranda E. Orr",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurology)",
+          "authorship_role": "co-author",
+          "atlas_verified": true
+        }
+      ],
+      "originating_lab": "Oncinfo Laboratory (Zare) with the Orr lab (Neurology, WashU)",
+      "category": "spatial-omics deep-learning software",
+      "domain": "software",
+      "source_evidence": [
+        "https://doi.org/10.1186/s12859-026-06682-y",
+        "https://doi.org/10.21203/rs.3.rs-7541289/v1"
+      ],
+      "problem_solved": "Pixel-level deep learning on high-plex subcellular spatial transcriptomics exceeds available GPU memory, and cell segmentation in brain tissue is error-prone",
+      "technical_advantage": "Segmentation-free pixel-level analysis; 195x to 1,649x memory reduction; latent features improved precision and specificity for MAPT-positive neuron classification",
+      "difference_from_prior": "Compresses channel and spatial axes together vs. standard channel-expanding convolutional autoencoders",
+      "maturity": "Peer-reviewed (BMC Bioinformatics Nov 2026); preprint (Research Square Sep 2025)",
+      "first_public_date": "2025-09-17",
+      "date_precision": "day",
+      "publication_date": "2026-11-24",
+      "stage_code_estimate": "s2",
+      "scientific_utility": {
+        "novelty": 60,
+        "usefulness": 60,
+        "reproducibility": 60,
+        "adoption": 45,
+        "score": 56,
+        "confidence": "Medium"
+      },
+      "commercial_potential": {
+        "novelty": 50,
+        "customer_need": 50,
+        "feasibility": 60,
+        "market": 45,
+        "scalability": 55,
+        "score": 51,
+        "confidence": "Low"
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public record: BMC Bioinformatics article 2026-11-24 (Crossref; CC BY 4.0); Research Square preprint rs-7541289 v1 posted 2025-09-17 (Europe PMC; CC BY 4.0). Co-corresponding authors Soroosh Solhjoo and Habil Zare (external). WashU co-authors in Neurology: first author Shiva Kazempour, Miranda E. Orr and Megan S. Pater. Validated on the public CosMx human frontal cortex dataset. Results as stated in the abstract.",
+      "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Lead taken as external (corresponding authors outside WashU); WashU Neurology participates. Accuracy gain was small (69% vs 68%); precision and specificity gains are the main result.",
+      "translational_pathway": "Open analysis method for spatial transcriptomics in neurodegeneration research (hypothesis)",
+      "next_action": "Check for public code; watch for adoption on other spatial platforms.",
+      "neurotech_hub_relevant": false,
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "External (Oncinfo Laboratory / Uniformed Services University)",
+      "lead_flags": [
+        "lead external (corresponding authors outside WashU); WashU Neurology first author and co-authors; no DoN core or affiliate author identified"
+      ],
+      "participating_department_ids": [
+        "neurology"
+      ],
+      "image_url": "images/don-2026-085.jpg"
+    },
+    {
+      "discovery_date": "2026-11-29",
+      "last_review_date": "2026-11-29",
+      "reviewed_by": "Innovation Scout (weekly run 2026-11-29)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "first_seen_at": "2026-11-29",
+      "last_checked_at": "2026-11-29",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-11-29)"
+        }
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "innovation_id": "DON-2026-086",
+      "name": "HONCA integrated single-cell, chromatin and spatial multi-omic atlas of the human optic nerve",
+      "description": "The Human Optic Nerve Cell Atlas (HONCA) integrates snRNA-seq, snATAC-seq and Xenium spatial transcriptomics from about 2.1 million cells and 108 donors, defining 10 major cell classes and more than 60 populations with their regulatory elements, regulons and spatial gradients along the optic nerve, plus glial lineage trajectories, age-associated changes and glaucoma GWAS integration. The atlas is released through CELLxGENE, the Single Cell Portal, the Cell Annotation Platform and the HCA Data Portal, with reproducibility code on GitHub.",
+      "investigators": [
+        {
+          "name": "Rui Chen",
+          "affiliation": "University of California, Irvine",
+          "don_role": "none (external)",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "David H. Gutmann",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurology)",
+          "authorship_role": "co-author",
+          "atlas_verified": true
+        }
+      ],
+      "originating_lab": "Rui Chen lab (UC Irvine) with Human Cell Atlas eye network collaborators, including the Gutmann lab (Neurology, WashU)",
+      "category": "cell atlas/open dataset",
+      "domain": "research-tool",
+      "source_evidence": [
+        "https://doi.org/10.21203/rs.3.rs-11587599/v1",
+        "https://cellxgene.cziscience.com/collections/05e3d0fc-c9dd-4f14-9163-2b242b3bb5c2",
+        "https://github.com/RCHENLAB/HONCA_reproducibility"
+      ],
+      "problem_solved": "The human optic nerve, a CNS tract affected by glaucoma and neuroinflammatory disease, lacked a spatially resolved multi-omic cell reference",
+      "technical_advantage": "About 2.1 million cells from 108 donors across transcriptomic, chromatin and spatial modalities; public interactive portals and reproducibility code",
+      "difference_from_prior": "Spatially resolved, multi-omic and population-scale vs. earlier single-modality or retina-focused atlases",
+      "maturity": "Preprint (Research Square Nov 2026); data on CELLxGENE and HCA Data Portal",
+      "first_public_date": "2026-11-24",
+      "date_precision": "day",
+      "publication_date": "2026-11-24",
+      "stage_code_estimate": "s2",
+      "scientific_utility": {
+        "novelty": 70,
+        "usefulness": 65,
+        "reproducibility": 60,
+        "adoption": 55,
+        "score": 62,
+        "confidence": "Medium"
+      },
+      "commercial_potential": {
+        "novelty": 40,
+        "customer_need": 45,
+        "feasibility": 55,
+        "market": 35,
+        "scalability": 50,
+        "score": 44,
+        "confidence": "Low"
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public record: Research Square preprint rs-11587599 v1 posted 2026-11-24 (Crossref posted date; CC BY 4.0 licence statement on the preprint). Corresponding author Rui Chen (UC Irvine); 35 authors; WashU co-author David H. Gutmann (Neurology). Data availability lists CELLxGENE, Single Cell Portal, Cell Annotation Platform and HCA Data Portal; code at github.com/RCHENLAB/HONCA_reproducibility. A Cell Annotation Platform report titled \"Single cell atlas of the human optic nerve\" dated 2026-11-23 appears in OpenAlex but was not opened, so it is not used as the first public date. Results as stated in the abstract.",
+      "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Lead external (UC Irvine); WashU Neurology participates. Not yet peer reviewed.",
+      "translational_pathway": "Open reference atlas for glaucoma and optic neuropathy research (hypothesis)",
+      "next_action": "Watch for the journal version.",
+      "neurotech_hub_relevant": false,
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "External (University of California, Irvine)",
+      "lead_flags": [
+        "lead external (UC Irvine); WashU Neurology co-author (Gutmann); no DoN core or affiliate author identified"
+      ],
+      "participating_department_ids": [
+        "neurology"
+      ],
+      "image_url": "images/don-2026-086.jpg"
+    },
+    {
+      "discovery_date": "2026-11-29",
+      "last_review_date": "2026-11-29",
+      "reviewed_by": "Innovation Scout (weekly run 2026-11-29)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "first_seen_at": "2026-11-29",
+      "last_checked_at": "2026-11-29",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-11-29)"
+        }
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "innovation_id": "DON-2026-087",
+      "name": "MUSE-based Centiloid calibration for PiB and florbetapir amyloid PET quantification",
+      "description": "Centiloid transformations for multi-atlas segmentation (MUSE)-based amyloid PET quantification of [11C]PiB and [18F]florbetapir, with and without partial-volume correction, calibrated on the Klunk Centiloid reference and paired PiB/florbetapir datasets and evaluated in ADNI and the Knight ADRC. MUSE PiB SUVr matched reference values closely and cross-tracer correspondence was high; the work also quantifies scanner-associated variance (about a third of Centiloid variance in ADNI).",
+      "investigators": [
+        {
+          "name": "Ganesh B. Chand",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Radiology)",
+          "authorship_role": "senior author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Saba Ishrat",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (WashU; department not stated)",
+          "authorship_role": "first/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Christos A. Davatzikos",
+          "affiliation": "University of Pennsylvania",
+          "don_role": "none (external)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Chand NeuroAI Laboratory (Mallinckrodt Institute of Radiology, WashU)",
+      "category": "PET quantification method",
+      "domain": "diagnostic",
+      "source_evidence": [
+        "https://doi.org/10.64898/2026.11.23.26367751"
+      ],
+      "problem_solved": "Amyloid PET values differ by tracer and processing pipeline, limiting comparison across cohorts",
+      "technical_advantage": "Centiloid calibration for MUSE pipelines for two tracers, with and without partial-volume correction; tested in two independent cohorts with scanner-effect analysis",
+      "difference_from_prior": "Extends the Centiloid scale to MUSE-based processing and reports scanner-specific variance",
+      "maturity": "Preprint (medRxiv Nov 2026)",
+      "first_public_date": "2026-11-25",
+      "date_precision": "day",
+      "publication_date": "2026-11-25",
+      "stage_code_estimate": "s2",
+      "scientific_utility": {
+        "novelty": 55,
+        "usefulness": 65,
+        "reproducibility": 65,
+        "adoption": 55,
+        "score": 60,
+        "confidence": "Medium"
+      },
+      "commercial_potential": {
+        "novelty": 45,
+        "customer_need": 55,
+        "feasibility": 60,
+        "market": 50,
+        "scalability": 55,
+        "score": 53,
+        "confidence": "Low"
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public record: medRxiv preprint 10.64898/2026.11.23.26367751 posted 2026-11-25 (Crossref posted date; CC BY-NC-ND 4.0). Corresponding author Saba Ishrat (WashU); last author Ganesh B. Chand, Assistant Professor of Radiology, Mallinckrodt Institute of Radiology (MIR faculty page); co-authors at NIA, Penn, UBC, University of Missouri and University of Maryland. Chand is not on the Atlas roster. Results as stated in the abstract.",
+      "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Lead taken as Radiology (Chand, senior author, MIR faculty). Not yet peer reviewed.",
+      "translational_pathway": "Harmonized amyloid PET quantification for multi-cohort research and trials (hypothesis)",
+      "next_action": "Watch for the journal version; Atlas may want to add Ganesh Chand.",
+      "neurotech_hub_relevant": false,
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Radiology",
+      "lead_flags": [
+        "lead outside DoN (Radiology); no DoN core or affiliate author identified"
+      ],
+      "lead_department_id": "radiology",
+      "participating_department_ids": []
     }
   ],
   "changelog": [
@@ -9734,6 +10216,11 @@
       "date": "2026-11-22",
       "version": "1.3",
       "note": "Weekly run 2026-11-22 (window 2026-11-01..2026-11-22). New: DON-2026-072 OpenScientist open-source agentic AI co-scientist (lead neurology, Bateman; radiology and pathology participate; first public medRxiv 2026-03-18), 073 HCP tractography connectome pipelines, standard space and NMF white-matter decompositions (lead radiology, Glasser; don participates via Van Essen), 074 MDCC motion detection and correction for multi-echo GRE MRI (lead radiology, Yablonskiy; CC BY figure), 075 Relaxation Kurtosis Imaging white-matter phenotypes in AD (lead radiology; neurology participates), 076 soft sponge-pillar ambulatory EEG electrode (lead Electrical & Systems Engineering, not registered, omitted; anesthesiology participates), 077 plasma eMTBR-tau immunoassay (lead external, Banner; neurology participates), 078 BraTS-Reg glioma MRI registration benchmark (lead uncertain, omitted; radiology participates; first public arXiv 2021-12-13; CC BY figure), 079 rule-plus-LLM EEG report extraction pipeline (lead external, MGH; neurology participates; first public SSRN 2025-09), 080 MOG CAR T demyelination model (lead external, University of Chicago; radiology participates), 081 HypoAD hypothalamus atlas (lead uncertain, co-led with Buck Institute, omitted; don, radiology, neurology participate), 082 cross-species fast/slow decision paradigm and open data (lead external, Humboldt Berlin; don and psychiatry participate; first public bioRxiv 2024-08-22; CC BY figure). Updated: DON-2026-031 eLife Reviewed Preprint 2026-11-11 added (publication_date 2026-11-11; first_public_date unchanged). last_checked_at set to 2026-11-22 on all existing records. New records carry separate confidence inside scientific_utility and commercial_potential. No top10 changes. Unregistered departments seen: Electrical & Systems Engineering, Obstetrics & Gynecology, Genetics, Physical Therapy. lead_department_id counts now: anesthesiology=2, biology=4, bme=4, devbio=2, don=16, medicine=1, neurology=3, neurosurgery=2, ophthalmology=1, otolaryngology=1, pathology=1, psychiatry=3, radiology=8; omitted on 34."
+    },
+    {
+      "date": "2026-11-29",
+      "version": "1.3",
+      "note": "Weekly run 2026-11-29 (window 2026-11-08..2026-11-29). New: DON-2026-083 ISOMPRA MPRA separating transcription and RNA-stability effects, with in vivo brain use (lead Genetics, Dougherty, not registered, omitted; psychiatry participates), 084 DCEPrep automated DCE-MRI BBB pipeline (lead external, Loma Linda/USC; radiology participates), 085 ZipAEr spatial-omics autoencoder for brain tissue (lead external; neurology participates; first public Research Square 2025-09-17; CC BY figure), 086 HONCA human optic nerve multi-omic atlas (lead external, UC Irvine; neurology participates; CC BY figure), 087 MUSE Centiloid calibration for amyloid PET (lead radiology, Chand). Updated: DON-2026-006 Nature Communications journal version 2026-11-25 added (publication_date 2026-11-25; first_public_date unchanged). last_checked_at set to 2026-11-29 on all existing records. No top10 changes. Unregistered departments seen: Genetics, Biostatistics. lead_department_id counts now: anesthesiology=2, biology=4, bme=4, devbio=2, don=16, medicine=1, neurology=3, neurosurgery=2, ophthalmology=1, otolaryngology=1, pathology=1, psychiatry=3, radiology=9; omitted on 38. Registry: new department id ese = 'Electrical & Systems Engineering (neuroscience-related)', approved by Matt 2026-11-29; DON-2026-076 lead_department_id set to ese (lead_don_status stays external/co-author only). Registry: new department id genetics = 'Genetics (neuroscience-related)', approved by Matt 2026-11-29; DON-2026-083 lead_department_id set to genetics (lead_don_status stays external/co-author only)."
     }
   ]
 }
