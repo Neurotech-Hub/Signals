@@ -49,6 +49,8 @@ const DEPARTMENT_LABELS: Record<string, string> = {
   pbs: 'Psychological & Brain Sciences',
   biology: 'Biology (neuroscience-related)',
   devbio: 'Developmental Biology (neuroscience-related)',
+  ese: 'Electrical & Systems Engineering (neuroscience-related)',
+  genetics: 'Genetics (neuroscience-related)',
 };
 
 export function departmentLabel(id: string): string {
