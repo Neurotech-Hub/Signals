@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-11-29",
+  "generated": "2026-12-06",
   "scope": "DoN pilot",
   "extensible_scopes": [
     "DoN",
@@ -124,7 +124,7 @@
       "first_public_date": "2026-02-17",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -232,7 +232,7 @@
       "first_public_date": "2025-04-15",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ]
@@ -353,7 +353,7 @@
       "first_public_date": "2026-09-06",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ],
@@ -463,7 +463,7 @@
       "first_public_date": "2025-05-03",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ],
@@ -608,7 +608,7 @@
       "first_public_date": "2024-12-13",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -758,7 +758,7 @@
       "first_public_date": "2026-01-27",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -869,7 +869,7 @@
       "first_public_date": "2026-05-23",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ]
@@ -992,7 +992,7 @@
       "first_public_date": "2025",
       "date_precision": "year",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ],
@@ -1117,7 +1117,7 @@
       "first_public_date": "2026-05-20",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "lead_department_id": "don",
       "participating_department_ids": [],
       "score_flags": [
@@ -1352,7 +1352,7 @@
       "first_public_date": "2026-08-31",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ],
@@ -1513,7 +1513,7 @@
       "first_public_date": "2026-10-12",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "lead_department_id": "don",
       "participating_department_ids": [],
       "score_flags": [
@@ -1633,7 +1633,7 @@
       "first_public_date": "2025-05-09",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -1733,7 +1733,7 @@
       "first_public_date": "2026-03-16",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ]
@@ -1853,9 +1853,10 @@
       "first_public_date": "2024-08-16",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "lead_department_id": "don",
-      "participating_department_ids": []
+      "participating_department_ids": [],
+      "image_url": "images/don-2026-014.jpg"
     },
     {
       "innovation_id": "DON-2026-015",
@@ -1986,7 +1987,7 @@
       "first_public_date": "2026-01-30",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -2083,7 +2084,7 @@
       "first_public_date": "2026-01-09",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ]
@@ -2182,7 +2183,7 @@
       "first_public_date": "2026-02-09",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ]
@@ -2290,7 +2291,7 @@
       "first_public_date": "2025",
       "date_precision": "year",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ]
@@ -2429,7 +2430,7 @@
       "first_public_date": "2025-10-01",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ],
@@ -2547,7 +2548,7 @@
       "first_public_date": "2024-12-28",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ]
@@ -2671,7 +2672,7 @@
       "first_public_date": "2026-09-24",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ],
@@ -2773,7 +2774,7 @@
       "first_public_date": "2026-07-27",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ]
@@ -2873,7 +2874,7 @@
       "first_public_date": "2024-12-24",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ]
@@ -2989,7 +2990,7 @@
       "first_public_date": "2025-07-16",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ],
@@ -3089,7 +3090,7 @@
       "first_public_date": "2026-02-24",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "biology",
         "don",
@@ -3221,7 +3222,7 @@
       "first_public_date": "2025-03-24",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ],
@@ -3332,7 +3333,7 @@
       "first_public_date": "2025-08-26",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ],
@@ -3444,7 +3445,7 @@
       "first_public_date": "2026-01",
       "date_precision": "month",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "anesthesiology",
         "don"
@@ -3546,7 +3547,7 @@
       "first_public_date": "2025-05-03",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ]
@@ -3662,7 +3663,7 @@
       "first_public_date": "2025-08-28",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ]
@@ -3802,7 +3803,7 @@
       "first_public_date": "2026-08-23",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -3895,7 +3896,7 @@
       "first_public_date": "2024-08-15",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -4003,7 +4004,7 @@
       "first_public_date": "2025-04-20",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ]
@@ -4101,7 +4102,7 @@
       "first_public_date": "2024-05-17",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "participating_department_ids": [
         "don"
       ]
@@ -4235,7 +4236,7 @@
       "first_public_date": "2024-03-03",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "lead_department_id": "don",
       "participating_department_ids": [],
       "investigator_brief": {
@@ -4340,7 +4341,7 @@
       "first_public_date": "2026-04-13",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -4460,7 +4461,7 @@
       "first_public_date": "2025-06-17",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -4485,7 +4486,8 @@
       "domain": "software",
       "source_evidence": [
         "https://doi.org/10.7554/elife.101559",
-        "https://doi.org/10.1101/2023.12.20.572686"
+        "https://doi.org/10.1101/2023.12.20.572686",
+        "https://doi.org/10.7554/eLife.101559.3"
       ],
       "problem_solved": "FLIM comparisons are confounded by autofluorescence and photon counts",
       "technical_advantage": "Quantifies the conditions for valid cross-animal FLIM comparison",
@@ -4559,6 +4561,11 @@
           "date": "2026-10-24",
           "event": "created",
           "by": "Innovation Scout pilot v2 (core-led gap fill)"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "updated: eLife version-of-record DOI link added to sources",
+          "by": "Innovation Scout (weekly run 2026-12-06)"
         }
       ],
       "publication_date": "2025-08-20",
@@ -4566,7 +4573,7 @@
       "first_public_date": "2023-12-21",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -4654,7 +4661,7 @@
       "first_public_date": "2024-11-27",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -4669,7 +4676,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-10-27",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-10-27",
@@ -4823,7 +4830,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-10-27",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-10-27",
@@ -4986,7 +4993,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-10-27",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-10-27",
@@ -5140,7 +5147,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-10-27",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-10-27",
@@ -5260,7 +5267,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-01",
@@ -5392,7 +5399,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-01",
@@ -5533,7 +5540,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-01",
@@ -5669,7 +5676,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-01",
@@ -5793,7 +5800,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-01",
@@ -5887,7 +5894,8 @@
       "first_public_date": "2025-12-20",
       "date_precision": "day",
       "lead_department_id": "biology",
-      "participating_department_ids": []
+      "participating_department_ids": [],
+      "image_url": "images/don-2026-048.jpg"
     },
     {
       "discovery_date": "2026-11-01",
@@ -5900,12 +5908,17 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-01",
           "event": "created",
           "by": "Innovation Scout (Biology department pass 2026-11-01)"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "updated: eLife reviewed preprint and Zenodo dataset sources added; reproducibility 60 to 65 for public data and code",
+          "by": "Innovation Scout (weekly run 2026-12-06)"
         }
       ],
       "lead_flags": [
@@ -5950,19 +5963,21 @@
       "domain": "research-tool",
       "source_evidence": [
         "https://doi.org/10.64898/2026.06.28.735138",
-        "https://doi.org/10.64898/2026.09.03.749200"
+        "https://doi.org/10.64898/2026.09.03.749200",
+        "https://doi.org/10.7554/elife.112831",
+        "https://doi.org/10.5281/zenodo.24755663"
       ],
       "problem_solved": "Standard lab tasks are too simple to recruit perception, memory and decision-making together",
       "technical_advantage": "Parametric control of prey difficulty via temperature; cluttered arenas expose search learning; inexpensive materials; open-source analyses (per authors)",
       "difference_from_prior": "Graded, cognitively demanding prey capture vs. fixed-difficulty bare-arena assays",
-      "maturity": "Preprints (bioRxiv Jul 2026 and Sep 2026)",
+      "maturity": "Preprints (bioRxiv Jul 2026 and Sep 2026); eLife reviewed preprint (Dec 2026); public dataset and analysis code (Zenodo, GitHub)",
       "stage_code_estimate": "s2",
       "scientific_utility": {
         "novelty": 65,
         "usefulness": 65,
-        "reproducibility": 60,
+        "reproducibility": 65,
         "adoption": 40,
-        "score": 58
+        "score": 59
       },
       "commercial_potential": {
         "novelty": 30,
@@ -5973,7 +5988,7 @@
         "score": 36
       },
       "confidence": "Medium",
-      "observations_validated": "Public record: bioRxiv preprints posted 2026-07-02 (10.64898/2026.06.28.735138; no CC license) and 2026-09-08 (10.64898/2026.09.03.749200; CC BY-NC-ND). Corresponding: Keith B. Hengen (Department of Biology, WashU) on both. Open-source analyses are stated in the abstract, but a repository URL was not confirmed.",
+      "observations_validated": "Public record: bioRxiv preprints posted 2026-07-02 (10.64898/2026.06.28.735138; no CC license) and 2026-09-08 (10.64898/2026.09.03.749200; CC BY-NC-ND). Corresponding: Keith B. Hengen (Department of Biology, WashU) on both. Open-source analyses are stated in the abstract, but a repository URL was not confirmed. Update 2026-12-06: the complex-arena preprint (10.64898/2026.06.28.735138) is now an eLife reviewed preprint (10.7554/elife.112831, posted 2026-12-03, CC BY 4.0, Crossref type posted-content/preprint, not a version of record), and a Zenodo dataset (10.5281/zenodo.24755663, CC BY) lists analysis code and an agent-based model repositories.",
       "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims.",
       "translational_pathway": "Open research paradigm (hypothesis)",
       "recommended_resources": [
@@ -6002,7 +6017,7 @@
           "eligibility": "Hope Center faculty membership required for the PI of the current pilot program; collaborator membership rules are less restrictive."
         }
       ],
-      "next_action": "Confirm analysis repository; consider Neurotech Hub arena build support.",
+      "next_action": "Watch for the eLife version of record; analysis code and agent-based model are now public (GitHub: hengenlab/Schneider_McGregor_prey_capture, LevensteinLab/prey-capture); consider Neurotech Hub arena build support.",
       "neurotech_hub_relevant": true,
       "related_innovations": [],
       "lead_don_status": "external/co-author only",
@@ -6024,7 +6039,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-01",
@@ -6149,7 +6164,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-02",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-02",
@@ -6255,7 +6270,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-02",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-02",
@@ -6373,7 +6388,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-02",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-02",
@@ -6487,7 +6502,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-08",
@@ -6640,7 +6655,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-08",
@@ -6750,7 +6765,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-08",
@@ -6893,7 +6908,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-08",
@@ -7013,7 +7028,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-08",
@@ -7145,7 +7160,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-10",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-10",
@@ -7240,7 +7255,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-10",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-10",
@@ -7340,7 +7355,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-10",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-10",
@@ -7457,7 +7472,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-15",
@@ -7563,7 +7578,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-15",
@@ -7655,7 +7670,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-15",
@@ -7763,7 +7778,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-15",
@@ -7858,7 +7873,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-15",
@@ -7967,7 +7982,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-15",
@@ -8073,7 +8088,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-15",
@@ -8166,7 +8181,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-15",
@@ -8264,7 +8279,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-15",
@@ -8356,7 +8371,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-15",
@@ -8447,7 +8462,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-22",
@@ -8573,12 +8588,17 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-22",
           "event": "created",
           "by": "Innovation Scout (weekly run 2026-11-22)"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "updated: CC BY Figure 1 image added",
+          "by": "Innovation Scout (weekly run 2026-12-06)"
         }
       ],
       "recommended_resources": [],
@@ -8668,7 +8688,7 @@
       "observations_validated": "Public record: bioRxiv preprint v1 posted 2026-11-19 (bioRxiv API; CC BY 4.0). Corresponding author Matthew F. Glasser (WashU, Radiology; DoN affiliate in Atlas); co-authors include David C. Van Essen (Neuroscience, DoN core) and Burke Q. Rosen (Neuroscience), plus University of Oxford authors. Outputs as stated in the abstract.",
       "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Pipeline release location not yet confirmed from the full text.",
       "translational_pathway": "Open HCP pipelines and atlases for white-matter studies in development, aging and disease (hypothesis)",
-      "next_action": "Confirm pipeline and atlas release; add Figure 1 (CC BY) via browser.",
+      "next_action": "Confirm pipeline and atlas release.",
       "neurotech_hub_relevant": false,
       "lead_don_status": "affiliate",
       "lead_home_department": "Radiology",
@@ -8678,7 +8698,8 @@
       "lead_department_id": "radiology",
       "participating_department_ids": [
         "don"
-      ]
+      ],
+      "image_url": "images/don-2026-073.jpg"
     },
     {
       "discovery_date": "2026-11-22",
@@ -8691,7 +8712,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-22",
@@ -8794,7 +8815,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-22",
@@ -8905,7 +8926,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-22",
@@ -9026,7 +9047,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-22",
@@ -9136,7 +9157,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-22",
@@ -9241,7 +9262,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-22",
@@ -9346,7 +9367,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-22",
@@ -9454,7 +9475,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-22",
@@ -9564,7 +9585,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-22",
@@ -9669,7 +9690,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-29",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-29",
@@ -9760,7 +9781,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-29",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-29",
@@ -9841,7 +9862,8 @@
       ],
       "participating_department_ids": [
         "radiology"
-      ]
+      ],
+      "image_url": "images/don-2026-084.jpg"
     },
     {
       "discovery_date": "2026-11-29",
@@ -9854,7 +9876,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-29",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-29",
@@ -9957,7 +9979,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-29",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-29",
@@ -10047,7 +10069,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-29",
-      "last_checked_at": "2026-11-29",
+      "last_checked_at": "2026-12-06",
       "history": [
         {
           "date": "2026-11-29",
@@ -10128,6 +10150,994 @@
       ],
       "lead_department_id": "radiology",
       "participating_department_ids": []
+    },
+    {
+      "discovery_date": "2026-12-06",
+      "last_review_date": "2026-12-06",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-06)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "first_seen_at": "2026-12-06",
+      "last_checked_at": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-06)"
+        }
+      ],
+      "recommended_resources": [],
+      "related_innovations": [
+        "DON-2026-083"
+      ],
+      "investigator_brief": "",
+      "innovation_id": "DON-2026-088",
+      "name": "MYT1L dosage-resolved promoter MPRA with Sort-Seq separating repression from activation at in vivo target loci",
+      "description": "High-throughput promoter massively parallel reporter assay across 214 MYT1L-bound genomic loci, with and without systematic perturbation of the canonical MYT1L core motif, combined with a Sort-Seq approach that isolates discrete MYT1L protein concentrations. The assay shows MYT1L acting predominantly as a repressor, with repressed targets more sensitive to low dose than activated targets, and compares a patient-specific MYT1L G527R variant with wild type.",
+      "investigators": [
+        {
+          "name": "Joseph D. Dougherty",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Genetics)",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": true
+        },
+        {
+          "name": "Connor P. Florian",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Genetics)",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Dougherty lab (Department of Genetics, WashU School of Medicine)",
+      "category": "massively parallel reporter assay (dosage-resolved)",
+      "domain": "research-tool",
+      "source_evidence": [
+        "https://doi.org/10.64898/2026.12.01.770546"
+      ],
+      "problem_solved": "Reporter assays using few constructs cannot show how transcription-factor dose and motif architecture shape repression versus activation at the thousands of in vivo targets of a neurodevelopmental-disorder gene",
+      "technical_advantage": "Pairs a promoter MPRA with Sort-Seq binning by MYT1L protein level; includes motif-perturbation controls and a patient missense variant comparison",
+      "difference_from_prior": "Resolves dose dependence of a bifunctional neural transcription factor across many native loci rather than a handful of reporter constructs",
+      "maturity": "Preprint (bioRxiv Dec 2026)",
+      "first_public_date": "2026-12-02",
+      "date_precision": "day",
+      "publication_date": "2026-12-02",
+      "stage_code_estimate": "s2",
+      "scientific_utility": {
+        "novelty": 55,
+        "usefulness": 55,
+        "reproducibility": 60,
+        "adoption": 45,
+        "score": 54,
+        "confidence": "Medium"
+      },
+      "commercial_potential": {
+        "novelty": 35,
+        "customer_need": 30,
+        "feasibility": 50,
+        "market": 30,
+        "scalability": 35,
+        "score": 35,
+        "confidence": "Low"
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public record: bioRxiv preprint 10.64898/2026.12.01.770546 posted 2026-12-02 (bioRxiv date field; CC BY-NC-ND). Authors Florian and Dougherty (WashU School of Medicine; Dougherty corresponding, Genetics per Atlas). Results as stated in the abstract.",
+      "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Not yet peer reviewed.",
+      "translational_pathway": "Dose-aware regulatory assay for neurodevelopmental-disorder variant interpretation (hypothesis)",
+      "next_action": "Watch for the journal version; related to ISOMPRA (DON-2026-083).",
+      "neurotech_hub_relevant": false,
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Genetics",
+      "lead_flags": [],
+      "lead_department_id": "genetics",
+      "participating_department_ids": []
+    },
+    {
+      "discovery_date": "2026-12-06",
+      "last_review_date": "2026-12-06",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-06)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "first_seen_at": "2026-12-06",
+      "last_checked_at": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-06)"
+        }
+      ],
+      "recommended_resources": [],
+      "related_innovations": [
+        "DON-2026-083",
+        "DON-2026-088"
+      ],
+      "investigator_brief": "",
+      "innovation_id": "DON-2026-089",
+      "name": "ISOMPRA promoter-choice guidance for enhancer MPRAs in cell lines and developing mouse cortex",
+      "description": "Systematic evaluation of promoter-element interactions using Inferred Stability Optimized MPRA (ISOMPRA) in cell lines and in developing mouse cortex, using enhancer elements that overlap mutations from individuals with autism, each paired with several promoters. Promoter choice shaped reproducibility, dynamic range and statistical power; strong promoters improved sensitivity and cross-context consistency, and assessing both pre- and post-spliced RNA improved it further. The work proposes sample sizes needed for statistical power.",
+      "investigators": [
+        {
+          "name": "Joseph D. Dougherty",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Genetics)",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": true
+        },
+        {
+          "name": "Dzana Selmanovic",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Genetics)",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Omar Habib",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Genetics)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Dougherty lab (Department of Genetics, WashU School of Medicine)",
+      "category": "massively parallel reporter assay design guidance",
+      "domain": "research-tool",
+      "source_evidence": [
+        "https://doi.org/10.64898/2026.12.02.770724"
+      ],
+      "problem_solved": "MPRA sensitivity depends on poorly understood assay choices and has been hard to reproduce in cellularly complex tissue such as living brain",
+      "technical_advantage": "Quantifies how promoter choice drives signal-to-noise, effect size, cell-type specificity and consistency in vitro and in vivo; gives power and sample-size guidance",
+      "difference_from_prior": "Follow-up to the ISOMPRA method that focuses on assay design parameters rather than the readout itself",
+      "maturity": "Preprint (bioRxiv Dec 2026)",
+      "first_public_date": "2026-12-03",
+      "date_precision": "day",
+      "publication_date": "2026-12-03",
+      "stage_code_estimate": "s2",
+      "scientific_utility": {
+        "novelty": 50,
+        "usefulness": 65,
+        "reproducibility": 60,
+        "adoption": 55,
+        "score": 58,
+        "confidence": "Medium"
+      },
+      "commercial_potential": {
+        "novelty": 40,
+        "customer_need": 40,
+        "feasibility": 55,
+        "market": 40,
+        "scalability": 45,
+        "score": 43,
+        "confidence": "Low"
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public record: bioRxiv preprint 10.64898/2026.12.02.770724 posted 2026-12-03 (bioRxiv date field; CC BY-NC-ND). Authors Selmanovic, Habib and Dougherty (WashU School of Medicine; Dougherty corresponding, Genetics per Atlas). Results as stated in the abstract.",
+      "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Not yet peer reviewed.",
+      "translational_pathway": "Design guidance for in vivo MPRA studies of noncoding variants in brain (hypothesis)",
+      "next_action": "Watch for the journal version; related to DON-2026-083.",
+      "neurotech_hub_relevant": false,
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Genetics",
+      "lead_flags": [],
+      "lead_department_id": "genetics",
+      "participating_department_ids": []
+    },
+    {
+      "discovery_date": "2026-12-06",
+      "last_review_date": "2026-12-06",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-06)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "first_seen_at": "2026-12-06",
+      "last_checked_at": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-06)"
+        }
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "innovation_id": "DON-2026-090",
+      "name": "Family-based WGS framework for HLA and pharmacogene variation in autism quad families",
+      "description": "Technical proof-of-concept analytic framework that profiles HLA variation with Kourami and pharmacogene variation with Aldy from short-read whole-genome sequencing in 40 autism quad families (father, mother, proband, unaffected sibling). The study shows these hard-to-assess regions can be analysed for most individuals and provides a basis for larger family-based autism cohorts.",
+      "investigators": [
+        {
+          "name": "Tychele N. Turner",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Genetics)",
+          "authorship_role": "sole author, corresponding",
+          "atlas_verified": true
+        }
+      ],
+      "originating_lab": "Turner lab (Department of Genetics, WashU School of Medicine)",
+      "category": "genomic analysis method",
+      "domain": "software",
+      "source_evidence": [
+        "https://doi.org/10.64898/2026.11.27.769677"
+      ],
+      "problem_solved": "Complex loci such as HLA and pharmacogenes were hard to assess in earlier microarray and exome autism studies",
+      "technical_advantage": "Uses existing HLA and star-allele callers on family WGS data in a family-based design",
+      "difference_from_prior": "Applies WGS to HLA and pharmacogene regions in autism families, where prior work used targeted genotyping or arrays",
+      "maturity": "Preprint (bioRxiv Nov 2026)",
+      "first_public_date": "2026-11-30",
+      "date_precision": "day",
+      "publication_date": "2026-11-30",
+      "stage_code_estimate": "s2",
+      "scientific_utility": {
+        "novelty": 40,
+        "usefulness": 45,
+        "reproducibility": 55,
+        "adoption": 35,
+        "score": 44,
+        "confidence": "Low"
+      },
+      "commercial_potential": {
+        "novelty": 25,
+        "customer_need": 30,
+        "feasibility": 45,
+        "market": 30,
+        "scalability": 35,
+        "score": 32,
+        "confidence": "Low"
+      },
+      "confidence": "Low",
+      "observations_validated": "Public record: bioRxiv preprint 10.64898/2026.11.27.769677 posted 2026-11-30 (bioRxiv date field; CC BY-NC). Single author Tychele N. Turner (WashU School of Medicine, Genetics per Atlas). Small proof-of-concept sample; results as stated in the abstract.",
+      "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Not yet peer reviewed; modest sample size per the abstract.",
+      "translational_pathway": "Reusable analysis recipe for larger autism WGS cohorts (hypothesis)",
+      "next_action": "Watch for the journal version and code release.",
+      "neurotech_hub_relevant": false,
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Genetics",
+      "lead_flags": [],
+      "lead_department_id": "genetics",
+      "participating_department_ids": []
+    },
+    {
+      "discovery_date": "2026-12-06",
+      "last_review_date": "2026-12-06",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-06)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "first_seen_at": "2026-12-06",
+      "last_checked_at": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-06)"
+        }
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "innovation_id": "DON-2026-091",
+      "name": "Multiplexed plasmonic fluor-linked immunosorbent assay (PFLISA) for simultaneous NfL and GFAP quantification",
+      "description": "Plasmonic Fluor-Linked Immunosorbent Assay using ultrabright fluorescent nanolabels for simultaneous quantification of neurofilament light chain and GFAP in serum, plasma, CSF and neuronal organoid media. Reported dynamic ranges are 0.8-24,160 pg/mL for NfL and 2.8-60,000 pg/mL for GFAP, with intra- and inter-plate CVs under 20%, cross-institution reproducibility, strong correlation with Quanterix and Olink platforms, and comparable performance in predicting Immune Effector Cell-Associated Neurotoxicity Syndrome.",
+      "investigators": [
+        {
+          "name": "Brendan M. Watson",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (WashU)",
+          "authorship_role": "first/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Omar H. Butt",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (WashU; department not verified)",
+          "authorship_role": "senior author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Srikanth Singamaneni",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Mechanical Engineering & Materials Science)",
+          "authorship_role": "co-author",
+          "atlas_verified": true
+        },
+        {
+          "name": "Beau M. Ances",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurology)",
+          "authorship_role": "co-author",
+          "atlas_verified": true
+        },
+        {
+          "name": "Armin Ghobadi",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (WashU; department not verified)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Ammon E. Posey",
+          "affiliation": "Brightest Bio",
+          "don_role": "none (external)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Scott L. Crick",
+          "affiliation": "Brightest Bio",
+          "don_role": "none (external)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "WashU School of Medicine and McKelvey School of Engineering groups (Watson, Butt, Ghobadi, Singamaneni) with Neurology (Ances); two co-authors list Brightest Bio",
+      "category": "multiplexed neurofluid biomarker immunoassay",
+      "domain": "diagnostic",
+      "source_evidence": [
+        "https://doi.org/10.1016/j.jim.2026.114222"
+      ],
+      "problem_solved": "Conventional ELISA lacks the sensitivity and multiplexing needed to measure CNS injury biomarkers across fluid types",
+      "technical_advantage": "Duplexed NfL/GFAP readout across serum, plasma, CSF and organoid media; wide dynamic range; agreement with established platforms",
+      "difference_from_prior": "Uses plasmonic-fluor nanolabels in a multiplexed format rather than standard ELISA or digital-ELISA platforms",
+      "maturity": "Peer-reviewed (Journal of Immunological Methods Dec 2026)",
+      "first_public_date": "2026-12-03",
+      "date_precision": "day",
+      "publication_date": "2026-12-03",
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 60,
+        "usefulness": 70,
+        "reproducibility": 65,
+        "adoption": 55,
+        "score": 63,
+        "confidence": "Medium"
+      },
+      "commercial_potential": {
+        "novelty": 55,
+        "customer_need": 65,
+        "feasibility": 60,
+        "market": 60,
+        "scalability": 55,
+        "score": 60,
+        "confidence": "Low"
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public record: Journal of Immunological Methods article, electronic publication 2026-12-03 (Europe PMC; issue date 2026-12). Authors include WashU Neurology (Ances) and Mechanical Engineering & Materials Science (Singamaneni, Atlas roster); departments of the senior authors Butt and Ghobadi were not verified. No open licence found. No earlier preprint found. Results as stated in the abstract.",
+      "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Two co-authors list Brightest Bio; the abstract does not state who developed or owns the assay and no ownership claim is made. Lead department left unregistered because the lead could not be verified.",
+      "translational_pathway": "Neurofluid biomarker measurement in research and neurotoxicity monitoring (hypothesis)",
+      "next_action": "Verify lead department; watch for prospective validation.",
+      "neurotech_hub_relevant": false,
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Not verified (WashU School of Medicine; first/corresponding author Watson, senior author Butt)",
+      "lead_flags": [
+        "lead department not verified; WashU Neurology co-author Ances; no DoN core or affiliate author identified"
+      ],
+      "participating_department_ids": [
+        "neurology"
+      ]
+    },
+    {
+      "discovery_date": "2026-12-06",
+      "last_review_date": "2026-12-06",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-06)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "first_seen_at": "2026-12-06",
+      "last_checked_at": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-06)"
+        }
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "innovation_id": "DON-2026-092",
+      "name": "Precision imaging drug trials (PIDT): individual-level precision fMRI mapping with repeated pre/post scans to assess CNS drug target engagement",
+      "description": "Pharmaco-fMRI paradigm that combines precision functional mapping of brain networks at the individual level with repeated fMRI scans before and after treatment, to control for individual and day-to-day variability so that changes in brain activity and connectivity can be detected in small cohorts. The article compares PIDTs with established translational imaging modalities and reviews emerging examples.",
+      "investigators": [
+        {
+          "name": "Nico U. F. Dosenbach",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurology)",
+          "authorship_role": "senior author",
+          "atlas_verified": true
+        },
+        {
+          "name": "Joshua S. Siegel",
+          "affiliation": "Nathan Kline Institute for Psychiatric Research",
+          "don_role": "none (external)",
+          "authorship_role": "first/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Benjamin P. Kay",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurology)",
+          "authorship_role": "co-author",
+          "atlas_verified": true
+        },
+        {
+          "name": "Eric J. Lenze",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Psychiatry)",
+          "authorship_role": "co-author",
+          "atlas_verified": true
+        },
+        {
+          "name": "Charles F. Zorumski",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "DoN affiliate (Psychiatry)",
+          "authorship_role": "co-author",
+          "atlas_verified": true
+        },
+        {
+          "name": "David M. Holtzman",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurology)",
+          "authorship_role": "co-author",
+          "atlas_verified": true
+        }
+      ],
+      "originating_lab": "Dosenbach lab (Neurology, WashU) with Nathan Kline Institute and other partners",
+      "category": "pharmaco-fMRI trial paradigm",
+      "domain": "research-tool",
+      "source_evidence": [
+        "https://doi.org/10.1126/scitranslmed.aee9231"
+      ],
+      "problem_solved": "Conventional fMRI has limited sensitivity and high between-person variability for showing that a CNS drug engages a brain circuit",
+      "technical_advantage": "Individual precision mapping plus repeated pre/post scans to separate drug effects from individual and day-to-day differences",
+      "difference_from_prior": "Frames precision functional mapping as a trial design for small-cohort target-engagement studies",
+      "maturity": "Peer-reviewed (Science Translational Medicine Dec 2026; review article)",
+      "first_public_date": "2026-12-02",
+      "date_precision": "day",
+      "publication_date": "2026-12-02",
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 60,
+        "usefulness": 70,
+        "reproducibility": 50,
+        "adoption": 60,
+        "score": 60,
+        "confidence": "Medium"
+      },
+      "commercial_potential": {
+        "novelty": 50,
+        "customer_need": 60,
+        "feasibility": 40,
+        "market": 55,
+        "scalability": 45,
+        "score": 52,
+        "confidence": "Low"
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public record: Science Translational Medicine article, online 2026-12-02 (Crossref; Europe PMC). First/corresponding author Joshua S. Siegel (Nathan Kline Institute); last author Nico U. F. Dosenbach (WashU Neurology). WashU co-authors include Charles F. Zorumski (DoN affiliate). The article is a review/perspective of a paradigm; no open licence found. Results as stated in the abstract.",
+      "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Lead taken as Neurology (senior author Dosenbach); first author is external.",
+      "translational_pathway": "Target-engagement imaging in early-phase CNS drug trials (hypothesis)",
+      "next_action": "Watch for adoption in trials.",
+      "neurotech_hub_relevant": false,
+      "lead_don_status": "affiliate",
+      "lead_home_department": "Neurology",
+      "lead_flags": [
+        "Affiliate co-author (Zorumski, Psychiatry); lead taken as Neurology (senior author Dosenbach)"
+      ],
+      "lead_department_id": "neurology",
+      "participating_department_ids": [
+        "don",
+        "psychiatry"
+      ]
+    },
+    {
+      "discovery_date": "2026-12-06",
+      "last_review_date": "2026-12-06",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-06)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "first_seen_at": "2026-12-06",
+      "last_checked_at": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-06)"
+        }
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "innovation_id": "DON-2026-093",
+      "name": "Hodge-theoretic cyclic network gradients for directed EEG connectivity in juvenile myoclonic epilepsy",
+      "description": "Extends network-gradient analysis with a Hodge-theoretic framework that splits directed, lagged interactions into orthogonal gradient and cyclic components. Applied to high-density resting-state EEG in juvenile myoclonic epilepsy and healthy controls, cyclic interaction strength and reorientation speed were associated with seizure-related clinical measures.",
+      "investigators": [
+        {
+          "name": "Aaron F. Struck",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurology)",
+          "authorship_role": "senior author",
+          "atlas_verified": true
+        },
+        {
+          "name": "Moo K. Chung",
+          "affiliation": "University of Wisconsin-Madison",
+          "don_role": "none (external)",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Klevest Gjini",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (WashU)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Chung lab (University of Wisconsin-Madison) with the Struck group (Neurology, WashU)",
+      "category": "EEG network analysis method",
+      "domain": "software",
+      "source_evidence": [
+        "https://arxiv.org/abs/2612.03116"
+      ],
+      "problem_solved": "Node-wise gradients cannot capture circulation around closed loops in directed brain connectivity",
+      "technical_advantage": "Gradient and cyclic components of lagged EEG interactions with spatial and temporal descriptors tied to clinical measures",
+      "difference_from_prior": "Adds cyclic structure to standard scalar network-gradient analysis",
+      "maturity": "Preprint (arXiv Dec 2026)",
+      "first_public_date": "2026-12-02",
+      "date_precision": "day",
+      "publication_date": "2026-12-02",
+      "stage_code_estimate": "s2",
+      "scientific_utility": {
+        "novelty": 65,
+        "usefulness": 50,
+        "reproducibility": 45,
+        "adoption": 35,
+        "score": 48,
+        "confidence": "Low"
+      },
+      "commercial_potential": {
+        "novelty": 35,
+        "customer_need": 30,
+        "feasibility": 35,
+        "market": 25,
+        "scalability": 35,
+        "score": 32,
+        "confidence": "Low"
+      },
+      "confidence": "Low",
+      "observations_validated": "Public record: arXiv 2612.03116 submitted 2026-12-02 (arXiv page; CC BY-SA 4.0). First author Moo K. Chung (University of Wisconsin-Madison); last author Aaron F. Struck (WashU Neurology). Code availability not stated in the abstract. Results as stated in the abstract.",
+      "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Not yet peer reviewed. Lead taken as Neurology (senior author Struck).",
+      "translational_pathway": "Research analysis tool for epilepsy EEG (hypothesis)",
+      "next_action": "Watch for the journal version and code release.",
+      "neurotech_hub_relevant": false,
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Neurology",
+      "lead_flags": [
+        "lead taken as Neurology (senior author Struck); no DoN core or affiliate author identified"
+      ],
+      "lead_department_id": "neurology",
+      "participating_department_ids": []
+    },
+    {
+      "discovery_date": "2026-12-06",
+      "last_review_date": "2026-12-06",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-06)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "first_seen_at": "2026-12-06",
+      "last_checked_at": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-06)"
+        }
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "innovation_id": "DON-2026-094",
+      "name": "7T multi-echo fMRI precision functional mapping in infants with a subject-specific safety workflow",
+      "description": "Demonstrates 7T versus 3T multi-echo fMRI for precision functional mapping in infants, with a subject-specific safety workflow showing 7T imaging in infants is safe and feasible. Higher field strength better matches spatial resolution to infant brain size and improves data quality and reliability, which may reduce the amount of data needed for precision mapping.",
+      "investigators": [
+        {
+          "name": "Julia Moser",
+          "affiliation": "University of Minnesota",
+          "don_role": "none (external)",
+          "authorship_role": "first/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Essa S. Yacoub",
+          "affiliation": "University of Minnesota",
+          "don_role": "none (external)",
+          "authorship_role": "senior author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Chad M. Sylvester",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Psychiatry)",
+          "authorship_role": "co-author",
+          "atlas_verified": true
+        },
+        {
+          "name": "Alyssa K. Labonte",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (WashU)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "University of Minnesota (CMRR; Fair, Elison, Yacoub) with WashU Psychiatry (Sylvester)",
+      "category": "infant ultra-high-field fMRI method",
+      "domain": "research-tool",
+      "source_evidence": [
+        "https://doi.org/10.1038/s41467-026-79367-y"
+      ],
+      "problem_solved": "Precision functional mapping in infants needs high spatial precision and reliability while limiting scan burden and ensuring safety",
+      "technical_advantage": "Multi-echo acquisitions in the same infants at 7T and 3T plus a subject-specific safety workflow",
+      "difference_from_prior": "Direct 7T versus 3T comparison for infant precision functional mapping",
+      "maturity": "Peer-reviewed (Nature Communications Dec 2026)",
+      "first_public_date": "2026-12-03",
+      "date_precision": "day",
+      "publication_date": "2026-12-03",
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 60,
+        "usefulness": 65,
+        "reproducibility": 65,
+        "adoption": 50,
+        "score": 60,
+        "confidence": "Medium"
+      },
+      "commercial_potential": {
+        "novelty": 35,
+        "customer_need": 35,
+        "feasibility": 50,
+        "market": 30,
+        "scalability": 35,
+        "score": 36,
+        "confidence": "Low"
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public record: Nature Communications article online 2026-12-03 (Crossref; CC BY-NC-ND 4.0). First/corresponding author Julia Moser and last author Essa S. Yacoub (University of Minnesota); WashU Psychiatry co-author Chad M. Sylvester. No earlier preprint found. Results as stated in the abstract.",
+      "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims.",
+      "translational_pathway": "Research imaging protocol for infant developmental neuroscience (hypothesis)",
+      "next_action": "None beyond tracking adoption.",
+      "neurotech_hub_relevant": false,
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "External (University of Minnesota)",
+      "lead_flags": [
+        "lead external (University of Minnesota); WashU Psychiatry co-author Sylvester; no DoN core or affiliate author identified"
+      ],
+      "participating_department_ids": [
+        "psychiatry"
+      ]
+    },
+    {
+      "discovery_date": "2026-12-06",
+      "last_review_date": "2026-12-06",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-06)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "first_seen_at": "2026-12-06",
+      "last_checked_at": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-06)"
+        }
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "innovation_id": "DON-2026-095",
+      "name": "External validation of a neural network for cortical tuber segmentation in tuberous sclerosis complex (PREVeNT study)",
+      "description": "Pediatric Neurology article reporting external validation of a neural network for tuber segmentation in tuberous sclerosis complex, within the PREVeNT study. No abstract was available in Crossref, OpenAlex or Europe PMC at the time of this run, so this record is based on the title and author metadata only.",
+      "investigators": [
+        {
+          "name": "Jurriaan M. Peters",
+          "affiliation": "Boston Children's Hospital",
+          "don_role": "none (external)",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Errol Apostolopoulos",
+          "affiliation": "Boston Children's Hospital",
+          "don_role": "none (external)",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Michael Wong",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "DoN affiliate (Neurology)",
+          "authorship_role": "co-author",
+          "atlas_verified": true
+        },
+        {
+          "name": "Darcy A. Krueger",
+          "affiliation": "University of Cincinnati",
+          "don_role": "none (external)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Boston Children's Hospital (Peters) with multicentre PREVeNT study partners including WashU Neurology (Wong)",
+      "category": "MRI deep-learning segmentation",
+      "domain": "software",
+      "source_evidence": [
+        "https://doi.org/10.1016/j.pediatrneurol.2026.11.025"
+      ],
+      "problem_solved": "Not stated (abstract not yet available)",
+      "technical_advantage": "External validation of a tuber-segmentation neural network (details not yet available)",
+      "difference_from_prior": "Not stated (abstract not yet available)",
+      "maturity": "Peer-reviewed (Pediatric Neurology Dec 2026)",
+      "first_public_date": "2026-12",
+      "date_precision": "month",
+      "publication_date": "2026-12",
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 45,
+        "usefulness": 60,
+        "reproducibility": 55,
+        "adoption": 50,
+        "score": 53,
+        "confidence": "Low"
+      },
+      "commercial_potential": {
+        "novelty": 40,
+        "customer_need": 50,
+        "feasibility": 50,
+        "market": 40,
+        "scalability": 45,
+        "score": 45,
+        "confidence": "Low"
+      },
+      "confidence": "Low",
+      "observations_validated": "Public record: Pediatric Neurology article, issue date 2026-12 (Crossref; no online date found). Senior/corresponding author Jurriaan M. Peters (Boston Children's Hospital); WashU Neurology co-author Michael Wong (DoN affiliate). No abstract available yet, so no results are stated.",
+      "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Scores are placeholders on title-level evidence only and should be revisited when the abstract appears.",
+      "translational_pathway": "Automated lesion quantification for tuberous sclerosis research (hypothesis)",
+      "next_action": "Read the abstract once indexed (next run) and revise the description and scores.",
+      "neurotech_hub_relevant": false,
+      "lead_don_status": "affiliate",
+      "lead_home_department": "External (Boston Children's Hospital)",
+      "lead_flags": [
+        "lead external (Boston Children's Hospital); DoN affiliate co-author Wong (Neurology)"
+      ],
+      "participating_department_ids": [
+        "don",
+        "neurology"
+      ]
+    },
+    {
+      "discovery_date": "2026-12-06",
+      "last_review_date": "2026-12-06",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-06)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "first_seen_at": "2026-12-06",
+      "last_checked_at": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-06)"
+        }
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "innovation_id": "DON-2026-096",
+      "name": "Smartphone-video walking speed and step length from a moving handheld camera using camera-path and body-pose networks with a sequence solver",
+      "description": "Combines two feed-forward neural networks, one reconstructing the camera path and scene and one estimating body pose relative to the camera, with a sequence solver that refines camera, scale and body over the walk, to measure walking speed from a moving handheld smartphone. Tuned on 25 control participants and tested against motion capture on 48 held-out participants with neurologic conditions or lower-limb prostheses, it recovers metric scale within 2.6% and walking speed within 0.016 m/s without calibration or height, below minimal clinically important differences for stroke and spinal cord injury.",
+      "investigators": [
+        {
+          "name": "Ronald James Cotton",
+          "affiliation": "Northwestern University",
+          "don_role": "none (external)",
+          "authorship_role": "senior author",
+          "atlas_verified": false
+        },
+        {
+          "name": "J. D. Peiffer",
+          "affiliation": "Northwestern University",
+          "don_role": "none (external)",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Rujvee Patel",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (WashU)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Brenton Pennicooke",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurosurgery)",
+          "authorship_role": "co-author",
+          "atlas_verified": true
+        }
+      ],
+      "originating_lab": "Cotton lab (Northwestern University / Shirley Ryan AbilityLab) with WashU Neurosurgery (Patel, Pennicooke)",
+      "category": "smartphone gait measurement software",
+      "domain": "digital-health",
+      "source_evidence": [
+        "https://arxiv.org/abs/2611.41467"
+      ],
+      "problem_solved": "Walking speed normally needs an instrumented walkway or a timed test on a marked course",
+      "technical_advantage": "Metric-scale gait speed and step length from a single handheld smartphone video, without calibration or participant height",
+      "difference_from_prior": "Outperforms world-frame human-motion methods and naive scale correction against motion capture",
+      "maturity": "Preprint (arXiv Nov 2026)",
+      "first_public_date": "2026-11-30",
+      "date_precision": "day",
+      "publication_date": "2026-11-30",
+      "stage_code_estimate": "s2",
+      "scientific_utility": {
+        "novelty": 65,
+        "usefulness": 70,
+        "reproducibility": 65,
+        "adoption": 60,
+        "score": 65,
+        "confidence": "Medium"
+      },
+      "commercial_potential": {
+        "novelty": 60,
+        "customer_need": 65,
+        "feasibility": 60,
+        "market": 65,
+        "scalability": 60,
+        "score": 62,
+        "confidence": "Low"
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public record: arXiv 2611.41467 submitted 2026-11-30 (arXiv page; CC BY-SA 4.0). First author J. D. Peiffer and senior author R. James Cotton (Northwestern); WashU Neurosurgery co-authors Rujvee Patel and Brenton Pennicooke. Code availability not stated in the abstract. Results as stated in the abstract.",
+      "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Not yet peer reviewed.",
+      "translational_pathway": "Clinic and remote gait assessment in neurologic conditions (hypothesis)",
+      "next_action": "Watch for the journal version and code release.",
+      "neurotech_hub_relevant": false,
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "External (Northwestern University)",
+      "lead_flags": [
+        "lead external (Northwestern); WashU Neurosurgery co-authors; no DoN core or affiliate author identified"
+      ],
+      "participating_department_ids": [
+        "neurosurgery"
+      ]
+    },
+    {
+      "discovery_date": "2026-12-06",
+      "last_review_date": "2026-12-06",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-06)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "first_seen_at": "2026-12-06",
+      "last_checked_at": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-06)"
+        }
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "innovation_id": "DON-2026-097",
+      "name": "LS301 near-infrared guidance with 5-ALA PpIX for residual glioma detection and dual-wavelength photodynamic therapy",
+      "description": "Combines the tumor-targeted near-infrared imaging agent LS301 with 5-ALA-induced PpIX as a dual-channel guidance strategy. In glioma cell and syngeneic mouse models, LS301 colocalized with PpIX, fluorescence-lifetime imaging separated both signals from autofluorescence, and LS301 identified residual tumor missed by PpIX guidance. After resection, dual-wavelength PDT (625 + 793 nm) gave 100% survival at day 22 versus 45% for LS301 PDT, 17% for 5-ALA PDT and 0% for untreated controls.",
+      "investigators": [
+        {
+          "name": "Samuel Achilefu",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (affiliation listed as WashU and UT Southwestern in sources)",
+          "authorship_role": "last/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Haini Zhang",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (WashU)",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Rui Tang",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurosurgery)",
+          "authorship_role": "co-author",
+          "atlas_verified": true
+        }
+      ],
+      "originating_lab": "Achilefu lab with WashU Neurosurgery (Tang) and UT Southwestern co-authors",
+      "category": "fluorescence-guided resection and photodynamic therapy agent combination",
+      "domain": "diagnostic",
+      "source_evidence": [
+        "https://doi.org/10.1002/btm2.70202"
+      ],
+      "problem_solved": "Weak visible fluorescence, autofluorescence and limited light penetration constrain 5-ALA fluorescence-guided resection and PDT in high-grade glioma",
+      "technical_advantage": "Orthogonal NIR channel for confirmation and detection of PpIX-occult residual tumor, plus deeper-penetrating PDT activation; fluorescence-lifetime separation from autofluorescence",
+      "difference_from_prior": "Adds a Phase 2-stage NIR agent to 5-ALA workflows for both guidance and depth-extended PDT (preclinical data here)",
+      "maturity": "Peer-reviewed (Bioengineering & Translational Medicine Dec 2026; preclinical)",
+      "first_public_date": "2026-12-02",
+      "date_precision": "day",
+      "publication_date": "2026-12-02",
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 55,
+        "usefulness": 60,
+        "reproducibility": 50,
+        "adoption": 45,
+        "score": 53,
+        "confidence": "Medium"
+      },
+      "commercial_potential": {
+        "novelty": 55,
+        "customer_need": 60,
+        "feasibility": 35,
+        "market": 55,
+        "scalability": 40,
+        "score": 51,
+        "confidence": "Low"
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public record: Bioengineering & Translational Medicine article 2026-12-02 (Crossref; CC BY 4.0; PMC13830948). Corresponding author Samuel Achilefu, last author; first author Haini Zhang; WashU Neurosurgery co-author Rui Tang. Results are preclinical (mouse models) as stated in the abstract. The paper states Figure 4a was created with BioRender; Figure 1 (used here) contains author data and chemical structures.",
+      "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Lead department left unregistered because source affiliations for the corresponding author are inconsistent. Preclinical data only.",
+      "translational_pathway": "Intraoperative guidance and adjuvant PDT for glioma (hypothesis)",
+      "next_action": "Verify lead affiliation; watch for clinical evaluation.",
+      "neurotech_hub_relevant": false,
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Not verified (corresponding author Achilefu; WashU and UT Southwestern both listed)",
+      "lead_flags": [
+        "lead affiliation not verified; WashU Neurosurgery co-author Tang; no DoN core or affiliate author identified"
+      ],
+      "participating_department_ids": [
+        "neurosurgery"
+      ],
+      "image_url": "images/don-2026-097.jpg"
     }
   ],
   "changelog": [
@@ -10221,6 +11231,11 @@
       "date": "2026-11-29",
       "version": "1.3",
       "note": "Weekly run 2026-11-29 (window 2026-11-08..2026-11-29). New: DON-2026-083 ISOMPRA MPRA separating transcription and RNA-stability effects, with in vivo brain use (lead Genetics, Dougherty, not registered, omitted; psychiatry participates), 084 DCEPrep automated DCE-MRI BBB pipeline (lead external, Loma Linda/USC; radiology participates), 085 ZipAEr spatial-omics autoencoder for brain tissue (lead external; neurology participates; first public Research Square 2025-09-17; CC BY figure), 086 HONCA human optic nerve multi-omic atlas (lead external, UC Irvine; neurology participates; CC BY figure), 087 MUSE Centiloid calibration for amyloid PET (lead radiology, Chand). Updated: DON-2026-006 Nature Communications journal version 2026-11-25 added (publication_date 2026-11-25; first_public_date unchanged). last_checked_at set to 2026-11-29 on all existing records. No top10 changes. Unregistered departments seen: Genetics, Biostatistics. lead_department_id counts now: anesthesiology=2, biology=4, bme=4, devbio=2, don=16, medicine=1, neurology=3, neurosurgery=2, ophthalmology=1, otolaryngology=1, pathology=1, psychiatry=3, radiology=9; omitted on 38. Registry: new department id ese = 'Electrical & Systems Engineering (neuroscience-related)', approved by Matt 2026-11-29; DON-2026-076 lead_department_id set to ese (lead_don_status stays external/co-author only). Registry: new department id genetics = 'Genetics (neuroscience-related)', approved by Matt 2026-11-29; DON-2026-083 lead_department_id set to genetics (lead_don_status stays external/co-author only)."
+    },
+    {
+      "date": "2026-12-06",
+      "version": "1.3",
+      "note": "Weekly run 2026-12-06 (window 2026-11-15..2026-12-06) with monthly reassessment of all 87 existing records. New: DON-2026-088 MYT1L dosage-resolved promoter MPRA (lead genetics, Dougherty), 089 ISOMPRA promoter-choice guidance for in vivo MPRAs (lead genetics, Dougherty), 090 family-based WGS framework for HLA and pharmacogenes in autism (lead genetics, Turner), 091 multiplexed PFLISA NfL/GFAP immunoassay (lead not verified; neurology participates), 092 precision imaging drug trials (lead neurology, Dosenbach; DoN affiliate Zorumski), 093 Hodge cyclic network gradients for epilepsy EEG (lead neurology, Struck), 094 7T multi-echo infant precision functional mapping (lead external, Minnesota; psychiatry participates), 095 tuber segmentation network external validation (lead external, Boston Childrens; DoN affiliate Wong; abstract not yet available, Low confidence), 096 smartphone gait speed from moving handheld video (lead external, Northwestern; neurosurgery participates), 097 LS301 NIR plus 5-ALA PpIX glioma guidance and dual-wavelength PDT (lead not verified; neurosurgery participates; CC BY figure). Updated: DON-2026-049 eLife reviewed preprint and Zenodo dataset/code sources added (reproducibility 60 to 65, SU 58 to 59; dates unchanged, still a preprint); DON-2026-038 eLife VOR source link added; DON-2026-073 CC BY Figure 1 image added. Monthly reassessment: bioRxiv/medRxiv published fields, Crossref relations and OpenAlex/Europe PMC title twins re-checked for all preprint records (no new journal versions); last_checked_at set to 2026-12-06 on all existing records. No top10 changes. No new department ids needed. lead_department_id counts now: anesthesiology=2, biology=4, bme=4, devbio=2, don=16, ese=1, genetics=4, medicine=1, neurology=5, neurosurgery=2, ophthalmology=1, otolaryngology=1, pathology=1, psychiatry=3, radiology=9; omitted on 41. Post-run: CC BY figures added via browser for DON-2026-048 (Fig. 1), 014 (Fig. 1), 084 (Fig. 2)."
     }
   ]
 }
