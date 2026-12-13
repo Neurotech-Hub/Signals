@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-06",
+  "generated": "2026-12-13",
   "scope": "DoN pilot",
   "extensible_scopes": [
     "DoN",
@@ -124,7 +124,7 @@
       "first_public_date": "2026-02-17",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -232,7 +232,7 @@
       "first_public_date": "2025-04-15",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ]
@@ -353,7 +353,7 @@
       "first_public_date": "2026-09-06",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ],
@@ -463,7 +463,7 @@
       "first_public_date": "2025-05-03",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ],
@@ -608,7 +608,7 @@
       "first_public_date": "2024-12-13",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -758,7 +758,7 @@
       "first_public_date": "2026-01-27",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -869,7 +869,7 @@
       "first_public_date": "2026-05-23",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ]
@@ -992,7 +992,7 @@
       "first_public_date": "2025",
       "date_precision": "year",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ],
@@ -1117,7 +1117,7 @@
       "first_public_date": "2026-05-20",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "lead_department_id": "don",
       "participating_department_ids": [],
       "score_flags": [
@@ -1352,7 +1352,7 @@
       "first_public_date": "2026-08-31",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ],
@@ -1513,7 +1513,7 @@
       "first_public_date": "2026-10-12",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "lead_department_id": "don",
       "participating_department_ids": [],
       "score_flags": [
@@ -1633,7 +1633,7 @@
       "first_public_date": "2025-05-09",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -1733,7 +1733,7 @@
       "first_public_date": "2026-03-16",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ]
@@ -1853,7 +1853,7 @@
       "first_public_date": "2024-08-16",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "lead_department_id": "don",
       "participating_department_ids": [],
       "image_url": "images/don-2026-014.jpg"
@@ -1987,7 +1987,7 @@
       "first_public_date": "2026-01-30",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -2084,7 +2084,7 @@
       "first_public_date": "2026-01-09",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ]
@@ -2183,7 +2183,7 @@
       "first_public_date": "2026-02-09",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ]
@@ -2291,7 +2291,7 @@
       "first_public_date": "2025",
       "date_precision": "year",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ]
@@ -2430,7 +2430,7 @@
       "first_public_date": "2025-10-01",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ],
@@ -2548,7 +2548,7 @@
       "first_public_date": "2024-12-28",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ]
@@ -2672,7 +2672,7 @@
       "first_public_date": "2026-09-24",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ],
@@ -2774,7 +2774,7 @@
       "first_public_date": "2026-07-27",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ]
@@ -2874,7 +2874,7 @@
       "first_public_date": "2024-12-24",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ]
@@ -2990,7 +2990,7 @@
       "first_public_date": "2025-07-16",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ],
@@ -3090,7 +3090,7 @@
       "first_public_date": "2026-02-24",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "biology",
         "don",
@@ -3222,7 +3222,7 @@
       "first_public_date": "2025-03-24",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ],
@@ -3333,7 +3333,7 @@
       "first_public_date": "2025-08-26",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ],
@@ -3445,7 +3445,7 @@
       "first_public_date": "2026-01",
       "date_precision": "month",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "anesthesiology",
         "don"
@@ -3547,7 +3547,7 @@
       "first_public_date": "2025-05-03",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ]
@@ -3663,7 +3663,7 @@
       "first_public_date": "2025-08-28",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ]
@@ -3803,7 +3803,7 @@
       "first_public_date": "2026-08-23",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -3896,7 +3896,7 @@
       "first_public_date": "2024-08-15",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -4004,7 +4004,7 @@
       "first_public_date": "2025-04-20",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ]
@@ -4102,7 +4102,7 @@
       "first_public_date": "2024-05-17",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "participating_department_ids": [
         "don"
       ]
@@ -4236,7 +4236,7 @@
       "first_public_date": "2024-03-03",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "lead_department_id": "don",
       "participating_department_ids": [],
       "investigator_brief": {
@@ -4341,7 +4341,7 @@
       "first_public_date": "2026-04-13",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -4461,7 +4461,7 @@
       "first_public_date": "2025-06-17",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -4573,7 +4573,7 @@
       "first_public_date": "2023-12-21",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -4661,7 +4661,7 @@
       "first_public_date": "2024-11-27",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -4676,7 +4676,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-10-27",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-10-27",
@@ -4830,7 +4830,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-10-27",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-10-27",
@@ -4993,7 +4993,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-10-27",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-10-27",
@@ -5147,7 +5147,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-10-27",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-10-27",
@@ -5267,7 +5267,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-01",
@@ -5399,7 +5399,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-01",
@@ -5540,7 +5540,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-01",
@@ -5676,7 +5676,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-01",
@@ -5800,7 +5800,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-01",
@@ -5908,7 +5908,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-01",
@@ -6039,7 +6039,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-01",
@@ -6164,7 +6164,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-02",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-02",
@@ -6270,7 +6270,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-02",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-02",
@@ -6388,7 +6388,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-02",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-02",
@@ -6502,7 +6502,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-08",
@@ -6655,7 +6655,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-08",
@@ -6765,7 +6765,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-08",
@@ -6908,7 +6908,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-08",
@@ -7028,7 +7028,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-08",
@@ -7160,7 +7160,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-10",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-10",
@@ -7255,7 +7255,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-10",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-10",
@@ -7355,7 +7355,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-10",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-10",
@@ -7472,7 +7472,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-15",
@@ -7578,7 +7578,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-15",
@@ -7670,7 +7670,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-15",
@@ -7778,7 +7778,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-15",
@@ -7873,7 +7873,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-15",
@@ -7982,7 +7982,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-15",
@@ -8088,7 +8088,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-15",
@@ -8181,7 +8181,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-15",
@@ -8279,7 +8279,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-15",
@@ -8371,7 +8371,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-15",
@@ -8462,7 +8462,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-22",
@@ -8588,7 +8588,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-22",
@@ -8712,7 +8712,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-22",
@@ -8815,7 +8815,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-22",
@@ -8926,7 +8926,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-22",
@@ -9047,7 +9047,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-22",
@@ -9157,7 +9157,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-22",
@@ -9262,7 +9262,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-22",
@@ -9367,7 +9367,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-22",
@@ -9475,7 +9475,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-22",
@@ -9585,7 +9585,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-22",
@@ -9690,7 +9690,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-29",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-29",
@@ -9781,7 +9781,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-29",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-29",
@@ -9876,7 +9876,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-29",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-29",
@@ -9979,7 +9979,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-29",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-29",
@@ -10069,7 +10069,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-29",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-11-29",
@@ -10162,7 +10162,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-12-06",
@@ -10248,7 +10248,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-12-06",
@@ -10342,7 +10342,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-12-06",
@@ -10419,12 +10419,53 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-12-06",
           "event": "created",
           "by": "Innovation Scout (weekly run 2026-12-06)"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "field_change",
+          "field": "lead_department_id",
+          "old": null,
+          "new": "medicine",
+          "by": "Innovation Scout (weekly run 2026-12-13)"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "field_change",
+          "field": "lead_home_department",
+          "old": "Not verified (WashU School of Medicine; first/corresponding author Watson, senior author Butt)",
+          "new": "Medicine",
+          "by": "Innovation Scout (weekly run 2026-12-13)"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "field_change",
+          "field": "participating_department_ids",
+          "old": [
+            "neurology"
+          ],
+          "new": [
+            "neurology",
+            "anesthesiology"
+          ],
+          "by": "Innovation Scout (weekly run 2026-12-13)"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "field_change",
+          "field": "lead_flags",
+          "old": [
+            "lead department not verified; WashU Neurology co-author Ances; no DoN core or affiliate author identified"
+          ],
+          "new": [
+            "Lead taken as Medicine (senior author Butt, Division of Oncology); first/corresponding author Watson is in Emergency Medicine (not a registered id); Mechanical Engineering co-authors (Singamaneni, Liu); no DoN core or affiliate author identified"
+          ],
+          "by": "Innovation Scout (weekly run 2026-12-13)"
         }
       ],
       "recommended_resources": [],
@@ -10519,16 +10560,18 @@
       "observations_validated": "Public record: Journal of Immunological Methods article, electronic publication 2026-12-03 (Europe PMC; issue date 2026-12). Authors include WashU Neurology (Ances) and Mechanical Engineering & Materials Science (Singamaneni, Atlas roster); departments of the senior authors Butt and Ghobadi were not verified. No open licence found. No earlier preprint found. Results as stated in the abstract.",
       "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Two co-authors list Brightest Bio; the abstract does not state who developed or owns the assay and no ownership claim is made. Lead department left unregistered because the lead could not be verified.",
       "translational_pathway": "Neurofluid biomarker measurement in research and neurotoxicity monitoring (hypothesis)",
-      "next_action": "Verify lead department; watch for prospective validation.",
+      "next_action": "Watch for validation in additional cohorts.",
       "neurotech_hub_relevant": false,
       "lead_don_status": "external/co-author only",
-      "lead_home_department": "Not verified (WashU School of Medicine; first/corresponding author Watson, senior author Butt)",
+      "lead_home_department": "Medicine",
       "lead_flags": [
-        "lead department not verified; WashU Neurology co-author Ances; no DoN core or affiliate author identified"
+        "Lead taken as Medicine (senior author Butt, Division of Oncology); first/corresponding author Watson is in Emergency Medicine (not a registered id); Mechanical Engineering co-authors (Singamaneni, Liu); no DoN core or affiliate author identified"
       ],
       "participating_department_ids": [
-        "neurology"
-      ]
+        "neurology",
+        "anesthesiology"
+      ],
+      "lead_department_id": "medicine"
     },
     {
       "discovery_date": "2026-12-06",
@@ -10541,7 +10584,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-12-06",
@@ -10658,7 +10701,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-12-06",
@@ -10751,7 +10794,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-12-06",
@@ -10852,7 +10895,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-12-06",
@@ -10954,7 +10997,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-12-06",
@@ -11055,12 +11098,33 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-06",
+      "last_checked_at": "2026-12-13",
       "history": [
         {
           "date": "2026-12-06",
           "event": "created",
           "by": "Innovation Scout (weekly run 2026-12-06)"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "field_change",
+          "field": "lead_home_department",
+          "old": "Not verified (corresponding author Achilefu; WashU and UT Southwestern both listed)",
+          "new": "External (UT Southwestern; Achilefu lab, WashU Biomedical Engineering and Radiology co-affiliations)",
+          "by": "Innovation Scout (weekly run 2026-12-13)"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "field_change",
+          "field": "participating_department_ids",
+          "old": [
+            "neurosurgery"
+          ],
+          "new": [
+            "radiology",
+            "bme"
+          ],
+          "by": "Innovation Scout (weekly run 2026-12-13)"
         }
       ],
       "recommended_resources": [],
@@ -11092,7 +11156,7 @@
           "atlas_verified": true
         }
       ],
-      "originating_lab": "Achilefu lab with WashU Neurosurgery (Tang) and UT Southwestern co-authors",
+      "originating_lab": "Achilefu lab (UT Southwestern; WashU BME/Radiology co-authors)",
       "category": "fluorescence-guided resection and photodynamic therapy agent combination",
       "domain": "diagnostic",
       "source_evidence": [
@@ -11127,17 +11191,389 @@
       "observations_validated": "Public record: Bioengineering & Translational Medicine article 2026-12-02 (Crossref; CC BY 4.0; PMC13830948). Corresponding author Samuel Achilefu, last author; first author Haini Zhang; WashU Neurosurgery co-author Rui Tang. Results are preclinical (mouse models) as stated in the abstract. The paper states Figure 4a was created with BioRender; Figure 1 (used here) contains author data and chemical structures.",
       "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Lead department left unregistered because source affiliations for the corresponding author are inconsistent. Preclinical data only.",
       "translational_pathway": "Intraoperative guidance and adjuvant PDT for glioma (hypothesis)",
-      "next_action": "Verify lead affiliation; watch for clinical evaluation.",
+      "next_action": "Watch for clinical evaluation.",
       "neurotech_hub_relevant": false,
       "lead_don_status": "external/co-author only",
-      "lead_home_department": "Not verified (corresponding author Achilefu; WashU and UT Southwestern both listed)",
+      "lead_home_department": "External (UT Southwestern; Achilefu lab, WashU Biomedical Engineering and Radiology co-affiliations)",
       "lead_flags": [
-        "lead affiliation not verified; WashU Neurosurgery co-author Tang; no DoN core or affiliate author identified"
+        "Lead taken as external (UT Southwestern primary affiliation of senior author Achilefu); WashU Radiology and BME co-authors; no DoN core or affiliate author identified"
       ],
       "participating_department_ids": [
-        "neurosurgery"
+        "radiology",
+        "bme"
       ],
       "image_url": "images/don-2026-097.jpg"
+    },
+    {
+      "discovery_date": "2026-12-13",
+      "last_review_date": "2026-12-13",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-13)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "first_seen_at": "2026-12-13",
+      "last_checked_at": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-13)"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "image_added",
+          "by": "Innovation Scout (weekly run 2026-12-13)"
+        }
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "innovation_id": "DON-2026-098",
+      "name": "Spec2Track specification-driven compilation of deterministic behavior-tracking software",
+      "description": "Open-source framework in which biologists write a structured specification (arena geometry, optics, anatomy, invariants) plus 2-3 raw videos and zero pose labels, and a multimodal LLM compiles it once into frozen classical vision software with no neural weights or network dependencies. Across 10 assays (mice, dunnarts, zebrafish) the compiled trackers match human localization accuracy and run on one CPU core.",
+      "investigators": [
+        {
+          "name": "Daniel Kerschensteiner",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "DoN core faculty",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "J-Kang Chen",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (WashU trainee)",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Martha W. Bagnall",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "DoN core faculty",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Kerschensteiner lab (WashU Neuroscience) with Bagnall lab",
+      "category": "software",
+      "domain": "software",
+      "source_evidence": [
+        "https://doi.org/10.64898/2026.12.06.771725"
+      ],
+      "problem_solved": "Behavior tracking at scale needs manual labels or brittle, stochastic, costly foundation-model inference",
+      "technical_advantage": "No pose labels needed; frozen deterministic code with bit-identical repeatability; runs offline at a median 76.8 fps on one CPU core",
+      "difference_from_prior": "Compiles specification plus AI reasoning once into auditable classical software instead of supervised pose networks",
+      "maturity": "Preprint (bioRxiv Dec 2026)",
+      "first_public_date": "2026-12-09",
+      "date_precision": "day",
+      "publication_date": "2026-12-09",
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 80,
+        "usefulness": 75,
+        "reproducibility": 80,
+        "adoption": 60,
+        "score": 74,
+        "confidence": "Medium"
+      },
+      "commercial_potential": {
+        "novelty": 55,
+        "customer_need": 50,
+        "feasibility": 60,
+        "market": 35,
+        "scalability": 55,
+        "score": 51,
+        "confidence": "Low"
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public record: bioRxiv preprint v1 posted 2026-12-09 (bioRxiv API; corresponding author Daniel Kerschensteiner, Washington University in St. Louis). Claims as stated in the abstract: benchmarked across 3.19 million frames against DeepLabCut, SLEAP, SuperAnimal, SAM 2.1 and three-rater human annotation; wins 91.9% of contested disagreements. Not yet peer reviewed; code availability not independently verified.",
+      "inferences": "Scores are Scout estimates from the abstract. No patentability, FTO, IP ownership or commercial-value claims. Translational pathway and market notes are hypotheses, not validated.",
+      "translational_pathway": "Open-source release to behavior-neuroscience labs (hypothesis)",
+      "next_action": "Watch for peer-reviewed version and code release; Neurotech Hub could review reuse for lab behavior assays.",
+      "neurotech_hub_relevant": false,
+      "lead_don_status": "core",
+      "lead_home_department": "Neuroscience",
+      "lead_flags": [
+        "Kerschensteiner lab; DoN core co-author Bagnall; first public bioRxiv v1 2026-12-09 (CC BY per bioRxiv API)"
+      ],
+      "participating_department_ids": [],
+      "lead_department_id": "don",
+      "image_url": "images/don-2026-098.jpg"
+    },
+    {
+      "discovery_date": "2026-12-13",
+      "last_review_date": "2026-12-13",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-13)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "first_seen_at": "2026-12-13",
+      "last_checked_at": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-13)"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "image_added",
+          "by": "Innovation Scout (weekly run 2026-12-13)"
+        }
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "innovation_id": "DON-2026-099",
+      "name": "Gibbs-ringing-attenuated T1w/T2w-FLAIR laminar myelin MRI for charting cortical areas in macaque",
+      "description": "Cortical layer thickness-adjusted T1w/T2w-FLAIR imaging that attenuates Gibbs' ringing artefact in intracortical myelin contrast. Mapped onto 12 equivolumetric layers, validated against Gallyas myelin histology (over 80% of variance in laminar profiles), and used to derive a putative 182-area/subarea partition of the macaque cortex.",
+      "investigators": [
+        {
+          "name": "Joonas Autio",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "DoN core faculty",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "David C. Van Essen",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "DoN core faculty",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Matthew F. Glasser",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "DoN affiliate (Radiology)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Timothy S. Coalson",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Radiology)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Autio (WashU Neuroscience) with Hayashi lab (RIKEN) and Glasser/Van Essen",
+      "category": "imaging method",
+      "domain": "research-tool",
+      "source_evidence": [
+        "https://doi.org/10.1162/imag.a.1437",
+        "https://doi.org/10.1101/2024.09.27.615294"
+      ],
+      "problem_solved": "Conventional T1w/T2w ratio amplifies Gibbs ringing that mimics cortical layers, confounding laminar myelin MRI",
+      "technical_advantage": "Reduces Gibbs ringing in laminar myelin contrast; non-invasive layer-resolved mapping; validated against histology",
+      "difference_from_prior": "Exploits in-phase Gibbs pattern of T2w-FLAIR relative to T1w to improve layer-specific areal boundary detection",
+      "maturity": "Peer-reviewed (Imaging Neuroscience Dec 2026); preprint (bioRxiv Sep 2024)",
+      "first_public_date": "2024-09-28",
+      "date_precision": "day",
+      "publication_date": "2026-12-08",
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 65,
+        "usefulness": 70,
+        "reproducibility": 65,
+        "adoption": 55,
+        "score": 64,
+        "confidence": "Medium"
+      },
+      "commercial_potential": {
+        "novelty": 45,
+        "customer_need": 35,
+        "feasibility": 50,
+        "market": 25,
+        "scalability": 40,
+        "score": 39,
+        "confidence": "Low"
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public record: Imaging Neuroscience article, online 2026-12-08 (Europe PMC PMC13850163; Crossref), CC BY 4.0 per the article licence statement. Earlier bioRxiv preprint v1 posted 2024-09-28 (Europe PMC / bioRxiv API), so first_public_date is the preprint date. Results as stated in the abstract (macaque; histology comparison; 182-area partition).",
+      "inferences": "Scores are Scout estimates from the abstract. Lead department not assigned because the senior author is at RIKEN. No patentability, FTO, IP ownership or commercial-value claims. Translational pathway and market notes are hypotheses, not validated.",
+      "translational_pathway": "Method dissemination via HCP/Connectome Workbench-style tools (hypothesis)",
+      "next_action": "Watch for code/data release and application to human or other primate data.",
+      "neurotech_hub_relevant": false,
+      "lead_don_status": "affiliate",
+      "lead_home_department": "External (RIKEN; Hayashi lab)",
+      "lead_flags": [
+        "Lead taken as external (last author Hayashi, RIKEN); DoN core first author Autio and co-author Van Essen; DoN affiliate Glasser (Radiology)"
+      ],
+      "participating_department_ids": [
+        "don"
+      ],
+      "image_url": "images/don-2026-099.jpg"
+    },
+    {
+      "discovery_date": "2026-12-13",
+      "last_review_date": "2026-12-13",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-13)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "first_seen_at": "2026-12-13",
+      "last_checked_at": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-13)"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "image_added",
+          "by": "Innovation Scout (weekly run 2026-12-13)"
+        }
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "innovation_id": "DON-2026-100",
+      "name": "Awake motor-unit recordings of urethral sphincter and abdominal wall during voiding with Myomatrix arrays",
+      "description": "Flexible multichannel Myomatrix electrode arrays used to record individual motor units from the external urethral sphincter and external oblique abdominal muscle together with bladder pressure in awake male mice, comparing control and acute cystitis states.",
+      "investigators": [
+        {
+          "name": "Vijay K. Samineni",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Anesthesiology)",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Samineni lab (Anesthesiology, Washington University Pain Center)",
+      "category": "electrophysiology method/application",
+      "domain": "research-tool",
+      "source_evidence": [
+        "https://doi.org/10.64898/2026.12.02.770951"
+      ],
+      "problem_solved": "Motor-unit activity of pelvic organs during voiding had not been recorded in awake animals",
+      "technical_advantage": "Motor-unit resolution in awake animals; simultaneous bladder pressure; applied to cystitis model",
+      "difference_from_prior": "Applies flexible multichannel Myomatrix arrays to pelvic and abdominal muscles",
+      "maturity": "Preprint (bioRxiv Dec 2026)",
+      "first_public_date": "2026-12-03",
+      "date_precision": "day",
+      "publication_date": "2026-12-03",
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 55,
+        "usefulness": 55,
+        "reproducibility": 55,
+        "adoption": 50,
+        "score": 54,
+        "confidence": "Low"
+      },
+      "commercial_potential": {
+        "novelty": 35,
+        "customer_need": 30,
+        "feasibility": 40,
+        "market": 25,
+        "scalability": 35,
+        "score": 33,
+        "confidence": "Low"
+      },
+      "confidence": "Low",
+      "observations_validated": "Public record: bioRxiv preprint v1 posted 2026-12-03 (bioRxiv API, CC BY; corresponding author Vijay K. Samineni, Department of Anesthesiology, Washington University Pain Center). Claims as stated in the abstract; only the abstract was reviewed. Mainly a physiological finding that applies an existing array technology.",
+      "inferences": "Scores are low-confidence Scout estimates from the abstract. No patentability, FTO, IP ownership or commercial-value claims. Translational pathway and market notes are hypotheses, not validated.",
+      "translational_pathway": "Use in preclinical bladder and pelvic-floor studies (hypothesis)",
+      "next_action": "Watch for peer-reviewed version; low priority unless methods details show reusable protocol.",
+      "neurotech_hub_relevant": false,
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Anesthesiology",
+      "lead_flags": [
+        "No DoN core or affiliate author identified; neuroscience-related work led from Anesthesiology"
+      ],
+      "participating_department_ids": [],
+      "lead_department_id": "anesthesiology",
+      "image_url": "images/don-2026-100.jpg"
+    },
+    {
+      "discovery_date": "2026-12-13",
+      "last_review_date": "2026-12-13",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-13)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "first_seen_at": "2026-12-13",
+      "last_checked_at": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-13)"
+        }
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "innovation_id": "DON-2026-101",
+      "name": "Multi-modal single-nucleus, spatial and projection-tracing atlas of mouse ventromedial medulla neurons in cystitis",
+      "description": "Integrated single-nucleus and spatial transcriptomics, multiplexed projection tracing and activity profiling that define 36 neuronal subtypes in the mouse ventromedial medulla (VMM), with ascending and descending projections in distinct spatial territories and differential recruitment of sacral spinal-projecting populations in cystitis-induced bladder pain.",
+      "investigators": [
+        {
+          "name": "Vijay K. Samineni",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Anesthesiology)",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Samineni lab (Anesthesiology, Washington University Pain Center)",
+      "category": "cell atlas/open dataset",
+      "domain": "research-tool",
+      "source_evidence": [
+        "https://doi.org/10.64898/2026.12.03.770842"
+      ],
+      "problem_solved": "Functional specificity of broadly collateralized VMM neurons in pelvic interoception was unclear",
+      "technical_advantage": "36 VMM neuronal subtypes with projection and activity annotation; spatial territories",
+      "difference_from_prior": "Combines snRNA-seq, spatial transcriptomics, projection tracing and activity profiling in one framework",
+      "maturity": "Preprint (bioRxiv Dec 2026)",
+      "first_public_date": "2026-12-03",
+      "date_precision": "day",
+      "publication_date": "2026-12-03",
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 60,
+        "usefulness": 55,
+        "reproducibility": 55,
+        "adoption": 45,
+        "score": 54,
+        "confidence": "Low"
+      },
+      "commercial_potential": {
+        "novelty": 35,
+        "customer_need": 30,
+        "feasibility": 45,
+        "market": 25,
+        "scalability": 40,
+        "score": 35,
+        "confidence": "Low"
+      },
+      "confidence": "Low",
+      "observations_validated": "Public record: bioRxiv preprint v1 posted 2026-12-03 (bioRxiv API; corresponding author Vijay K. Samineni, Washington University in St. Louis). Claims as stated in the abstract; only the abstract was reviewed; data availability not verified.",
+      "inferences": "Scores are low-confidence Scout estimates from the abstract. No patentability, FTO, IP ownership or commercial-value claims. Translational pathway and market notes are hypotheses, not validated.",
+      "translational_pathway": "Open data resource for pain and pelvic-physiology labs (hypothesis)",
+      "next_action": "Watch for peer-reviewed version and data deposit.",
+      "neurotech_hub_relevant": false,
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Anesthesiology",
+      "lead_flags": [
+        "No DoN core or affiliate author identified; neuroscience-related work led from Anesthesiology; preprint licence is all rights reserved (no figure reuse)"
+      ],
+      "participating_department_ids": [],
+      "lead_department_id": "anesthesiology"
     }
   ],
   "changelog": [
@@ -11236,6 +11672,11 @@
       "date": "2026-12-06",
       "version": "1.3",
       "note": "Weekly run 2026-12-06 (window 2026-11-15..2026-12-06) with monthly reassessment of all 87 existing records. New: DON-2026-088 MYT1L dosage-resolved promoter MPRA (lead genetics, Dougherty), 089 ISOMPRA promoter-choice guidance for in vivo MPRAs (lead genetics, Dougherty), 090 family-based WGS framework for HLA and pharmacogenes in autism (lead genetics, Turner), 091 multiplexed PFLISA NfL/GFAP immunoassay (lead not verified; neurology participates), 092 precision imaging drug trials (lead neurology, Dosenbach; DoN affiliate Zorumski), 093 Hodge cyclic network gradients for epilepsy EEG (lead neurology, Struck), 094 7T multi-echo infant precision functional mapping (lead external, Minnesota; psychiatry participates), 095 tuber segmentation network external validation (lead external, Boston Childrens; DoN affiliate Wong; abstract not yet available, Low confidence), 096 smartphone gait speed from moving handheld video (lead external, Northwestern; neurosurgery participates), 097 LS301 NIR plus 5-ALA PpIX glioma guidance and dual-wavelength PDT (lead not verified; neurosurgery participates; CC BY figure). Updated: DON-2026-049 eLife reviewed preprint and Zenodo dataset/code sources added (reproducibility 60 to 65, SU 58 to 59; dates unchanged, still a preprint); DON-2026-038 eLife VOR source link added; DON-2026-073 CC BY Figure 1 image added. Monthly reassessment: bioRxiv/medRxiv published fields, Crossref relations and OpenAlex/Europe PMC title twins re-checked for all preprint records (no new journal versions); last_checked_at set to 2026-12-06 on all existing records. No top10 changes. No new department ids needed. lead_department_id counts now: anesthesiology=2, biology=4, bme=4, devbio=2, don=16, ese=1, genetics=4, medicine=1, neurology=5, neurosurgery=2, ophthalmology=1, otolaryngology=1, pathology=1, psychiatry=3, radiology=9; omitted on 41. Post-run: CC BY figures added via browser for DON-2026-048 (Fig. 1), 014 (Fig. 1), 084 (Fig. 2)."
+    },
+    {
+      "date": "2026-12-13",
+      "version": "1.3",
+      "note": "Weekly run 2026-12-13 (window 2026-11-22..2026-12-13). New: DON-2026-098 Spec2Track specification-driven behavior-tracking software compiler (lead don, Kerschensteiner; Bagnall co-author; CC BY figure pending browser), 099 Gibbs-ringing-attenuated T1w/T2w-FLAIR laminar myelin MRI (lead external RIKEN; DoN core Autio first author, Van Essen; first public bioRxiv 2024-09-28; CC BY figure), 100 awake motor-unit recordings of pelvic organs with Myomatrix arrays (lead anesthesiology, Samineni; CC BY figure pending browser), 101 ventromedial medulla multi-modal neuron atlas in cystitis (lead anesthesiology, Samineni; preprint licence prevents figure reuse). Updated: DON-2026-091 lead set to medicine (senior author Butt, Medicine/Oncology; corresponding author Watson is Emergency Medicine, not a registered id; participating neurology, anesthesiology); DON-2026-097 lead stays external (Achilefu primary affiliation UT Southwestern), participating corrected to radiology and bme, lead_home_department reworded; DON-2026-095 revisited, abstract still unavailable. Journal-version check of all preprint-only records (bioRxiv/medRxiv published fields, OpenAlex title twins): no new journal versions. last_checked_at set to 2026-12-13 on all existing records. No top10 changes. Unregistered departments seen: Emergency Medicine. lead_department_id counts now: anesthesiology=4, biology=4, bme=4, devbio=2, don=17, ese=1, genetics=4, medicine=2, neurology=5, neurosurgery=2, ophthalmology=1, otolaryngology=1, pathology=1, psychiatry=3, radiology=9; omitted on 41."
     }
   ]
 }
