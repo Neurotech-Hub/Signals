@@ -20,7 +20,7 @@
     "file": "images/don-2026-008.jpg",
     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12738079/",
     "figure": "Figure 1",
-    "credit": "Cohen-Bodénès et al., BIO-PROTOCOL (2025), Figure 1, doi:10.21769/bioprotoc.5540. CC BY 4.0.",
+    "credit": "Cohen-Bod\u00e9n\u00e8s et al., BIO-PROTOCOL (2025), Figure 1, doi:10.21769/bioprotoc.5540. CC BY 4.0.",
     "license": "CC BY 4.0"
   },
   {
@@ -132,7 +132,7 @@
     "file": "images/don-2026-036.jpg",
     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13074979/",
     "figure": "Figure 3",
-    "credit": "Medina‐López et al., Current Protocols (2026), Figure 3, doi:10.1002/cpz1.70363. CC BY 4.0.",
+    "credit": "Medina\u2010L\u00f3pez et al., Current Protocols (2026), Figure 3, doi:10.1002/cpz1.70363. CC BY 4.0.",
     "license": "CC BY 4.0"
   },
   {
@@ -342,5 +342,32 @@
     "figure": "Fig. 1",
     "credit": "Kawatani M, Liu F, Zhang Y, et al., Motor-unit organization of the pelvic organs during voiding (bioRxiv preprint, 2026), doi:10.64898/2026.12.02.770951",
     "license": "CC BY 4.0"
+  },
+  {
+    "innovation_id": "DON-2026-103",
+    "file": "images/don-2026-103.jpg",
+    "figure": "Fig. 1",
+    "source": "Yang Y, Weixel C, Hu Z, et al., Sonogenetic-PET Maps Brain-wide and Peripheral Metabolic Responses to Genetically Defined Neural Activation (Advanced Science, 2026), doi:10.1002/advs.79308, PMC13875117",
+    "license": "CC BY 4.0",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13875117/",
+    "added": "2026-12-22"
+  },
+  {
+    "innovation_id": "DON-2026-105",
+    "file": "images/don-2026-105.jpg",
+    "figure": "Fig. 1",
+    "source": "Shu H-J, Xu Y, Qian M, et al., A nonclassical neuroactive steroid exhibiting potent, efficacious GABAA receptor agonism and NMDA receptor inhibition (Journal of Neuroendocrinology, 2026), doi:10.1111/jne.70353, PMC13849500",
+    "license": "CC BY 4.0",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13849500/",
+    "added": "2026-12-22"
+  },
+  {
+    "innovation_id": "DON-2026-108",
+    "file": "images/don-2026-108.jpg",
+    "figure": "Fig. 1",
+    "source": "Evans JO, Speh EL, Eggebrecht AT, Dehghani H, Cao J, Data-driven image enhancement for high-density diffuse optical tomography for human retinotopy (PLoS ONE, 2026), doi:10.1371/journal.pone.0364458, PMC13869116",
+    "license": "CC BY 4.0",
+    "source_url": "https://doi.org/10.1371/journal.pone.0364458",
+    "added": "2026-12-22"
   }
 ]

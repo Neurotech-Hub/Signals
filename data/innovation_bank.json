@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-13",
+  "generated": "2026-12-22",
   "scope": "DoN pilot",
   "extensible_scopes": [
     "DoN",
@@ -124,7 +124,7 @@
       "first_public_date": "2026-02-17",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -232,7 +232,7 @@
       "first_public_date": "2025-04-15",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "participating_department_ids": [
         "don"
       ]
@@ -245,7 +245,7 @@
         {
           "name": "Matthew Glasser",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Radiology)",
           "authorship_role": "senior/corresponding",
           "atlas_verified": false
         },
@@ -317,8 +317,8 @@
       "next_action": "Talk with Glasser/Van Essen about the DRUMS release plan, license and clinical (presurgical mapping) use; DEP check with neuroimaging software vendors.",
       "top10": false,
       "discovery_date": "2026-10-24",
-      "last_review_date": "2026-11-10",
-      "reviewed_by": "Innovation Scout (automated pilot)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -342,6 +342,12 @@
             "affiliate",
             "Radiology (Glasser; core co-author Van Essen)"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "updated joint/non-DoN investigator don_role"
         }
       ],
       "lead_don_status": "affiliate",
@@ -353,7 +359,7 @@
       "first_public_date": "2026-09-06",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "participating_department_ids": [
         "don"
       ],
@@ -367,7 +373,7 @@
         {
           "name": "Matthew Glasser",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Radiology)",
           "authorship_role": "senior/corresponding",
           "atlas_verified": false
         },
@@ -427,8 +433,8 @@
       "next_action": "Bundle with DRUMS conversation",
       "top10": false,
       "discovery_date": "2026-10-24",
-      "last_review_date": "2026-11-10",
-      "reviewed_by": "Innovation Scout (automated pilot)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -452,6 +458,12 @@
             "affiliate",
             "Radiology (Glasser; core co-author Van Essen)"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "updated joint/non-DoN investigator don_role"
         }
       ],
       "lead_don_status": "affiliate",
@@ -463,7 +475,7 @@
       "first_public_date": "2025-05-03",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "participating_department_ids": [
         "don"
       ],
@@ -608,7 +620,7 @@
       "first_public_date": "2024-12-13",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -758,7 +770,7 @@
       "first_public_date": "2026-01-27",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -869,7 +881,7 @@
       "first_public_date": "2026-05-23",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "participating_department_ids": [
         "don"
       ]
@@ -992,7 +1004,7 @@
       "first_public_date": "2025",
       "date_precision": "year",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "participating_department_ids": [
         "don"
       ],
@@ -1117,7 +1129,7 @@
       "first_public_date": "2026-05-20",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "lead_department_id": "don",
       "participating_department_ids": [],
       "score_flags": [
@@ -1352,7 +1364,7 @@
       "first_public_date": "2026-08-31",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "participating_department_ids": [
         "don"
       ],
@@ -1513,7 +1525,7 @@
       "first_public_date": "2026-10-12",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "lead_department_id": "don",
       "participating_department_ids": [],
       "score_flags": [
@@ -1633,7 +1645,7 @@
       "first_public_date": "2025-05-09",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -1733,7 +1745,7 @@
       "first_public_date": "2026-03-16",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "participating_department_ids": [
         "don"
       ]
@@ -1853,7 +1865,7 @@
       "first_public_date": "2024-08-16",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "lead_department_id": "don",
       "participating_department_ids": [],
       "image_url": "images/don-2026-014.jpg"
@@ -1987,7 +1999,7 @@
       "first_public_date": "2026-01-30",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -2084,7 +2096,7 @@
       "first_public_date": "2026-01-09",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "participating_department_ids": [
         "don"
       ]
@@ -2183,7 +2195,7 @@
       "first_public_date": "2026-02-09",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "participating_department_ids": [
         "don"
       ]
@@ -2291,7 +2303,7 @@
       "first_public_date": "2025",
       "date_precision": "year",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "participating_department_ids": [
         "don"
       ]
@@ -2304,7 +2316,7 @@
         {
           "name": "Dennis Barbour",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Biomedical Engineering)",
           "authorship_role": "senior/corresponding",
           "atlas_verified": false
         }
@@ -2386,8 +2398,8 @@
       "next_action": "Ask Barbour about clinical validation, the mHealth pathway, and how this relates to the lab's earlier active-learning assessment work.",
       "top10": false,
       "discovery_date": "2026-10-24",
-      "last_review_date": "2026-11-10",
-      "reviewed_by": "Innovation Scout (automated pilot)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -2421,19 +2433,23 @@
             "DON-2026-044"
           ],
           "note": "Sibling DLVM/DALE paper added as DON-2026-044"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['don']->[]; updated joint/non-DoN investigator don_role"
         }
       ],
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "Biomedical Engineering",
       "lead_flags": [],
       "publication_date": "2025-10-01",
       "first_public_date": "2025-10-01",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
-      "participating_department_ids": [
-        "don"
-      ],
+      "last_checked_at": "2026-12-22",
+      "participating_department_ids": [],
       "lead_department_id": "bme"
     },
     {
@@ -2444,7 +2460,7 @@
         {
           "name": "Gammon Earhart",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Physical Therapy)",
           "authorship_role": "co-author",
           "atlas_verified": false
         }
@@ -2515,8 +2531,8 @@
       "next_action": "Ask about false-positive reduction and real-time cueing",
       "top10": false,
       "discovery_date": "2026-10-24",
-      "last_review_date": "2026-10-25",
-      "reviewed_by": "Innovation Scout (automated pilot)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -2538,9 +2554,15 @@
             "external/co-author only",
             "Neurology (Mazzoni; verify)"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['don']->[]; updated joint/non-DoN investigator don_role"
         }
       ],
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "Program in Physical Therapy",
       "lead_flags": [],
       "publication_date": "2024-12-28",
@@ -2548,10 +2570,8 @@
       "first_public_date": "2024-12-28",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
-      "participating_department_ids": [
-        "don"
-      ]
+      "last_checked_at": "2026-12-22",
+      "participating_department_ids": []
     },
     {
       "innovation_id": "DON-2026-021",
@@ -2561,7 +2581,7 @@
         {
           "name": "Robert Gereau",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Anesthesiology)",
           "authorship_role": "senior/corresponding",
           "atlas_verified": false
         }
@@ -2640,8 +2660,8 @@
       "next_action": "Meet Gereau lab on multi-site adoption and kit distribution; Neurotech Hub to review BOM/manufacturability; OTM to talk through open-source license choice.",
       "top10": false,
       "discovery_date": "2026-10-24",
-      "last_review_date": "2026-11-10",
-      "reviewed_by": "Innovation Scout (automated pilot)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -2663,19 +2683,23 @@
             "affiliate",
             "Anesthesiology"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['don']->[]; updated joint/non-DoN investigator don_role"
         }
       ],
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "Anesthesiology",
       "lead_flags": [],
       "publication_date": "2026-09-24",
       "first_public_date": "2026-09-24",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
-      "participating_department_ids": [
-        "don"
-      ],
+      "last_checked_at": "2026-12-22",
+      "participating_department_ids": [],
       "lead_department_id": "anesthesiology"
     },
     {
@@ -2686,7 +2710,7 @@
         {
           "name": "Matthew Glasser",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Radiology)",
           "authorship_role": "co-author",
           "atlas_verified": false
         }
@@ -2741,8 +2765,8 @@
       "next_action": "Low WashU ownership; monitor only",
       "top10": false,
       "discovery_date": "2026-10-24",
-      "last_review_date": "2026-11-10",
-      "reviewed_by": "Innovation Scout (automated pilot)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -2764,9 +2788,15 @@
             "external/co-author only",
             "External (Western University; Khan lab)"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['don']->['radiology']; updated joint/non-DoN investigator don_role"
         }
       ],
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "External (Western University; Khan lab)",
       "lead_flags": [],
       "publication_date": "2026-07-27",
@@ -2774,9 +2804,9 @@
       "first_public_date": "2026-07-27",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "participating_department_ids": [
-        "don"
+        "radiology"
       ]
     },
     {
@@ -2787,7 +2817,7 @@
         {
           "name": "Manu Goyal",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Radiology)",
           "authorship_role": "co-author",
           "atlas_verified": false
         }
@@ -2842,8 +2872,8 @@
       "next_action": "Monitor; potential adoption in WashU PET studies",
       "top10": false,
       "discovery_date": "2026-10-24",
-      "last_review_date": "2026-10-25",
-      "reviewed_by": "Innovation Scout (automated pilot)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -2865,18 +2895,24 @@
             "external/co-author only",
             "External (Univ. of Padova; Bertoldo lab)"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['don']->['radiology']; updated joint/non-DoN investigator don_role"
         }
       ],
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "External (Univ. of Padova; Bertoldo lab)",
       "lead_flags": [],
       "publication_date": "2024-12-24",
       "first_public_date": "2024-12-24",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "participating_department_ids": [
-        "don"
+        "radiology"
       ]
     },
     {
@@ -2887,7 +2923,7 @@
         {
           "name": "Manu Goyal",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Radiology)",
           "authorship_role": "co-author",
           "atlas_verified": false
         }
@@ -2958,8 +2994,8 @@
       "next_action": "Ask about prospective validation",
       "top10": false,
       "discovery_date": "2026-10-24",
-      "last_review_date": "2026-10-25",
-      "reviewed_by": "Innovation Scout (automated pilot)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -2981,19 +3017,23 @@
             "external/co-author only",
             "Radiology (Nazeri; verify)"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['don']->[]; updated joint/non-DoN investigator don_role"
         }
       ],
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "Radiology",
       "lead_flags": [],
       "publication_date": "2026-05-06",
       "first_public_date": "2025-07-16",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
-      "participating_department_ids": [
-        "don"
-      ],
+      "last_checked_at": "2026-12-22",
+      "participating_department_ids": [],
       "lead_department_id": "radiology"
     },
     {
@@ -3004,7 +3044,7 @@
         {
           "name": "Erik Herzog",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Biology)",
           "authorship_role": "co-author",
           "atlas_verified": false
         }
@@ -3013,12 +3053,13 @@
       "category": "analysis metric",
       "domain": "diagnostic",
       "source_evidence": [
+        "https://doi.org/10.1177/07487304261511226",
         "https://doi.org/10.64898/2026.02.23.26346831"
       ],
       "problem_solved": "Cosinor/JTK outputs hard to integrate clinically",
       "technical_advantage": "Single value for stats/ML pipelines",
       "difference_from_prior": "Model-free scalar vs. multi-parameter fits",
-      "maturity": "Preprint (medRxiv Feb 2026)",
+      "maturity": "Peer-reviewed (Journal of Biological Rhythms Dec 2026); preprint (medRxiv Feb 2026)",
       "stage_code_estimate": "s3",
       "scientific_utility": {
         "novelty": 55,
@@ -3036,7 +3077,7 @@
         "score": 46
       },
       "confidence": "Medium",
-      "observations_validated": "Public record: Preprint (medRxiv 2026). Claims as stated in abstract/source.",
+      "observations_validated": "Public record: Preprint (medRxiv 2026). Claims as stated in abstract/source. Update 2026-12-22: published peer-reviewed in Journal of Biological Rhythms (2026-12-18, doi:10.1177/07487304261511226).",
       "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims.",
       "translational_pathway": "Open metric/code",
       "recommended_resources": [
@@ -3058,8 +3099,8 @@
       "next_action": "Monitor",
       "top10": false,
       "discovery_date": "2026-10-24",
-      "last_review_date": "2026-11-10",
-      "reviewed_by": "Innovation Scout (automated pilot)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -3081,19 +3122,30 @@
             "external/co-author only",
             "Medicine (Mitreva lab; verify)"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "event": "journal_version_added",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "Published peer-reviewed in Journal of Biological Rhythms (2026-12-18, doi:10.1177/07487304261511226); first_public_date retained as 2026-02-24."
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['biology', 'don', 'pbs']->['biology', 'pbs']; updated joint/non-DoN investigator don_role"
         }
       ],
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "Medicine",
       "lead_flags": [],
-      "publication_date": "2026-02-24",
+      "publication_date": "2026-12-18",
       "first_public_date": "2026-02-24",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "participating_department_ids": [
         "biology",
-        "don",
         "pbs"
       ],
       "lead_department_id": "medicine"
@@ -3106,7 +3158,7 @@
         {
           "name": "Jonathan Kipnis",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Pathology & Immunology)",
           "authorship_role": "co-author",
           "atlas_verified": false
         }
@@ -3187,8 +3239,8 @@
       "next_action": "Ask Randolph/Kipnis about reagent-kit interest and offering ADAPT-3D as a core service alongside the lightsheet protocol (DON-2026-013).",
       "top10": false,
       "discovery_date": "2026-10-24",
-      "last_review_date": "2026-10-25",
-      "reviewed_by": "Innovation Scout (automated pilot)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -3212,9 +3264,15 @@
             "external/co-author only",
             "Pathology & Immunology (Randolph lab)"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['don']->[]; updated joint/non-DoN investigator don_role"
         }
       ],
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "Pathology & Immunology",
       "lead_flags": [],
       "publication_date": "2025-08-29",
@@ -3222,10 +3280,8 @@
       "first_public_date": "2025-03-24",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
-      "participating_department_ids": [
-        "don"
-      ],
+      "last_checked_at": "2026-12-22",
+      "participating_department_ids": [],
       "lead_department_id": "pathology"
     },
     {
@@ -3236,7 +3292,7 @@
         {
           "name": "Alexxai Kravitz",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Psychiatry)",
           "authorship_role": "senior/corresponding",
           "atlas_verified": false
         }
@@ -3292,8 +3348,8 @@
       "next_action": "Confirm hardware basis and open release",
       "top10": false,
       "discovery_date": "2026-10-24",
-      "last_review_date": "2026-10-27",
-      "reviewed_by": "Innovation Scout (automated pilot)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -3323,9 +3379,15 @@
           "old": "2025-08-26",
           "new": "2026-03-30",
           "note": "peer-reviewed version added"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['don']->[]; updated joint/non-DoN investigator don_role"
         }
       ],
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "Psychiatry",
       "lead_flags": [],
       "publication_date": "2026-03-30",
@@ -3333,10 +3395,8 @@
       "first_public_date": "2025-08-26",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
-      "participating_department_ids": [
-        "don"
-      ],
+      "last_checked_at": "2026-12-22",
+      "participating_department_ids": [],
       "lead_department_id": "psychiatry"
     },
     {
@@ -3347,7 +3407,7 @@
         {
           "name": "Qin Liu",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Anesthesiology)",
           "authorship_role": "co-author",
           "atlas_verified": false
         }
@@ -3413,8 +3473,8 @@
       "next_action": "Ask about pharma screening interest",
       "top10": false,
       "discovery_date": "2026-10-24",
-      "last_review_date": "2026-10-25",
-      "reviewed_by": "Innovation Scout (automated pilot)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -3436,19 +3496,24 @@
             "external/co-author only",
             "Ophthalmology (A. Huang; verify)"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['anesthesiology', 'don']->['anesthesiology']; updated joint/non-DoN investigator don_role"
         }
       ],
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "Ophthalmology",
       "lead_flags": [],
       "publication_date": "2026-01",
       "first_public_date": "2026-01",
       "date_precision": "month",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "participating_department_ids": [
-        "anesthesiology",
-        "don"
+        "anesthesiology"
       ],
       "lead_department_id": "ophthalmology"
     },
@@ -3460,7 +3525,7 @@
         {
           "name": "Liu Lin Thio",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Neurology)",
           "authorship_role": "co-author",
           "atlas_verified": false
         }
@@ -3514,8 +3579,8 @@
       "next_action": "Low WashU ownership; monitor",
       "top10": false,
       "discovery_date": "2026-10-24",
-      "last_review_date": "2026-10-25",
-      "reviewed_by": "Innovation Scout (automated pilot)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -3537,9 +3602,15 @@
             "external/co-author only",
             "External (MGH; Westover lab)"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['don']->['neurology']; updated joint/non-DoN investigator don_role"
         }
       ],
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "External (MGH; Westover lab)",
       "lead_flags": [],
       "publication_date": "2025-05-03",
@@ -3547,9 +3618,9 @@
       "first_public_date": "2025-05-03",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "participating_department_ids": [
-        "don"
+        "neurology"
       ]
     },
     {
@@ -3560,7 +3631,7 @@
         {
           "name": "Jon Willie",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Neurosurgery)",
           "authorship_role": "co-author",
           "atlas_verified": false
         }
@@ -3630,8 +3701,8 @@
       "next_action": "Clarify WashU role (Willie moved from Emory)",
       "top10": false,
       "discovery_date": "2026-10-24",
-      "last_review_date": "2026-10-25",
-      "reviewed_by": "Innovation Scout (automated pilot)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -3653,9 +3724,15 @@
             "external/co-author only",
             "External (Emory; Miocinovic lab)"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['don']->['neurosurgery']; updated joint/non-DoN investigator don_role"
         }
       ],
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "External (Emory; Miocinovic lab)",
       "lead_flags": [],
       "publication_date": "2025-12",
@@ -3663,9 +3740,9 @@
       "first_public_date": "2025-08-28",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "participating_department_ids": [
-        "don"
+        "neurosurgery"
       ]
     },
     {
@@ -3803,7 +3880,7 @@
       "first_public_date": "2026-08-23",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -3896,7 +3973,7 @@
       "first_public_date": "2024-08-15",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -4004,7 +4081,7 @@
       "first_public_date": "2025-04-20",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "participating_department_ids": [
         "don"
       ]
@@ -4102,7 +4179,7 @@
       "first_public_date": "2024-05-17",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "participating_department_ids": [
         "don"
       ]
@@ -4236,7 +4313,7 @@
       "first_public_date": "2024-03-03",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "lead_department_id": "don",
       "participating_department_ids": [],
       "investigator_brief": {
@@ -4341,7 +4418,7 @@
       "first_public_date": "2026-04-13",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -4461,7 +4538,7 @@
       "first_public_date": "2025-06-17",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -4573,7 +4650,7 @@
       "first_public_date": "2023-12-21",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
@@ -4661,14 +4738,14 @@
       "first_public_date": "2024-11-27",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "lead_department_id": "don",
       "participating_department_ids": []
     },
     {
       "discovery_date": "2026-10-27",
-      "last_review_date": "2026-11-10",
-      "reviewed_by": "Innovation Scout (QC missed-item pass)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -4676,12 +4753,18 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-10-27",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-10-27",
           "event": "created",
           "by": "Innovation Scout QC (missed-item pass)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "updated joint/non-DoN investigator don_role"
         }
       ],
       "lead_flags": [
@@ -4694,7 +4777,7 @@
         {
           "name": "Alexxai Kravitz",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Psychiatry)",
           "authorship_role": "senior/corresponding",
           "atlas_verified": false
         },
@@ -4821,8 +4904,8 @@
     },
     {
       "discovery_date": "2026-10-27",
-      "last_review_date": "2026-10-27",
-      "reviewed_by": "Innovation Scout (QC missed-item pass)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -4830,12 +4913,18 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-10-27",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-10-27",
           "event": "created",
           "by": "Innovation Scout QC (missed-item pass)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['anesthesiology', 'don']->['anesthesiology']; updated joint/non-DoN investigator don_role"
         }
       ],
       "lead_flags": [
@@ -4855,7 +4944,7 @@
         {
           "name": "Robert Gereau",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Anesthesiology)",
           "authorship_role": "co-corresponding",
           "atlas_verified": false
         },
@@ -4971,15 +5060,14 @@
         ],
         "note": "Do not contact automatically. Respect the investigator's goals; open dissemination is a valid outcome."
       },
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "External (Northwestern University; Rogers lab)",
       "publication_date": "2024-10-23",
       "image_url": "images/don-2026-041.jpg",
       "first_public_date": "2024-07-02",
       "date_precision": "day",
       "participating_department_ids": [
-        "anesthesiology",
-        "don"
+        "anesthesiology"
       ]
     },
     {
@@ -4993,7 +5081,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-10-27",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-10-27",
@@ -5138,8 +5226,8 @@
     },
     {
       "discovery_date": "2026-10-27",
-      "last_review_date": "2026-10-27",
-      "reviewed_by": "Innovation Scout (QC missed-item pass)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -5147,12 +5235,18 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-10-27",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-10-27",
           "event": "created",
           "by": "Innovation Scout QC (missed-item pass)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "updated joint/non-DoN investigator don_role"
         }
       ],
       "lead_flags": [],
@@ -5163,7 +5257,7 @@
         {
           "name": "Robert Gereau",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Anesthesiology)",
           "authorship_role": "senior",
           "atlas_verified": false
         },
@@ -5258,8 +5352,8 @@
     },
     {
       "discovery_date": "2026-11-01",
-      "last_review_date": "2026-11-01",
-      "reviewed_by": "Innovation Scout (weekly run)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -5267,12 +5361,18 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-01",
           "event": "created",
           "by": "Innovation Scout (weekly run 2026-11-01)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['don']->[]; updated joint/non-DoN investigator don_role"
         }
       ],
       "lead_flags": [],
@@ -5283,7 +5383,7 @@
         {
           "name": "Dennis Barbour",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Biomedical Engineering)",
           "authorship_role": "senior/corresponding",
           "atlas_verified": false
         },
@@ -5377,21 +5477,19 @@
       "related_innovations": [
         "DON-2026-019"
       ],
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "Biomedical Engineering",
       "publication_date": "2026-10-05",
       "first_public_date": "2025-10-01",
       "date_precision": "day",
       "lead_department_id": "bme",
-      "participating_department_ids": [
-        "don"
-      ],
+      "participating_department_ids": [],
       "image_url": "images/don-2026-044.jpg"
     },
     {
       "discovery_date": "2026-11-01",
-      "last_review_date": "2026-11-01",
-      "reviewed_by": "Innovation Scout (weekly run)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -5399,12 +5497,18 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-01",
           "event": "created",
           "by": "Innovation Scout (weekly run 2026-11-01)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['don', 'neurology']->['neurology']; updated joint/non-DoN investigator don_role"
         }
       ],
       "lead_flags": [
@@ -5431,14 +5535,14 @@
         {
           "name": "Manu Goyal",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Radiology)",
           "authorship_role": "co-author",
           "atlas_verified": false
         },
         {
           "name": "Marcus Raichle",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Radiology)",
           "authorship_role": "co-author",
           "atlas_verified": false
         },
@@ -5517,22 +5621,21 @@
       "next_action": "Note as a data resource; link to imaging-method records if they use KARI.",
       "neurotech_hub_relevant": false,
       "related_innovations": [],
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "Radiology",
       "publication_date": "2026-10-20",
       "first_public_date": "2025-11-07",
       "date_precision": "day",
       "lead_department_id": "radiology",
       "participating_department_ids": [
-        "don",
         "neurology"
       ],
       "image_url": "images/don-2026-045.jpg"
     },
     {
       "discovery_date": "2026-11-01",
-      "last_review_date": "2026-11-01",
-      "reviewed_by": "Innovation Scout (Biology department pass)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -5540,16 +5643,22 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-01",
           "event": "created",
           "by": "Innovation Scout (Biology department pass 2026-11-01)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "updated joint/non-DoN investigator don_role; cleaned stale DoN affiliate note in lead_flags"
         }
       ],
       "lead_flags": [
-        "lead in Biology (neuroscience-related); Herzog is a DoN affiliate"
+        "lead in Biology (neuroscience-related)"
       ],
       "innovation_id": "DON-2026-046",
       "name": "Daily locomotor-activity monitoring as a progression readout in glioblastoma (wheel-running and wrist actigraphy)",
@@ -5558,7 +5667,7 @@
         {
           "name": "Erik D. Herzog",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate (Biology)",
+          "don_role": "none (Biology)",
           "authorship_role": "senior/corresponding",
           "atlas_verified": false
         },
@@ -5667,8 +5776,8 @@
     },
     {
       "discovery_date": "2026-11-01",
-      "last_review_date": "2026-11-01",
-      "reviewed_by": "Innovation Scout (Biology department pass)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -5676,16 +5785,22 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-01",
           "event": "created",
           "by": "Innovation Scout (Biology department pass 2026-11-01)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "updated joint/non-DoN investigator don_role; cleaned stale DoN affiliate note in lead_flags"
         }
       ],
       "lead_flags": [
-        "lead in Biology (neuroscience-related); Herzog is a DoN affiliate",
+        "lead in Biology (neuroscience-related)",
         "participant Electrical and Systems Engineering is not a registered department id"
       ],
       "innovation_id": "DON-2026-047",
@@ -5695,7 +5810,7 @@
         {
           "name": "Erik D. Herzog",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate (Biology)",
+          "don_role": "none (Biology)",
           "authorship_role": "senior/corresponding",
           "atlas_verified": false
         },
@@ -5791,8 +5906,8 @@
     },
     {
       "discovery_date": "2026-11-01",
-      "last_review_date": "2026-11-01",
-      "reviewed_by": "Innovation Scout (Biology department pass)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -5800,12 +5915,18 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-01",
           "event": "created",
           "by": "Innovation Scout (Biology department pass 2026-11-01)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "updated joint/non-DoN investigator don_role"
         }
       ],
       "lead_flags": [
@@ -5819,7 +5940,7 @@
         {
           "name": "Erik D. Herzog",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate (Biology)",
+          "don_role": "none (Biology)",
           "authorship_role": "senior/corresponding",
           "atlas_verified": false
         },
@@ -5899,8 +6020,8 @@
     },
     {
       "discovery_date": "2026-11-01",
-      "last_review_date": "2026-11-10",
-      "reviewed_by": "Innovation Scout (Biology department pass)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -5908,7 +6029,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-01",
@@ -5919,10 +6040,16 @@
           "date": "2026-12-06",
           "event": "updated: eLife reviewed preprint and Zenodo dataset sources added; reproducibility 60 to 65 for public data and code",
           "by": "Innovation Scout (weekly run 2026-12-06)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "updated joint/non-DoN investigator don_role; cleaned stale DoN affiliate note in lead_flags"
         }
       ],
       "lead_flags": [
-        "lead in Biology (neuroscience-related); Hengen is a DoN affiliate",
+        "lead in Biology (neuroscience-related)",
         "merged record: two preprints"
       ],
       "innovation_id": "DON-2026-049",
@@ -5932,7 +6059,7 @@
         {
           "name": "Keith B. Hengen",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate (Biology)",
+          "don_role": "none (Biology)",
           "authorship_role": "senior/corresponding",
           "atlas_verified": false
         },
@@ -6030,8 +6157,8 @@
     },
     {
       "discovery_date": "2026-11-01",
-      "last_review_date": "2026-11-10",
-      "reviewed_by": "Innovation Scout (Biology department pass)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -6039,7 +6166,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-01",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-01",
@@ -6076,6 +6203,12 @@
           "old": "external",
           "new": "external/co-author only",
           "note": "Contract value: no don on record means \"external/co-author only\" (was the non-contract value \"external\")"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "updated joint/non-DoN investigator don_role"
         }
       ],
       "lead_flags": [
@@ -6102,7 +6235,7 @@
         {
           "name": "Keith B. Hengen",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate (Biology)",
+          "don_role": "none (Biology)",
           "authorship_role": "co-author",
           "atlas_verified": false
         }
@@ -6164,7 +6297,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-02",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-02",
@@ -6270,7 +6403,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-02",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-02",
@@ -6388,7 +6521,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-02",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-02",
@@ -6502,7 +6635,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-08",
@@ -6655,7 +6788,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-08",
@@ -6765,7 +6898,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-08",
@@ -6899,8 +7032,8 @@
     },
     {
       "discovery_date": "2026-11-08",
-      "last_review_date": "2026-11-10",
-      "reviewed_by": "Innovation Scout (weekly run 2026-11-08)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -6908,12 +7041,18 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-08",
           "event": "created",
           "by": "Innovation Scout (weekly run 2026-11-08)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['don', 'neurology']->['neurology']; updated joint/non-DoN investigator don_role"
         }
       ],
       "lead_flags": [
@@ -6933,7 +7072,7 @@
         {
           "name": "Eric C. Leuthardt",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Neurosurgery)",
           "authorship_role": "co-author/corresponding",
           "atlas_verified": false
         },
@@ -7006,14 +7145,13 @@
       "next_action": "Confirm public code URL; watch for closed-loop stimulation use.",
       "neurotech_hub_relevant": true,
       "related_innovations": [],
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "Neurosurgery",
       "publication_date": "2026-11-03",
       "first_public_date": "2026-11-03",
       "date_precision": "day",
       "lead_department_id": "neurosurgery",
       "participating_department_ids": [
-        "don",
         "neurology"
       ]
     },
@@ -7028,7 +7166,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-08",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-08",
@@ -7160,7 +7298,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-10",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-10",
@@ -7255,7 +7393,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-10",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-10",
@@ -7355,7 +7493,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-10",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-10",
@@ -7472,7 +7610,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-15",
@@ -7578,7 +7716,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-15",
@@ -7661,8 +7799,8 @@
     },
     {
       "discovery_date": "2026-11-15",
-      "last_review_date": "2026-11-15",
-      "reviewed_by": "Innovation Scout (weekly run 2026-11-15)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -7670,12 +7808,18 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-15",
           "event": "created",
           "by": "Innovation Scout (weekly run 2026-11-15)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "updated joint/non-DoN investigator don_role"
         }
       ],
       "recommended_resources": [],
@@ -7709,7 +7853,7 @@
         {
           "name": "Matthew Glasser",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate (Radiology)",
+          "don_role": "none (Radiology)",
           "authorship_role": "co-author",
           "atlas_verified": true
         },
@@ -7778,7 +7922,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-15",
@@ -7873,7 +8017,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-15",
@@ -7982,7 +8126,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-15",
@@ -8079,8 +8223,8 @@
     },
     {
       "discovery_date": "2026-11-15",
-      "last_review_date": "2026-11-15",
-      "reviewed_by": "Innovation Scout (weekly run 2026-11-15)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -8088,12 +8232,18 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-15",
           "event": "created",
           "by": "Innovation Scout (weekly run 2026-11-15)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['don']->[]; updated joint/non-DoN investigator don_role"
         }
       ],
       "recommended_resources": [],
@@ -8120,7 +8270,7 @@
         {
           "name": "Joel S. Perlmutter",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate (Neurology)",
+          "don_role": "none (Neurology)",
           "authorship_role": "co-author",
           "atlas_verified": true
         }
@@ -8160,15 +8310,13 @@
       "translational_pathway": "Objective outcome measure for clinics and dystonia trials (hypothesis)",
       "next_action": "Watch for peer-reviewed version and code release.",
       "neurotech_hub_relevant": true,
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "Neurology",
       "lead_flags": [
         "lead outside DoN (Neurology); DoN affiliate Perlmutter (Neuroscience appointment) co-author"
       ],
       "lead_department_id": "neurology",
-      "participating_department_ids": [
-        "don"
-      ]
+      "participating_department_ids": []
     },
     {
       "discovery_date": "2026-11-15",
@@ -8181,7 +8329,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-15",
@@ -8279,7 +8427,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-15",
@@ -8371,7 +8519,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-15",
@@ -8462,7 +8610,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-22",
@@ -8579,8 +8727,8 @@
     },
     {
       "discovery_date": "2026-11-22",
-      "last_review_date": "2026-11-22",
-      "reviewed_by": "Innovation Scout (weekly run 2026-11-22)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -8588,7 +8736,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-22",
@@ -8599,6 +8747,12 @@
           "date": "2026-12-06",
           "event": "updated: CC BY Figure 1 image added",
           "by": "Innovation Scout (weekly run 2026-12-06)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "updated joint/non-DoN investigator don_role"
         }
       ],
       "recommended_resources": [],
@@ -8613,7 +8767,7 @@
         {
           "name": "Matthew F. Glasser",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate (Radiology)",
+          "don_role": "none (Radiology)",
           "authorship_role": "senior/corresponding",
           "atlas_verified": true
         },
@@ -8712,7 +8866,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-22",
@@ -8815,7 +8969,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-22",
@@ -8926,7 +9080,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-22",
@@ -9047,7 +9201,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-22",
@@ -9157,7 +9311,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-22",
@@ -9262,7 +9416,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-22",
@@ -9367,7 +9521,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-22",
@@ -9466,8 +9620,8 @@
     },
     {
       "discovery_date": "2026-11-22",
-      "last_review_date": "2026-11-22",
-      "reviewed_by": "Innovation Scout (weekly run 2026-11-22)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -9475,12 +9629,18 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-22",
           "event": "created",
           "by": "Innovation Scout (weekly run 2026-11-22)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['don', 'radiology', 'neurology']->['radiology', 'neurology']; updated joint/non-DoN investigator don_role"
         }
       ],
       "recommended_resources": [],
@@ -9493,7 +9653,7 @@
         {
           "name": "Manu S. Goyal",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate",
+          "don_role": "none (Radiology)",
           "authorship_role": "co-corresponding",
           "atlas_verified": true
         },
@@ -9563,13 +9723,12 @@
       "translational_pathway": "Reference atlas for hypothalamic targets in ageing and AD research (hypothesis)",
       "next_action": "Confirm public data/portal release.",
       "neurotech_hub_relevant": false,
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "Radiology / Neurology (co-led with Buck Institute)",
       "lead_flags": [
         "lead uncertain: co-corresponding Goyal (WashU, DoN affiliate) and Webb (Buck Institute)"
       ],
       "participating_department_ids": [
-        "don",
         "radiology",
         "neurology"
       ]
@@ -9585,7 +9744,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-22",
@@ -9690,7 +9849,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-29",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-29",
@@ -9781,7 +9940,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-29",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-29",
@@ -9876,7 +10035,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-29",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-29",
@@ -9979,7 +10138,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-29",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-29",
@@ -10069,7 +10228,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-29",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-11-29",
@@ -10162,7 +10321,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-12-06",
@@ -10248,7 +10407,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-12-06",
@@ -10342,7 +10501,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-12-06",
@@ -10419,7 +10578,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-12-06",
@@ -10575,8 +10734,8 @@
     },
     {
       "discovery_date": "2026-12-06",
-      "last_review_date": "2026-12-06",
-      "reviewed_by": "Innovation Scout (weekly run 2026-12-06)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -10584,12 +10743,18 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-12-06",
           "event": "created",
           "by": "Innovation Scout (weekly run 2026-12-06)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['don', 'psychiatry']->['psychiatry']; updated joint/non-DoN investigator don_role"
         }
       ],
       "recommended_resources": [],
@@ -10630,7 +10795,7 @@
         {
           "name": "Charles F. Zorumski",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate (Psychiatry)",
+          "don_role": "none (Psychiatry)",
           "authorship_role": "co-author",
           "atlas_verified": true
         },
@@ -10679,14 +10844,13 @@
       "translational_pathway": "Target-engagement imaging in early-phase CNS drug trials (hypothesis)",
       "next_action": "Watch for adoption in trials.",
       "neurotech_hub_relevant": false,
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "Neurology",
       "lead_flags": [
         "Affiliate co-author (Zorumski, Psychiatry); lead taken as Neurology (senior author Dosenbach)"
       ],
       "lead_department_id": "neurology",
       "participating_department_ids": [
-        "don",
         "psychiatry"
       ]
     },
@@ -10701,7 +10865,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-12-06",
@@ -10794,7 +10958,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-12-06",
@@ -10886,8 +11050,8 @@
     },
     {
       "discovery_date": "2026-12-06",
-      "last_review_date": "2026-12-06",
-      "reviewed_by": "Innovation Scout (weekly run 2026-12-06)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -10895,12 +11059,18 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-12-06",
           "event": "created",
           "by": "Innovation Scout (weekly run 2026-12-06)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_don_status affiliate->external/co-author only; participating ['don', 'neurology']->['neurology']; updated joint/non-DoN investigator don_role"
         }
       ],
       "recommended_resources": [],
@@ -10927,7 +11097,7 @@
         {
           "name": "Michael Wong",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate (Neurology)",
+          "don_role": "none (Neurology)",
           "authorship_role": "co-author",
           "atlas_verified": true
         },
@@ -10976,13 +11146,12 @@
       "translational_pathway": "Automated lesion quantification for tuberous sclerosis research (hypothesis)",
       "next_action": "Read the abstract once indexed (next run) and revise the description and scores.",
       "neurotech_hub_relevant": false,
-      "lead_don_status": "affiliate",
+      "lead_don_status": "external/co-author only",
       "lead_home_department": "External (Boston Children's Hospital)",
       "lead_flags": [
         "lead external (Boston Children's Hospital); DoN affiliate co-author Wong (Neurology)"
       ],
       "participating_department_ids": [
-        "don",
         "neurology"
       ]
     },
@@ -10997,7 +11166,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-12-06",
@@ -11098,7 +11267,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-12-06",
@@ -11206,8 +11375,8 @@
     },
     {
       "discovery_date": "2026-12-13",
-      "last_review_date": "2026-12-13",
-      "reviewed_by": "Innovation Scout (weekly run 2026-12-13)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -11215,7 +11384,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-13",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-12-13",
@@ -11226,6 +11395,12 @@
           "date": "2026-12-13",
           "event": "image_added",
           "by": "Innovation Scout (weekly run 2026-12-13)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "lead_department_id don->ophthalmology, lead_don_status core->affiliate (Bagnall Primary DoN); updated joint/non-DoN investigator don_role"
         }
       ],
       "recommended_resources": [],
@@ -11238,7 +11413,7 @@
         {
           "name": "Daniel Kerschensteiner",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN core faculty",
+          "don_role": "none (Ophthalmology)",
           "authorship_role": "senior/corresponding",
           "atlas_verified": false
         },
@@ -11257,7 +11432,7 @@
           "atlas_verified": false
         }
       ],
-      "originating_lab": "Kerschensteiner lab (WashU Neuroscience) with Bagnall lab",
+      "originating_lab": "Kerschensteiner lab (Ophthalmology) with Bagnall lab (DoN)",
       "category": "software",
       "domain": "software",
       "source_evidence": [
@@ -11294,19 +11469,21 @@
       "translational_pathway": "Open-source release to behavior-neuroscience labs (hypothesis)",
       "next_action": "Watch for peer-reviewed version and code release; Neurotech Hub could review reuse for lab behavior assays.",
       "neurotech_hub_relevant": false,
-      "lead_don_status": "core",
-      "lead_home_department": "Neuroscience",
+      "lead_don_status": "affiliate",
+      "lead_home_department": "Ophthalmology",
       "lead_flags": [
         "Kerschensteiner lab; DoN core co-author Bagnall; first public bioRxiv v1 2026-12-09 (CC BY per bioRxiv API)"
       ],
-      "participating_department_ids": [],
-      "lead_department_id": "don",
+      "participating_department_ids": [
+        "don"
+      ],
+      "lead_department_id": "ophthalmology",
       "image_url": "images/don-2026-098.jpg"
     },
     {
       "discovery_date": "2026-12-13",
-      "last_review_date": "2026-12-13",
-      "reviewed_by": "Innovation Scout (weekly run 2026-12-13)",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
       "scope": [
         "DoN"
@@ -11314,7 +11491,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-13",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-12-13",
@@ -11325,6 +11502,12 @@
           "date": "2026-12-13",
           "event": "image_added",
           "by": "Innovation Scout (weekly run 2026-12-13)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "don_rule_recategorized",
+          "by": "Innovation Scout (weekly run 2026-12-22)",
+          "note": "participating_department_ids added radiology; updated joint/non-DoN investigator don_role"
         }
       ],
       "recommended_resources": [],
@@ -11351,7 +11534,7 @@
         {
           "name": "Matthew F. Glasser",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "DoN affiliate (Radiology)",
+          "don_role": "none (Radiology)",
           "authorship_role": "co-author",
           "atlas_verified": false
         },
@@ -11407,7 +11590,8 @@
         "Lead taken as external (last author Hayashi, RIKEN); DoN core first author Autio and co-author Van Essen; DoN affiliate Glasser (Radiology)"
       ],
       "participating_department_ids": [
-        "don"
+        "don",
+        "radiology"
       ],
       "image_url": "images/don-2026-099.jpg"
     },
@@ -11422,7 +11606,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-13",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-12-13",
@@ -11507,7 +11691,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-13",
-      "last_checked_at": "2026-12-13",
+      "last_checked_at": "2026-12-22",
       "history": [
         {
           "date": "2026-12-13",
@@ -11574,6 +11758,729 @@
       ],
       "participating_department_ids": [],
       "lead_department_id": "anesthesiology"
+    },
+    {
+      "innovation_id": "DON-2026-102",
+      "name": "In vivo two-photon single-cell calcium imaging of inner hair cell populations in the intact living cochlea",
+      "description": "Two-photon calcium imaging method enabling single-cell resolution recording of sound-evoked inner hair cell (IHC) population activity in the intact, functional living cochlea while preserving hearing function, resolving cellular-scale tonotopy and level-dependent population coding.",
+      "investigators": [
+        {
+          "name": "Jinkyung Kim",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Otolaryngology)",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Mark A. Presker",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Otolaryngology)",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Edward B. Han",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "DoN core faculty",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Timothy E. Holy",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "DoN core faculty",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Kevin K. Ohlemiller",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Otolaryngology)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Kim lab (Otolaryngology) with Han and Holy labs (DoN)",
+      "category": "imaging method",
+      "domain": "research-tool",
+      "source_evidence": [
+        "https://doi.org/10.64898/2026.12.09.772631"
+      ],
+      "problem_solved": "Direct optical recording of cochlear sensory receptor populations in vivo without destroying hearing function has been blocked by anatomical access and mechanical sensitivity.",
+      "technical_advantage": "Single-cell calcium imaging in intact hearing cochlea; resolves cellular-scale tonotopy across sound levels; captures low-dimensional sensory population codes in vivo",
+      "difference_from_prior": "Extends cochlear physiology from single-fiber auditory nerve recordings or damaged/ex vivo preparations to simultaneous single-cell optical imaging of intact IHC populations in vivo.",
+      "maturity": "Preprint (bioRxiv Dec 2026)",
+      "first_public_date": "2026-12-17",
+      "date_precision": "day",
+      "publication_date": "2026-12-17",
+      "discovery_date": "2026-12-22",
+      "first_seen_at": "2026-12-22",
+      "last_checked_at": "2026-12-22",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 80,
+        "usefulness": 75,
+        "reproducibility": 60,
+        "adoption_potential": 65,
+        "score": 71
+      },
+      "commercial_potential": {
+        "novelty": 60,
+        "need": 50,
+        "feasibility": 40,
+        "market": 30,
+        "scalability": 35,
+        "score": 44
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public record: bioRxiv preprint v1 posted 2026-12-17 (bioRxiv API; CC BY 4.0; corresponding author Jinkyung Kim, WashU Otolaryngology; Primary DoN co-authors Edward B. Han and Timothy E. Holy). Not yet peer reviewed; CC BY figure pending browser retrieval.",
+      "inferences": "High scientific utility for auditory neuroscience and ototoxicity/hearing-loss assay development; specialized surgical/optical prep limits near-term broad adoption.",
+      "translational_pathway": "Preclinical auditory-function imaging assay for inner-ear therapeutics and ototoxicity screening; academic methods dissemination.",
+      "next_action": "Monitor peer-reviewed publication and check if surgical/optical protocol and analysis code are released.",
+      "neurotech_hub_relevant": true,
+      "lead_department_id": "otolaryngology",
+      "participating_department_ids": [
+        "don"
+      ],
+      "lead_don_status": "affiliate",
+      "lead_home_department": "Otolaryngology",
+      "lead_flags": [
+        "Otolaryngology-led (Kim lab); Primary DoN co-authors Han and Holy; CC BY figure pending browser"
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-22)"
+        }
+      ]
+    },
+    {
+      "innovation_id": "DON-2026-103",
+      "name": "Sonogenetic-PET: noninvasive focused-ultrasound neuromodulation coupled with whole-body FDG-PET mapping",
+      "description": "Noninvasive platform combining TRPV1-mediated focused-ultrasound sonogenetics (with acoustic holography for flexible spatial targeting) and [18F]FDG-PET to modulate genetically defined neural circuits with submillimeter precision while simultaneously mapping brain-wide and peripheral metabolic responses.",
+      "investigators": [
+        {
+          "name": "Hong Chen",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Biomedical Engineering; Neurosurgery)",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Yaoheng Yang",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Biomedical Engineering; USC)",
+          "authorship_role": "first/co-corresponding",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Chen lab (Biomedical Engineering / Neurosurgery)",
+      "category": "neuromodulation/imaging platform",
+      "domain": "research-tool",
+      "source_evidence": [
+        "https://doi.org/10.1002/advs.79308"
+      ],
+      "problem_solved": "Existing cell-type-specific neuromodulation methods rarely permit simultaneous noninvasive brain-wide and whole-body peripheral metabolic readout.",
+      "technical_advantage": "Submillimeter noninvasive sonogenetic targeting; acoustic holography for multi-region steering; simultaneous brain-wide and peripheral FDG-PET mapping",
+      "difference_from_prior": "Integrates TRPV1 sonogenetics and acoustic holography with clinical-modality FDG-PET to map brain-body metabolic coupling without cranial implants.",
+      "maturity": "Peer-reviewed (Advanced Science Dec 2026)",
+      "first_public_date": "2026-12-16",
+      "date_precision": "day",
+      "publication_date": "2026-12-16",
+      "discovery_date": "2026-12-22",
+      "first_seen_at": "2026-12-22",
+      "last_checked_at": "2026-12-22",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "stage_code_estimate": "s4",
+      "scientific_utility": {
+        "novelty": 82,
+        "usefulness": 76,
+        "reproducibility": 68,
+        "adoption_potential": 62,
+        "score": 73
+      },
+      "commercial_potential": {
+        "novelty": 72,
+        "need": 62,
+        "feasibility": 48,
+        "market": 55,
+        "scalability": 45,
+        "score": 57
+      },
+      "confidence": "High",
+      "observations_validated": "Public record: Advanced Science article published online 2026-12-16 (Crossref; PMC13875117; CC BY 4.0). Co-corresponding authors Hong Chen (WashU BME and Neurosurgery) and Yaoheng Yang (WashU BME / USC). Demonstrated dorsal striatal targeting and basal ganglia plus peripheral metabolic mapping.",
+      "inferences": "Strong preclinical brain-body neuromodulation platform combining focused ultrasound and PET; translation requires viral/genetic TRPV1 delivery or non-genetic FUS adaptation.",
+      "translational_pathway": "Preclinical neuromodulation and metabolic-circuit mapping platform; acoustic-holography FUS hardware and PET workflow pairing.",
+      "next_action": "Track follow-on acoustic-holography hardware and preclinical collaboration opportunities via Neurotech Hub / BME.",
+      "neurotech_hub_relevant": true,
+      "lead_department_id": "bme",
+      "participating_department_ids": [
+        "neurosurgery"
+      ],
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Biomedical Engineering",
+      "lead_flags": [],
+      "image_url": "images/don-2026-103.jpg",
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-22)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "image_added",
+          "by": "Innovation Scout (weekly run 2026-12-22)"
+        }
+      ]
+    },
+    {
+      "innovation_id": "DON-2026-104",
+      "name": "CoordConv and OOD-aware transfer-learning MR-to-CT synthesis for high-resolution pediatric cranial imaging",
+      "description": "High-resolution (0.4 mm isotropic) MRI-to-synthetic-CT pipeline combining Coordinate Convolution in a patch-based ResUNet with out-of-distribution-aware transfer learning to generalize across pediatric ages (infants to adolescents) and 1.5T/3T field strengths for craniosynostosis and head trauma.",
+      "investigators": [
+        {
+          "name": "Hongyu An",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Radiology)",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Tongyao Wang",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Radiology)",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Yasheng Chen",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurology)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Arash Nazeri",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Radiology)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "An lab (Mallinckrodt Institute of Radiology)",
+      "category": "medical imaging software",
+      "domain": "software",
+      "source_evidence": [
+        "https://doi.org/10.1002/mrm.70701"
+      ],
+      "problem_solved": "Pediatric cranial CT exposes infants and children to ionizing radiation, while prior patch-based MR-to-CT models fail across developmental ages and scanner field strengths.",
+      "technical_advantage": "0.4 mm isotropic radiation-free synthetic cranial CT; CoordConv preserves global spatial context; OOD-aware transfer learning spans infants to 18y and 1.5T/3T",
+      "difference_from_prior": "Adds Coordinate Convolution and explicit domain-shift transfer learning validated prospectively in 101 pediatric patients (72 children, 29 infants).",
+      "maturity": "Peer-reviewed (Magnetic Resonance in Medicine Dec 2026)",
+      "first_public_date": "2026-12-10",
+      "date_precision": "day",
+      "publication_date": "2026-12-10",
+      "discovery_date": "2026-12-22",
+      "first_seen_at": "2026-12-22",
+      "last_checked_at": "2026-12-22",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "stage_code_estimate": "s4",
+      "scientific_utility": {
+        "novelty": 68,
+        "usefulness": 76,
+        "reproducibility": 68,
+        "adoption_potential": 72,
+        "score": 71
+      },
+      "commercial_potential": {
+        "novelty": 62,
+        "need": 72,
+        "feasibility": 65,
+        "market": 58,
+        "scalability": 68,
+        "score": 65
+      },
+      "confidence": "High",
+      "observations_validated": "Public record: Magnetic Resonance in Medicine article published online 2026-12-10 (Crossref; CC BY 4.0). Corresponding author Hongyu An (WashU Radiology and Neurology); prospective study of 101 pediatric patients. CC BY figure pending browser retrieval.",
+      "inferences": "Clear clinical imaging software value for reducing pediatric radiation exposure in craniosynostosis and cranial trauma workflows; multi-site external validation would strengthen clinical deployment.",
+      "translational_pathway": "Clinical radiology decision-support / MRI-to-sCT software module for pediatric neuroimaging and surgical planning.",
+      "next_action": "Monitor multi-site validation and software release status.",
+      "neurotech_hub_relevant": true,
+      "lead_department_id": "radiology",
+      "participating_department_ids": [
+        "neurology"
+      ],
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Radiology",
+      "lead_flags": [
+        "CC BY figure pending browser"
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-22)"
+        }
+      ]
+    },
+    {
+      "innovation_id": "DON-2026-105",
+      "name": "YX84: nonclassical neuroactive steroid with dual GABA_A agonism/PAM and NMDA receptor inhibition",
+      "description": "Novel WashU-synthesized 3beta-sulfated neuroactive steroid (YX84) exhibiting an atypical dual pharmacological profile: full agonism (~1 uM EC50) and slow-onset positive allosteric modulation at GABA_A receptors alongside NMDA receptor inhibition.",
+      "investigators": [
+        {
+          "name": "Steven J. Mennerick",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Psychiatry)",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Hong-Jin Shu",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Psychiatry)",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Douglas F. Covey",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Developmental Biology; Anesthesiology)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Charles F. Zorumski",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Psychiatry)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Carla M. Yuede",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Psychiatry)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Mennerick / Zorumski / Covey labs (Psychiatry & Developmental Biology)",
+      "category": "chemical tool/reagent",
+      "domain": "research-tool",
+      "source_evidence": [
+        "https://doi.org/10.1111/jne.70353"
+      ],
+      "problem_solved": "Conventional neuroactive steroids require canonical 3alpha-hydroxy structures and lack combined GABA_A full agonism/PAM and NMDA inhibitory activity.",
+      "technical_advantage": "Nonclassical 3beta-sulfate neuroactive steroid scaffold; full agonist at native and alpha4/delta GABA_A receptors; combined NMDA receptor inhibition",
+      "difference_from_prior": "Breaks canonical neuroactive-steroid structure-activity rules to deliver triple GABA_A/NMDA modulation in a single tool compound.",
+      "maturity": "Peer-reviewed (Journal of Neuroendocrinology Dec 2026)",
+      "first_public_date": "2026-12-09",
+      "date_precision": "day",
+      "publication_date": "2026-12-09",
+      "discovery_date": "2026-12-22",
+      "first_seen_at": "2026-12-22",
+      "last_checked_at": "2026-12-22",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 72,
+        "usefulness": 68,
+        "reproducibility": 72,
+        "adoption_potential": 58,
+        "score": 68
+      },
+      "commercial_potential": {
+        "novelty": 70,
+        "need": 65,
+        "feasibility": 45,
+        "market": 62,
+        "scalability": 50,
+        "score": 58
+      },
+      "confidence": "High",
+      "observations_validated": "Public record: Journal of Neuroendocrinology article published online 2026-12-09 (Crossref; PMC13849500; CC BY 4.0). Corresponding author Steven J. Mennerick (WashU Psychiatry / Taylor Family Institute); medicinal chemistry with Douglas F. Covey (DevBio/Anesthesiology).",
+      "inferences": "Useful pharmacological probe for inhibitory/excitatory receptor pharmacology and early neuropsychiatric/anesthetic lead scaffold; requires in vivo PK/safety characterization.",
+      "translational_pathway": "Preclinical medicinal-chemistry optimization and neuropharmacology tool compound distribution.",
+      "next_action": "Track follow-on analog series and in vivo behavioral pharmacology.",
+      "neurotech_hub_relevant": false,
+      "lead_department_id": "psychiatry",
+      "participating_department_ids": [
+        "devbio",
+        "anesthesiology"
+      ],
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Psychiatry",
+      "lead_flags": [],
+      "image_url": "images/don-2026-105.jpg",
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-22)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "image_added",
+          "by": "Innovation Scout (weekly run 2026-12-22)"
+        }
+      ]
+    },
+    {
+      "innovation_id": "DON-2026-106",
+      "name": "eVLP-delivered adenine base editing platform rescuing neurological, visual, and diabetic phenotypes in Wolfram syndrome",
+      "description": "Engineered virus-like particle (eVLP) ribonucleoprotein delivery of adenine base editors (ABE) correcting pathogenic WFS1 alleles (c.1620G>A p.W540* and Ashkenazi Jewish founder p.Arg558Cys) to rescue neural, visual, and pancreatic islet dysfunction in patient-derived cells and mouse models.",
+      "investigators": [
+        {
+          "name": "Fumihiko Urano",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Medicine; Pathology & Immunology)",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Zipeng Alex Li",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Medicine)",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Juan Gallardo Pinera",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Medicine)",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Jeffrey R. Millman",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Medicine)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Susan E. Maloney",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Psychiatry; Medicine)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Urano lab (Medicine) with Banskota lab (Boston University)",
+      "category": "gene editing/platform",
+      "domain": "research-tool",
+      "source_evidence": [
+        "https://doi.org/10.64898/2026.11.29.769912",
+        "https://doi.org/10.64898/2026.11.29.770016"
+      ],
+      "problem_solved": "Wolfram syndrome causes progressive neurodegeneration, optic atrophy, and diabetes with no disease-modifying therapy addressing the underlying WFS1 mutations.",
+      "technical_advantage": "Transient RNP base editing via eVLPs minimizes bystander/off-target editing; addresses >2/3 of WFS1 patient alleles in principle; rescues neural, visual, and islet phenotypes",
+      "difference_from_prior": "Shifts Wolfram syndrome intervention from downstream ER-stress symptom management to direct single-treatment eVLP base editing across two companion preprints.",
+      "maturity": "Preprint (bioRxiv Nov-Dec 2026; two companion preprints)",
+      "first_public_date": "2026-11-30",
+      "date_precision": "day",
+      "publication_date": "2026-11-30",
+      "discovery_date": "2026-12-22",
+      "first_seen_at": "2026-12-22",
+      "last_checked_at": "2026-12-22",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 74,
+        "usefulness": 72,
+        "reproducibility": 62,
+        "adoption_potential": 58,
+        "score": 68
+      },
+      "commercial_potential": {
+        "novelty": 68,
+        "need": 76,
+        "feasibility": 46,
+        "market": 52,
+        "scalability": 48,
+        "score": 59
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public record: two companion bioRxiv preprints from Fumihiko Urano (WashU Medicine) with Samagya Banskota (Boston University), posted 2026-11-30 (10.64898/2026.11.29.769912, CC BY 4.0) and 2026-12-01 (10.64898/2026.11.29.770016, CC BY 4.0). Not yet peer reviewed; CC BY figure pending browser retrieval.",
+      "inferences": "Compelling rare-disease gene-editing proof of concept targeting neurodegeneration and optic atrophy; clinical translation faces CNS/retinal delivery and manufacturing hurdles.",
+      "translational_pathway": "Orphan-disease gene-editing preclinical development and regulatory-enabling biodistribution/safety studies.",
+      "next_action": "Monitor peer-reviewed publication and preclinical CNS/retinal delivery progress.",
+      "neurotech_hub_relevant": false,
+      "lead_department_id": "medicine",
+      "participating_department_ids": [
+        "pathology",
+        "psychiatry"
+      ],
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Medicine",
+      "lead_flags": [
+        "merged record: two companion preprints",
+        "CC BY figure pending browser"
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-22)"
+        }
+      ]
+    },
+    {
+      "innovation_id": "DON-2026-107",
+      "name": "Precision-mapped LIFU neuromodulation of the SCAN-defined centromedian thalamus for chronic pain",
+      "description": "Noninvasive low-intensity focused ultrasound (LIFU) protocol guided by individual fMRI precision functional mapping (PFM) to target the somato-cognitive action network (SCAN)-defined centromedian thalamus, demonstrating faster and greater chronic pain reduction than VPL targeting (n=29) with an EEG frontal-delta target-engagement biomarker.",
+      "investigators": [
+        {
+          "name": "Keith R. Murphy",
+          "affiliation": "Attune Neurosciences",
+          "don_role": "external",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Grace Attalla",
+          "affiliation": "Attune Neurosciences; University of Toronto",
+          "don_role": "external",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Nico U. F. Dosenbach",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurology; BME)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Evan M. Gordon",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Radiology)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Attune Neurosciences (Murphy) with Dosenbach / Gordon (WashU ALIGN)",
+      "category": "neuromodulation/clinical protocol",
+      "domain": "device",
+      "source_evidence": [
+        "https://doi.org/10.64898/2026.12.05.26369693"
+      ],
+      "problem_solved": "Canonical somatosensory targets for chronic pain neuromodulation show variable efficacy and often require invasive deep brain stimulation.",
+      "technical_advantage": "Noninvasive LIFU targeting of SCAN-defined CM thalamus; personalized via fMRI precision functional mapping; EEG frontal-delta biomarker of target engagement",
+      "difference_from_prior": "Applies WashU-discovered SCAN circuit mapping to guide noninvasive deep-brain focused ultrasound in a controlled human chronic-pain cohort (n=29).",
+      "maturity": "Preprint (medRxiv Dec 2026)",
+      "first_public_date": "2026-12-05",
+      "date_precision": "day",
+      "publication_date": "2026-12-05",
+      "discovery_date": "2026-12-22",
+      "first_seen_at": "2026-12-22",
+      "last_checked_at": "2026-12-22",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "stage_code_estimate": "s4",
+      "scientific_utility": {
+        "novelty": 78,
+        "usefulness": 72,
+        "reproducibility": 62,
+        "adoption_potential": 64,
+        "score": 70
+      },
+      "commercial_potential": {
+        "novelty": 74,
+        "need": 78,
+        "feasibility": 58,
+        "market": 74,
+        "scalability": 58,
+        "score": 68
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public record: medRxiv preprint v1 posted 2026-12-05 (medRxiv API; CC BY-NC-ND, so no figure reused). Corresponding author Keith R. Murphy (Attune Neurosciences); WashU co-authors Nico U. F. Dosenbach (Neurology/BME) and Evan M. Gordon (Radiology). Not yet peer reviewed.",
+      "inferences": "High translational interest combining noninvasive LIFU hardware with WashU precision functional mapping; externally led by industry partner (Attune Neurosciences).",
+      "translational_pathway": "Clinical neuromodulation trial expansion and PFM-guided LIFU targeting workflow.",
+      "next_action": "Monitor peer-reviewed publication and WashU ALIGN follow-on studies.",
+      "neurotech_hub_relevant": true,
+      "participating_department_ids": [
+        "neurology",
+        "radiology",
+        "bme"
+      ],
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "External (Attune Neurosciences; Murphy lab)",
+      "lead_flags": [
+        "preprint license CC BY-NC-ND prevents figure reuse"
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-22)"
+        }
+      ]
+    },
+    {
+      "innovation_id": "DON-2026-108",
+      "name": "Data-driven neural-network image enhancement for high-density diffuse optical tomography retinotopy",
+      "description": "Neural-network post-reconstruction deblurring method for high-density diffuse optical tomography (HD-DOT) human retinotopy that replaces manually tuned parametric spatial smoothing filters, improving reconstruction accuracy under mismatched baseline tissue optical properties.",
+      "investigators": [
+        {
+          "name": "Jiaming Cao",
+          "affiliation": "University of Macau",
+          "don_role": "external",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Joe Oliver Evans",
+          "affiliation": "University of Birmingham",
+          "don_role": "external",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Adam T. Eggebrecht",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Radiology)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Emma L. Speh",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Radiology)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Cao / Dehghani labs (Macau / Birmingham) with Eggebrecht lab (WashU Radiology)",
+      "category": "imaging software/algorithm",
+      "domain": "software",
+      "source_evidence": [
+        "https://doi.org/10.1371/journal.pone.0364458"
+      ],
+      "problem_solved": "Model-based HD-DOT reconstruction degrades when assumed tissue optical properties are inaccurate or smoothing filter parameters are suboptimally tuned.",
+      "technical_advantage": "Replaces manual smoothing filter tuning with learned deblurring; robust to inaccurate baseline optical assumptions; validated on human HD-DOT retinotopy",
+      "difference_from_prior": "Pairs conventional model-based DOT inversion with a neural network trained on reconstruction artefacts rather than parametric spatial smoothing.",
+      "maturity": "Peer-reviewed (PLoS ONE Dec 2026)",
+      "first_public_date": "2026-12-14",
+      "date_precision": "day",
+      "publication_date": "2026-12-14",
+      "discovery_date": "2026-12-22",
+      "first_seen_at": "2026-12-22",
+      "last_checked_at": "2026-12-22",
+      "last_review_date": "2026-12-22",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "stage_code_estimate": "s4",
+      "scientific_utility": {
+        "novelty": 60,
+        "usefulness": 68,
+        "reproducibility": 72,
+        "adoption_potential": 64,
+        "score": 66
+      },
+      "commercial_potential": {
+        "novelty": 52,
+        "need": 50,
+        "feasibility": 64,
+        "market": 40,
+        "scalability": 60,
+        "score": 52
+      },
+      "confidence": "High",
+      "observations_validated": "Public record: PLoS ONE article published 2026-12-14 (Crossref; PMC13869116; CC BY 4.0). Corresponding author Jiaming Cao (University of Macau); WashU Radiology co-authors Adam T. Eggebrecht and Emma L. Speh.",
+      "inferences": "Practical algorithmic enhancement for HD-DOT neuroimaging pipelines; external lead limits WashU translational ownership.",
+      "translational_pathway": "Open-source HD-DOT reconstruction pipeline integration.",
+      "next_action": "Track adoption in WashU HD-DOT / NeuroDOT software ecosystem.",
+      "neurotech_hub_relevant": true,
+      "participating_department_ids": [
+        "radiology"
+      ],
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "External (University of Macau; Cao lab)",
+      "lead_flags": [],
+      "image_url": "images/don-2026-108.jpg",
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-22)"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "image_added",
+          "by": "Innovation Scout (weekly run 2026-12-22)"
+        }
+      ]
     }
   ],
   "changelog": [
@@ -11677,6 +12584,11 @@
       "date": "2026-12-13",
       "version": "1.3",
       "note": "Weekly run 2026-12-13 (window 2026-11-22..2026-12-13). New: DON-2026-098 Spec2Track specification-driven behavior-tracking software compiler (lead don, Kerschensteiner; Bagnall co-author; CC BY figure pending browser), 099 Gibbs-ringing-attenuated T1w/T2w-FLAIR laminar myelin MRI (lead external RIKEN; DoN core Autio first author, Van Essen; first public bioRxiv 2024-09-28; CC BY figure), 100 awake motor-unit recordings of pelvic organs with Myomatrix arrays (lead anesthesiology, Samineni; CC BY figure pending browser), 101 ventromedial medulla multi-modal neuron atlas in cystitis (lead anesthesiology, Samineni; preprint licence prevents figure reuse). Updated: DON-2026-091 lead set to medicine (senior author Butt, Medicine/Oncology; corresponding author Watson is Emergency Medicine, not a registered id; participating neurology, anesthesiology); DON-2026-097 lead stays external (Achilefu primary affiliation UT Southwestern), participating corrected to radiology and bme, lead_home_department reworded; DON-2026-095 revisited, abstract still unavailable. Journal-version check of all preprint-only records (bioRxiv/medRxiv published fields, OpenAlex title twins): no new journal versions. last_checked_at set to 2026-12-13 on all existing records. No top10 changes. Unregistered departments seen: Emergency Medicine. lead_department_id counts now: anesthesiology=4, biology=4, bme=4, devbio=2, don=17, ese=1, genetics=4, medicine=2, neurology=5, neurosurgery=2, ophthalmology=1, otolaryngology=1, pathology=1, psychiatry=3, radiology=9; omitted on 41."
+    },
+    {
+      "date": "2026-12-22",
+      "version": "1.3",
+      "note": "Combined DoN faculty rule audit + weekly run 2026-12-22 (interrupted Dec 20 run; window 2026-11-29..2026-12-22). DoN faculty rule applied per Matt Gaidica (2026-12-22): only Primary DoN (38) and Emeritus DoN (7) faculty count as DoN; joint faculty on the DoN Affiliate Faculty page count under their home department only. Recategorized 21 existing records: DON-2026-098 flipped core->affiliate (lead_department_id don->ophthalmology, Kerschensteiner; participating don retained for Primary DoN co-author Bagnall); 20 records flipped affiliate->external/co-author only (DON-2026-019..030, 041, 044, 045, 057, 068, 081, 092, 095; home departments retained/added in participating_department_ids); cleaned joint-faculty don_role labels on 12 additional records (003, 004, 040, 043, 046..050, 064, 073, 099) plus stale Hengen/Herzog DoN affiliate flags on 046, 047, 049; Autio (033, 034, 099) kept affiliate and Rosa-Molinar (005, 036) kept core; DON-2026-091 kept flagged as medicine (Butt; Watson in Emergency Medicine). Updated existing record: DON-2026-025 (Cortisol Sine Score) published peer-reviewed in Journal of Biological Rhythms (2026-12-18, doi:10.1177/07487304261511226; first_public_date retained as 2026-02-24). New records (7): DON-2026-102 in vivo two-photon cochlear IHC calcium imaging (lead otolaryngology, Kim; Primary DoN Han & Holy -> affiliate; CC BY figure pending browser), 103 Sonogenetic-PET neuromodulation/metabolic mapping (lead bme, Chen; participating neurosurgery; CC BY Fig. 1 added), 104 CoordConv/OOD-aware pediatric cranial synthetic CT (lead radiology, An; participating neurology; CC BY figure pending browser), 105 YX84 nonclassical dual GABA_A/NMDA neuroactive steroid (lead psychiatry, Mennerick; participating devbio, anesthesiology; CC BY Fig. 1 added), 106 eVLP adenine base editing for Wolfram syndrome (lead medicine, Urano; participating pathology, psychiatry; two companion bioRxiv preprints; CC BY figure pending browser), 107 PFM-guided LIFU neuromodulation of SCAN-defined CM thalamus for chronic pain (lead external, Attune Neurosciences; participating neurology, radiology, bme; CC BY-NC-ND, no figure), 108 neural-network image enhancement for HD-DOT human retinotopy (lead external, Univ. of Macau; participating radiology; CC BY Fig. 1 added). Refreshed scout roster to 560 investigators (45 DoN Primary+Emeritus). last_checked_at set to 2026-12-22 on all 108 records. No top10 changes. lead_don_status counts now: core=16, affiliate=22, external/co-author only=70. lead_department_id counts now: anesthesiology=4, biology=4, bme=5, devbio=2, don=16, ese=1, genetics=4, medicine=3, neurology=5, neurosurgery=2, ophthalmology=2, otolaryngology=2, pathology=1, psychiatry=4, radiology=10; omitted on 43. Images: 49/108."
     }
   ]
 }
