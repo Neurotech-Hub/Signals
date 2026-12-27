@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-22",
+  "generated": "2026-12-27",
   "scope": "DoN pilot",
   "extensible_scopes": [
     "DoN",
@@ -1999,9 +1999,10 @@
       "first_public_date": "2026-01-30",
       "date_precision": "day",
       "first_seen_at": "2026-10-24",
-      "last_checked_at": "2026-12-22",
+      "last_checked_at": "2026-12-27",
       "lead_department_id": "don",
-      "participating_department_ids": []
+      "participating_department_ids": [],
+      "image_url": "images/don-2026-015.jpg"
     },
     {
       "innovation_id": "DON-2026-016",
@@ -8519,7 +8520,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-15",
-      "last_checked_at": "2026-12-22",
+      "last_checked_at": "2026-12-27",
       "history": [
         {
           "date": "2026-11-15",
@@ -8597,7 +8598,8 @@
         "lead outside DoN (Radiology); no DoN core or affiliate author identified"
       ],
       "lead_department_id": "radiology",
-      "participating_department_ids": []
+      "participating_department_ids": [],
+      "image_url": "images/don-2026-071.jpg"
     },
     {
       "discovery_date": "2026-11-22",
@@ -8610,7 +8612,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-11-22",
-      "last_checked_at": "2026-12-22",
+      "last_checked_at": "2026-12-27",
       "history": [
         {
           "date": "2026-11-22",
@@ -8723,7 +8725,8 @@
       "participating_department_ids": [
         "radiology",
         "pathology"
-      ]
+      ],
+      "image_url": "images/don-2026-072.jpg"
     },
     {
       "discovery_date": "2026-11-22",
@@ -10578,7 +10581,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-22",
+      "last_checked_at": "2026-12-27",
       "history": [
         {
           "date": "2026-12-06",
@@ -10625,6 +10628,135 @@
             "Lead taken as Medicine (senior author Butt, Division of Oncology); first/corresponding author Watson is in Emergency Medicine (not a registered id); Mechanical Engineering co-authors (Singamaneni, Liu); no DoN core or affiliate author identified"
           ],
           "by": "Innovation Scout (weekly run 2026-12-13)"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "field_change",
+          "field": "investigators",
+          "old": [
+            {
+              "name": "Brendan M. Watson",
+              "affiliation": "Washington University in St. Louis",
+              "don_role": "none (WashU)",
+              "authorship_role": "first/corresponding",
+              "atlas_verified": false
+            },
+            {
+              "name": "Omar H. Butt",
+              "affiliation": "Washington University in St. Louis",
+              "don_role": "none (WashU; department not verified)",
+              "authorship_role": "senior author",
+              "atlas_verified": false
+            },
+            {
+              "name": "Srikanth Singamaneni",
+              "affiliation": "Washington University in St. Louis",
+              "don_role": "none (Mechanical Engineering & Materials Science)",
+              "authorship_role": "co-author",
+              "atlas_verified": true
+            },
+            {
+              "name": "Beau M. Ances",
+              "affiliation": "Washington University in St. Louis",
+              "don_role": "none (Neurology)",
+              "authorship_role": "co-author",
+              "atlas_verified": true
+            },
+            {
+              "name": "Armin Ghobadi",
+              "affiliation": "Washington University in St. Louis",
+              "don_role": "none (WashU; department not verified)",
+              "authorship_role": "co-author",
+              "atlas_verified": false
+            },
+            {
+              "name": "Ammon E. Posey",
+              "affiliation": "Brightest Bio",
+              "don_role": "none (external)",
+              "authorship_role": "co-author",
+              "atlas_verified": false
+            },
+            {
+              "name": "Scott L. Crick",
+              "affiliation": "Brightest Bio",
+              "don_role": "none (external)",
+              "authorship_role": "co-author",
+              "atlas_verified": false
+            }
+          ],
+          "new": [
+            {
+              "name": "Brendan M. Watson",
+              "affiliation": "Washington University in St. Louis",
+              "don_role": "none (WashU)",
+              "authorship_role": "first/corresponding",
+              "atlas_verified": false
+            },
+            {
+              "name": "Omar H. Butt",
+              "affiliation": "Washington University in St. Louis",
+              "don_role": "none (Medicine)",
+              "authorship_role": "senior author",
+              "atlas_verified": false
+            },
+            {
+              "name": "Srikanth Singamaneni",
+              "affiliation": "Washington University in St. Louis",
+              "don_role": "none (Mechanical Engineering & Materials Science)",
+              "authorship_role": "co-author",
+              "atlas_verified": true
+            },
+            {
+              "name": "Beau M. Ances",
+              "affiliation": "Washington University in St. Louis",
+              "don_role": "none (Neurology)",
+              "authorship_role": "co-author",
+              "atlas_verified": true
+            },
+            {
+              "name": "Armin Ghobadi",
+              "affiliation": "Washington University in St. Louis",
+              "don_role": "none (WashU; department not verified)",
+              "authorship_role": "co-author",
+              "atlas_verified": false
+            },
+            {
+              "name": "Ammon E. Posey",
+              "affiliation": "Brightest Bio",
+              "don_role": "none (external)",
+              "authorship_role": "co-author",
+              "atlas_verified": false
+            },
+            {
+              "name": "Scott L. Crick",
+              "affiliation": "Brightest Bio",
+              "don_role": "none (external)",
+              "authorship_role": "co-author",
+              "atlas_verified": false
+            }
+          ],
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "field_change",
+          "field": "source_evidence",
+          "old": [
+            "https://doi.org/10.1016/j.jim.2026.114222"
+          ],
+          "new": [
+            "https://doi.org/10.1016/j.jim.2026.114222",
+            "https://oncology.wustl.edu/people/omar-h-butt-md-phd/"
+          ],
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "field_change",
+          "field": "observations_validated",
+          "old": "Public record: Journal of Immunological Methods article, electronic publication 2026-12-03 (Europe PMC; issue date 2026-12). Authors include WashU Neurology (Ances) and Mechanical Engineering & Materials Science (Singamaneni, Atlas roster); departments of the senior authors Butt and Ghobadi were not verified. No open licence found. No earlier preprint found. Results as stated in the abstract.",
+          "new": "Public record: Journal of Immunological Methods article, electronic publication 2026-12-03 (Europe PMC; issue date 2026-12). Authors include WashU Neurology (Ances) and Mechanical Engineering & Materials Science (Singamaneni, Atlas roster); Butt is Assistant Professor of Medicine, Division of Oncology (WashU profile); the department of Ghobadi was not verified. No open licence found. No earlier preprint found. Results as stated in the abstract.",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
         }
       ],
       "recommended_resources": [],
@@ -10644,7 +10776,7 @@
         {
           "name": "Omar H. Butt",
           "affiliation": "Washington University in St. Louis",
-          "don_role": "none (WashU; department not verified)",
+          "don_role": "none (Medicine)",
           "authorship_role": "senior author",
           "atlas_verified": false
         },
@@ -10688,7 +10820,8 @@
       "category": "multiplexed neurofluid biomarker immunoassay",
       "domain": "diagnostic",
       "source_evidence": [
-        "https://doi.org/10.1016/j.jim.2026.114222"
+        "https://doi.org/10.1016/j.jim.2026.114222",
+        "https://oncology.wustl.edu/people/omar-h-butt-md-phd/"
       ],
       "problem_solved": "Conventional ELISA lacks the sensitivity and multiplexing needed to measure CNS injury biomarkers across fluid types",
       "technical_advantage": "Duplexed NfL/GFAP readout across serum, plasma, CSF and organoid media; wide dynamic range; agreement with established platforms",
@@ -10716,7 +10849,7 @@
         "confidence": "Low"
       },
       "confidence": "Medium",
-      "observations_validated": "Public record: Journal of Immunological Methods article, electronic publication 2026-12-03 (Europe PMC; issue date 2026-12). Authors include WashU Neurology (Ances) and Mechanical Engineering & Materials Science (Singamaneni, Atlas roster); departments of the senior authors Butt and Ghobadi were not verified. No open licence found. No earlier preprint found. Results as stated in the abstract.",
+      "observations_validated": "Public record: Journal of Immunological Methods article, electronic publication 2026-12-03 (Europe PMC; issue date 2026-12). Authors include WashU Neurology (Ances) and Mechanical Engineering & Materials Science (Singamaneni, Atlas roster); Butt is Assistant Professor of Medicine, Division of Oncology (WashU profile); the department of Ghobadi was not verified. No open licence found. No earlier preprint found. Results as stated in the abstract.",
       "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Two co-authors list Brightest Bio; the abstract does not state who developed or owns the assay and no ownership claim is made. Lead department left unregistered because the lead could not be verified.",
       "translational_pathway": "Neurofluid biomarker measurement in research and neurotoxicity monitoring (hypothesis)",
       "next_action": "Watch for validation in additional cohorts.",
@@ -11059,7 +11192,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-22",
+      "last_checked_at": "2026-12-27",
       "history": [
         {
           "date": "2026-12-06",
@@ -11071,6 +11204,104 @@
           "event": "don_rule_recategorized",
           "by": "Innovation Scout (weekly run 2026-12-22)",
           "note": "lead_don_status affiliate->external/co-author only; participating ['don', 'neurology']->['neurology']; updated joint/non-DoN investigator don_role"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "field_change",
+          "field": "description",
+          "old": "Pediatric Neurology article reporting external validation of a neural network for tuber segmentation in tuberous sclerosis complex, within the PREVeNT study. No abstract was available in Crossref, OpenAlex or Europe PMC at the time of this run, so this record is based on the title and author metadata only.",
+          "new": "CNN-assisted quantification of tuber burden on MRI from 47 infants in the multicenter PREVeNT trial of early vigabatrin in tuberous sclerosis complex. Tuber burden showed nonsignificant trends toward worse neurocognitive and epilepsy measures and did not differ between treatment groups.",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "field_change",
+          "field": "observations_validated",
+          "old": "Public record: Pediatric Neurology article, issue date 2026-12 (Crossref; no online date found). Senior/corresponding author Jurriaan M. Peters (Boston Children's Hospital); WashU Neurology co-author Michael Wong (DoN affiliate). No abstract available yet, so no results are stated.",
+          "new": "Public record: Pediatric Neurology article, issue date 2026-12 (Crossref; Europe PMC). Senior/corresponding author Jurriaan M. Peters (Boston Children's Hospital); WashU Neurology co-author Michael Wong (home department Neurology). The abstract reports CNN segmentation followed by iterative manual review of MRI from 47 patients. Associations between tuber burden and neurocognitive or epilepsy measures were trends and not statistically significant. Mean tuber burden did not differ between early vigabatrin and placebo arms (P = 0.4770).",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "field_change",
+          "field": "inferences",
+          "old": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Scores are placeholders on title-level evidence only and should be revisited when the abstract appears.",
+          "new": "CNN-assisted segmentation could support larger-scale quantification of tuber burden in tuberous sclerosis research; the reported clinical associations were underpowered.",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "field_change",
+          "field": "technical_advantage",
+          "old": "External validation of a tuber-segmentation neural network (details not yet available)",
+          "new": "CNN-assisted tuber quantification; iterative manual review; applied to a multicenter infant trial",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "field_change",
+          "field": "scientific_utility",
+          "old": {
+            "novelty": 45,
+            "usefulness": 60,
+            "reproducibility": 55,
+            "adoption": 50,
+            "score": 53,
+            "confidence": "Low"
+          },
+          "new": {
+            "novelty": 45,
+            "usefulness": 62,
+            "reproducibility": 55,
+            "adoption": 50,
+            "score": 53,
+            "confidence": "Medium"
+          },
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "field_change",
+          "field": "commercial_potential",
+          "old": {
+            "novelty": 40,
+            "customer_need": 50,
+            "feasibility": 50,
+            "market": 40,
+            "scalability": 45,
+            "score": 45,
+            "confidence": "Low"
+          },
+          "new": {
+            "novelty": 40,
+            "customer_need": 50,
+            "feasibility": 55,
+            "market": 40,
+            "scalability": 45,
+            "score": 46,
+            "confidence": "Low"
+          },
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "field_change",
+          "field": "confidence",
+          "old": "Low",
+          "new": "Medium",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "field_change",
+          "field": "lead_flags",
+          "old": [
+            "lead external (Boston Children's Hospital); DoN affiliate co-author Wong (Neurology)"
+          ],
+          "new": [
+            "lead external (Boston Children's Hospital); WashU Neurology co-author Wong (home department Neurology)"
+          ],
+          "by": "Innovation Scout (weekly run 2026-12-27)"
         }
       ],
       "recommended_resources": [],
@@ -11078,7 +11309,7 @@
       "investigator_brief": "",
       "innovation_id": "DON-2026-095",
       "name": "External validation of a neural network for cortical tuber segmentation in tuberous sclerosis complex (PREVeNT study)",
-      "description": "Pediatric Neurology article reporting external validation of a neural network for tuber segmentation in tuberous sclerosis complex, within the PREVeNT study. No abstract was available in Crossref, OpenAlex or Europe PMC at the time of this run, so this record is based on the title and author metadata only.",
+      "description": "CNN-assisted quantification of tuber burden on MRI from 47 infants in the multicenter PREVeNT trial of early vigabatrin in tuberous sclerosis complex. Tuber burden showed nonsignificant trends toward worse neurocognitive and epilepsy measures and did not differ between treatment groups.",
       "investigators": [
         {
           "name": "Jurriaan M. Peters",
@@ -11116,7 +11347,7 @@
         "https://doi.org/10.1016/j.pediatrneurol.2026.11.025"
       ],
       "problem_solved": "Not stated (abstract not yet available)",
-      "technical_advantage": "External validation of a tuber-segmentation neural network (details not yet available)",
+      "technical_advantage": "CNN-assisted tuber quantification; iterative manual review; applied to a multicenter infant trial",
       "difference_from_prior": "Not stated (abstract not yet available)",
       "maturity": "Peer-reviewed (Pediatric Neurology Dec 2026)",
       "first_public_date": "2026-12",
@@ -11125,31 +11356,31 @@
       "stage_code_estimate": "s3",
       "scientific_utility": {
         "novelty": 45,
-        "usefulness": 60,
+        "usefulness": 62,
         "reproducibility": 55,
         "adoption": 50,
         "score": 53,
-        "confidence": "Low"
+        "confidence": "Medium"
       },
       "commercial_potential": {
         "novelty": 40,
         "customer_need": 50,
-        "feasibility": 50,
+        "feasibility": 55,
         "market": 40,
         "scalability": 45,
-        "score": 45,
+        "score": 46,
         "confidence": "Low"
       },
-      "confidence": "Low",
-      "observations_validated": "Public record: Pediatric Neurology article, issue date 2026-12 (Crossref; no online date found). Senior/corresponding author Jurriaan M. Peters (Boston Children's Hospital); WashU Neurology co-author Michael Wong (DoN affiliate). No abstract available yet, so no results are stated.",
-      "inferences": "Translational pathway and market notes are hypotheses, not validated. No patentability, FTO, IP ownership or commercial-value claims. Scores are placeholders on title-level evidence only and should be revisited when the abstract appears.",
+      "confidence": "Medium",
+      "observations_validated": "Public record: Pediatric Neurology article, issue date 2026-12 (Crossref; Europe PMC). Senior/corresponding author Jurriaan M. Peters (Boston Children's Hospital); WashU Neurology co-author Michael Wong (home department Neurology). The abstract reports CNN segmentation followed by iterative manual review of MRI from 47 patients. Associations between tuber burden and neurocognitive or epilepsy measures were trends and not statistically significant. Mean tuber burden did not differ between early vigabatrin and placebo arms (P = 0.4770).",
+      "inferences": "CNN-assisted segmentation could support larger-scale quantification of tuber burden in tuberous sclerosis research; the reported clinical associations were underpowered.",
       "translational_pathway": "Automated lesion quantification for tuberous sclerosis research (hypothesis)",
       "next_action": "Read the abstract once indexed (next run) and revise the description and scores.",
       "neurotech_hub_relevant": false,
       "lead_don_status": "external/co-author only",
       "lead_home_department": "External (Boston Children's Hospital)",
       "lead_flags": [
-        "lead external (Boston Children's Hospital); DoN affiliate co-author Wong (Neurology)"
+        "lead external (Boston Children's Hospital); WashU Neurology co-author Wong (home department Neurology)"
       ],
       "participating_department_ids": [
         "neurology"
@@ -11267,7 +11498,7 @@
       "status": "identified",
       "top10": false,
       "first_seen_at": "2026-12-06",
-      "last_checked_at": "2026-12-22",
+      "last_checked_at": "2026-12-27",
       "history": [
         {
           "date": "2026-12-06",
@@ -11294,6 +11525,14 @@
             "bme"
           ],
           "by": "Innovation Scout (weekly run 2026-12-13)"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "field_change",
+          "field": "lead_home_department",
+          "old": "External (UT Southwestern; Achilefu lab, WashU Biomedical Engineering and Radiology co-affiliations)",
+          "new": "External (UT Southwestern)",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
         }
       ],
       "recommended_resources": [],
@@ -11363,7 +11602,7 @@
       "next_action": "Watch for clinical evaluation.",
       "neurotech_hub_relevant": false,
       "lead_don_status": "external/co-author only",
-      "lead_home_department": "External (UT Southwestern; Achilefu lab, WashU Biomedical Engineering and Radiology co-affiliations)",
+      "lead_home_department": "External (UT Southwestern)",
       "lead_flags": [
         "Lead taken as external (UT Southwestern primary affiliation of senior author Achilefu); WashU Radiology and BME co-authors; no DoN core or affiliate author identified"
       ],
@@ -11815,7 +12054,7 @@
       "publication_date": "2026-12-17",
       "discovery_date": "2026-12-22",
       "first_seen_at": "2026-12-22",
-      "last_checked_at": "2026-12-22",
+      "last_checked_at": "2026-12-27",
       "last_review_date": "2026-12-22",
       "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
@@ -11864,7 +12103,8 @@
           "event": "created",
           "by": "Innovation Scout (weekly run 2026-12-22)"
         }
-      ]
+      ],
+      "image_url": "images/don-2026-102.jpg"
     },
     {
       "innovation_id": "DON-2026-103",
@@ -12225,7 +12465,7 @@
       "publication_date": "2026-11-30",
       "discovery_date": "2026-12-22",
       "first_seen_at": "2026-12-22",
-      "last_checked_at": "2026-12-22",
+      "last_checked_at": "2026-12-27",
       "last_review_date": "2026-12-22",
       "reviewed_by": "Innovation Scout (weekly run 2026-12-22)",
       "human_confirmed": false,
@@ -12276,7 +12516,8 @@
           "event": "created",
           "by": "Innovation Scout (weekly run 2026-12-22)"
         }
-      ]
+      ],
+      "image_url": "images/don-2026-106.jpg"
     },
     {
       "innovation_id": "DON-2026-107",
@@ -12481,6 +12722,1313 @@
           "by": "Innovation Scout (weekly run 2026-12-22)"
         }
       ]
+    },
+    {
+      "innovation_id": "DON-2026-109",
+      "name": "Task-similarity theory for data selection in continual learning",
+      "description": "Analytical model of how feature-novelty and residual-error scoring affect learning and forgetting in two-task continual learning. Experiments on CIFAR-100, CUB-200 and AwA2 support the predicted dependence on similarity between tasks.",
+      "investigators": [
+        {
+          "name": "Naoki Hiratani",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "DoN core faculty",
+          "authorship_role": "senior author",
+          "atlas_verified": false
+        },
+        {
+          "name": "CiCi Xingyu Zheng",
+          "affiliation": "Not specified in metadata",
+          "don_role": "external",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Stefan Mihalaș",
+          "affiliation": "Allen Institute",
+          "don_role": "external",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Hiratani lab (DoN)",
+      "category": "algorithm/theory",
+      "domain": "software",
+      "source_evidence": [
+        "https://arxiv.org/abs/2612.21719"
+      ],
+      "problem_solved": "It is unclear which training examples should be selected when a learning system encounters a sequence of different tasks.",
+      "technical_advantage": "Predicts when novelty-based or error-based selection helps; analyzes stability-plasticity trade-offs; tested on three image benchmarks",
+      "difference_from_prior": "Extends data-selection theory from stationary learning objectives to continual learning under distribution shift.",
+      "maturity": "Preprint (arXiv Dec 2026)",
+      "first_public_date": "2026-12-14",
+      "date_precision": "day",
+      "publication_date": "2026-12-14",
+      "discovery_date": "2026-12-27",
+      "first_seen_at": "2026-12-27",
+      "last_checked_at": "2026-12-27",
+      "last_review_date": "2026-12-27",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-27)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "stage_code_estimate": "s2",
+      "scientific_utility": {
+        "novelty": 65,
+        "usefulness": 58,
+        "reproducibility": 65,
+        "adoption": 50,
+        "score": 60,
+        "confidence": "Medium"
+      },
+      "commercial_potential": {
+        "novelty": 40,
+        "customer_need": 25,
+        "feasibility": 55,
+        "market": 25,
+        "scalability": 55,
+        "score": 40,
+        "confidence": "Low"
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public source: Data Selection for Continual Learning: A Theoretical Analysis of Sample Scoring under Task Similarity (Preprint (arXiv Dec 2026)). The authors report analytical results in a linear teacher-student model and qualitative support from experiments on CIFAR-100, CUB-200 and AwA2.",
+      "inferences": "The same scoring principles could be tested for continual training of neural decoding or neuroimaging models; no neural data were analyzed in the abstract.",
+      "translational_pathway": "The same scoring principles could be tested for continual training of neural decoding or neuroimaging models; no neural data were analyzed in the abstract.",
+      "next_action": "Monitor subsequent publications, independent validation and reuse.",
+      "neurotech_hub_relevant": true,
+      "participating_department_ids": [],
+      "lead_don_status": "core",
+      "lead_home_department": "Neuroscience",
+      "lead_flags": [],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        }
+      ],
+      "lead_department_id": "don"
+    },
+    {
+      "innovation_id": "DON-2026-110",
+      "name": "Efficient Coding Regularizer for continual learning in small networks",
+      "description": "Regularizer inspired by efficient coding that penalizes response energy and encourages diverse representations in continual learning. It improved acquisition and retention most clearly in smaller networks, and was combined with a nullspace method to protect previous classifiers.",
+      "investigators": [
+        {
+          "name": "Ilya E. Monosov",
+          "affiliation": "Johns Hopkins University",
+          "don_role": "external",
+          "authorship_role": "senior author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Romina Aalishah",
+          "affiliation": "Johns Hopkins University",
+          "don_role": "external",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Gaia Tavoni",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "DoN core faculty",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Monosov lab (Johns Hopkins) with Tavoni lab (WashU DoN)",
+      "category": "algorithm/software",
+      "domain": "software",
+      "source_evidence": [
+        "https://arxiv.org/abs/2612.32833"
+      ],
+      "problem_solved": "Artificial neural networks forget earlier tasks when learning new ones, particularly when model capacity is limited.",
+      "technical_advantage": "Reduces catastrophic forgetting in small networks; increases representation diversity; can reduce training epochs",
+      "difference_from_prior": "Uses a neuroscience-inspired efficient-coding penalty on response energy and effective rank, paired with nullspace constraints.",
+      "maturity": "Preprint (arXiv Dec 2026)",
+      "first_public_date": "2026-12-20",
+      "date_precision": "day",
+      "publication_date": "2026-12-20",
+      "discovery_date": "2026-12-27",
+      "first_seen_at": "2026-12-27",
+      "last_checked_at": "2026-12-27",
+      "last_review_date": "2026-12-27",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-27)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "stage_code_estimate": "s2",
+      "scientific_utility": {
+        "novelty": 62,
+        "usefulness": 60,
+        "reproducibility": 60,
+        "adoption": 52,
+        "score": 58,
+        "confidence": "Medium"
+      },
+      "commercial_potential": {
+        "novelty": 40,
+        "customer_need": 35,
+        "feasibility": 55,
+        "market": 30,
+        "scalability": 55,
+        "score": 43,
+        "confidence": "Low"
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public source: Efficient-Coding-Inspired Regularization Improves Domain-Incremental Learning in Small Networks (Preprint (arXiv Dec 2026)). On permuted MNIST, the authors report up to a 19.3 percentage-point reduction in task-learning collapse and up to 4.5-fold greater representation diversity. Gains were smaller and less consistent on CIFAR-100.",
+      "inferences": "Could be useful for adaptive models running on resource-constrained neural recording devices; this application was not tested.",
+      "translational_pathway": "Could be useful for adaptive models running on resource-constrained neural recording devices; this application was not tested.",
+      "next_action": "Monitor subsequent publications, independent validation and reuse.",
+      "neurotech_hub_relevant": true,
+      "participating_department_ids": [
+        "don"
+      ],
+      "lead_don_status": "affiliate",
+      "lead_home_department": "External (Johns Hopkins University)",
+      "lead_flags": [],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        }
+      ],
+      "image_url": "images/don-2026-110.jpg"
+    },
+    {
+      "innovation_id": "DON-2026-111",
+      "name": "Surface vision transformer translating resting-brain topography to connectomes",
+      "description": "Deep-learning model that embeds resting-state fMRI topography maps and translates them into functional connectomes. Translated connectomes retained individual identifiability and associations with cognition.",
+      "investigators": [
+        {
+          "name": "Janine Bijsterbosch",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Radiology)",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Samuel Naranjo Rincon",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Radiology)",
+          "authorship_role": "first/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Ulugbek Kamilov",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Electrical & Systems Engineering)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Bijsterbosch lab (Radiology) with Kamilov lab (ESE)",
+      "category": "imaging software/algorithm",
+      "domain": "software",
+      "source_evidence": [
+        "https://doi.org/10.1126/sciadv.aed7449",
+        "https://doi.org/10.64898/2026.06.06.730493"
+      ],
+      "problem_solved": "Resting-state fMRI studies use either topographical maps or functional connectomes, making results across these approaches difficult to integrate.",
+      "technical_advantage": "Maps between two representations of resting-state activity; preserves individual identifiability; retains brain-cognition associations",
+      "difference_from_prior": "Provides a learned direct mapping from surface topography maps to functional connectomes.",
+      "maturity": "Peer-reviewed (Science Advances Dec 2026); preprint (bioRxiv Jun 2026)",
+      "first_public_date": "2026-06-08",
+      "date_precision": "day",
+      "publication_date": "2026-12-16",
+      "discovery_date": "2026-12-27",
+      "first_seen_at": "2026-12-27",
+      "last_checked_at": "2026-12-27",
+      "last_review_date": "2026-12-27",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-27)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 68,
+        "usefulness": 68,
+        "reproducibility": 65,
+        "adoption": 60,
+        "score": 65,
+        "confidence": "High"
+      },
+      "commercial_potential": {
+        "novelty": 45,
+        "customer_need": 35,
+        "feasibility": 60,
+        "market": 30,
+        "scalability": 55,
+        "score": 45,
+        "confidence": "Low"
+      },
+      "confidence": "High",
+      "observations_validated": "Public source: From topography to connectome: Toward an integrated understanding of the resting brain (Peer-reviewed (Science Advances Dec 2026); preprint (bioRxiv Jun 2026)). The authors report topography reconstruction accuracy of 0.73 and topography-to-connectome translation accuracy of 0.43.",
+      "inferences": "Could help compare or combine neuroimaging datasets analyzed with different resting-state representations.",
+      "translational_pathway": "Could help compare or combine neuroimaging datasets analyzed with different resting-state representations.",
+      "next_action": "Monitor subsequent publications, independent validation and reuse.",
+      "neurotech_hub_relevant": true,
+      "participating_department_ids": [
+        "ese"
+      ],
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Radiology",
+      "lead_flags": [],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        }
+      ],
+      "lead_department_id": "radiology",
+      "image_url": "images/don-2026-111.jpg"
+    },
+    {
+      "innovation_id": "DON-2026-112",
+      "name": "Spline-based dataset supplementation for fitting ion channel kinetic models",
+      "description": "Optimization pipeline that interpolates voltage-clamp recordings with cubic splines to supplement sparse data when fitting Markov models of ion channels. It reduced validation error for two cardiac ion channel datasets.",
+      "investigators": [
+        {
+          "name": "Jonathan R. Silva",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Biomedical Engineering)",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Max E. Schoening",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Biomedical Engineering)",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Silva lab (BME)",
+      "category": "method/software",
+      "domain": "software",
+      "source_evidence": [
+        "https://doi.org/10.64898/2026.12.03.771169"
+      ],
+      "problem_solved": "Large ion channel Markov models overfit sparse voltage-clamp data and can behave erratically under untested conditions.",
+      "technical_advantage": "Reduces validation error without additional experiments; suppresses erratic behavior between measurements; requires longer optimization",
+      "difference_from_prior": "Adds interpolated datapoints between measured voltage-clamp points before fitting, rather than fitting only the original measurements.",
+      "maturity": "Preprint (bioRxiv Dec 2026)",
+      "first_public_date": "2026-12-07",
+      "date_precision": "day",
+      "publication_date": "2026-12-07",
+      "discovery_date": "2026-12-27",
+      "first_seen_at": "2026-12-27",
+      "last_checked_at": "2026-12-27",
+      "last_review_date": "2026-12-27",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-27)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "stage_code_estimate": "s2",
+      "scientific_utility": {
+        "novelty": 50,
+        "usefulness": 58,
+        "reproducibility": 60,
+        "adoption": 52,
+        "score": 55,
+        "confidence": "Medium"
+      },
+      "commercial_potential": {
+        "novelty": 35,
+        "customer_need": 35,
+        "feasibility": 65,
+        "market": 30,
+        "scalability": 50,
+        "score": 43,
+        "confidence": "Low"
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public source: Improved Parameterization of Ion Channel Kinetic Models with Dataset Supplementation (Preprint (bioRxiv Dec 2026)). For 11-state models of Nav1.5 and human cardiac transient outward potassium currents, interpolation reduced average validation error by about 73% and 82%, while increasing runtime by about 54% to 65%.",
+      "inferences": "The approach may transfer to fitting models of neuronal ion channels; the reported tests used cardiac channels.",
+      "translational_pathway": "The approach may transfer to fitting models of neuronal ion channels; the reported tests used cardiac channels.",
+      "next_action": "Monitor subsequent publications, independent validation and reuse.",
+      "neurotech_hub_relevant": true,
+      "participating_department_ids": [],
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Biomedical Engineering",
+      "lead_flags": [],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        }
+      ],
+      "lead_department_id": "bme"
+    },
+    {
+      "innovation_id": "DON-2026-113",
+      "name": "CSF cell-free DNA and RNA profiling for central nervous system malignancies",
+      "description": "Next-generation sequencing of cerebrospinal fluid cell-free DNA, cell-free RNA and cell-pellet RNA to detect and characterize central nervous system malignancies. In an institutional cohort, it detected neoplastic material in a subset of cytology-negative samples.",
+      "investigators": [
+        {
+          "name": "Omar H. Butt",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Medicine)",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Ryan C. Gimple",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Medicine)",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Albert H. Kim",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurosurgery)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Dimitrios Mathios",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurosurgery)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Butt lab (Medicine)",
+      "category": "diagnostic/assay",
+      "domain": "diagnostic",
+      "source_evidence": [
+        "https://doi.org/10.1093/noajnl/vdag305",
+        "https://doi.org/10.1093/neuonc/noag189.092"
+      ],
+      "problem_solved": "Brain lesions can be difficult to diagnose when tissue biopsy is contraindicated.",
+      "technical_advantage": "Combines several CSF nucleic-acid measurements; detects cases missed by cytology; evaluated in a large patient series",
+      "difference_from_prior": "Profiles CSF cell-free DNA and RNA together with cell-pellet RNA rather than relying on cytology or flow cytometry alone.",
+      "maturity": "Peer-reviewed (Neuro-Oncology Advances Dec 2026); conference abstract (Neuro-Oncology Nov 2026)",
+      "first_public_date": "2026-11-13",
+      "date_precision": "day",
+      "publication_date": "2026-12-23",
+      "discovery_date": "2026-12-27",
+      "first_seen_at": "2026-12-27",
+      "last_checked_at": "2026-12-27",
+      "last_review_date": "2026-12-27",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-27)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "stage_code_estimate": "s4",
+      "scientific_utility": {
+        "novelty": 60,
+        "usefulness": 75,
+        "reproducibility": 65,
+        "adoption": 65,
+        "score": 66,
+        "confidence": "High"
+      },
+      "commercial_potential": {
+        "novelty": 50,
+        "customer_need": 70,
+        "feasibility": 60,
+        "market": 65,
+        "scalability": 60,
+        "score": 61,
+        "confidence": "Medium"
+      },
+      "confidence": "High",
+      "observations_validated": "Public source: CSF-derived cell-free DNA/RNA profiling captures the genomic landscape of central nervous system malignancies yielding broad clinical actionability (Peer-reviewed (Neuro-Oncology Advances Dec 2026); conference abstract (Neuro-Oncology Nov 2026)). The study analyzed CSF from 1,559 patients and assessed clinical utility in 90. In that institutional cohort, neoplastic cfDNA/cfRNA was detected in 40/90 samples, including 36% of cytology-negative samples.",
+      "inferences": "Could support minimally invasive diagnosis and monitoring of CNS tumors; broader prospective use was not established by the abstract.",
+      "translational_pathway": "Could support minimally invasive diagnosis and monitoring of CNS tumors; broader prospective use was not established by the abstract.",
+      "next_action": "Monitor subsequent publications, independent validation and reuse.",
+      "neurotech_hub_relevant": true,
+      "participating_department_ids": [
+        "neurosurgery"
+      ],
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Medicine",
+      "lead_flags": [],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        }
+      ],
+      "lead_department_id": "medicine"
+    },
+    {
+      "innovation_id": "DON-2026-114",
+      "name": "Public pediatric precision functional neuroimaging dataset",
+      "description": "Repeated precision functional MRI mapping of 12 children aged 8 to 12 years, released as a public benchmark dataset. About 45 minutes of resting-state data yielded highly reliable individual brain network measurements.",
+      "investigators": [
+        {
+          "name": "Deanna J. Greene",
+          "affiliation": "University of California San Diego",
+          "don_role": "external",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Damion V. Demeter",
+          "affiliation": "University of California San Diego",
+          "don_role": "external",
+          "authorship_role": "first/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Scott A. Marek",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Radiology)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Evan M. Gordon",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Radiology)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Nico U. F. Dosenbach",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurology)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Greene lab (UC San Diego) with WashU collaborators",
+      "category": "dataset",
+      "domain": "research-tool",
+      "source_evidence": [
+        "https://doi.org/10.1038/s41593-026-02494-8"
+      ],
+      "problem_solved": "Mapping individual functional brain organization in children is limited by the difficulty of collecting reliable neuroimaging data.",
+      "technical_advantage": "Repeated scans of individual children; reliable individual network maps; publicly available benchmark",
+      "difference_from_prior": "Provides densely sampled individual-level precision mapping data in children rather than group-averaged pediatric maps.",
+      "maturity": "Peer-reviewed (Nature Neuroscience Dec 2026)",
+      "first_public_date": "2026-12-17",
+      "date_precision": "day",
+      "publication_date": "2026-12-17",
+      "discovery_date": "2026-12-27",
+      "first_seen_at": "2026-12-27",
+      "last_checked_at": "2026-12-27",
+      "last_review_date": "2026-12-27",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-27)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": true,
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 60,
+        "usefulness": 78,
+        "reproducibility": 80,
+        "adoption": 70,
+        "score": 72,
+        "confidence": "High"
+      },
+      "commercial_potential": {
+        "novelty": 35,
+        "customer_need": 30,
+        "feasibility": 65,
+        "market": 20,
+        "scalability": 40,
+        "score": 38,
+        "confidence": "Low"
+      },
+      "confidence": "High",
+      "observations_validated": "Public source: Characterizing brain network topography in children with precision neuroimaging (Peer-reviewed (Nature Neuroscience Dec 2026)). Twelve children were scanned 3 to 12 times each. Resting-state functional connectivity reached within-individual reliability of 0.9 with about 45 minutes of data.",
+      "inferences": "The dataset could serve as a benchmark for pediatric neuroimaging analysis methods.",
+      "translational_pathway": "The dataset could serve as a benchmark for pediatric neuroimaging analysis methods.",
+      "next_action": "Monitor subsequent publications, independent validation and reuse.",
+      "neurotech_hub_relevant": true,
+      "participating_department_ids": [
+        "radiology",
+        "psychiatry",
+        "neurology",
+        "bme",
+        "neurosurgery"
+      ],
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "External (University of California San Diego)",
+      "lead_flags": [],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        }
+      ]
+    },
+    {
+      "innovation_id": "DON-2026-115",
+      "name": "Multi-faceted item sorting task for strategic monitoring",
+      "description": "Behavioral paradigm for studying instructed and experience-guided strategic monitoring in prospective memory. It places stimulus-based and environment-based contextual cues within the same task.",
+      "investigators": [
+        {
+          "name": "Julie M. Bugg",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Psychological & Brain Sciences)",
+          "authorship_role": "senior author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Madeline R. Valdez",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (WashU)",
+          "authorship_role": "first/corresponding",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Bugg lab (Psychological & Brain Sciences)",
+      "category": "behavioral assay",
+      "domain": "research-tool",
+      "source_evidence": [
+        "https://doi.org/10.21203/rs.3.rs-12020482/v1",
+        "https://doi.org/10.5281/zenodo.24949046"
+      ],
+      "problem_solved": "Existing strategic-monitoring tasks can introduce task-specific biases and limit comparisons between different contextual cues.",
+      "technical_advantage": "Avoids previously reported word-monitoring bias; tests two types of contextual cues; public data and code",
+      "difference_from_prior": "Uses item sorting to examine both directly instructed and experience-guided monitoring within one task structure.",
+      "maturity": "Preprint (Research Square Dec 2026); data and code on Zenodo (Dec 2026)",
+      "first_public_date": "2026-12-07",
+      "date_precision": "day",
+      "publication_date": "2026-12-07",
+      "discovery_date": "2026-12-27",
+      "first_seen_at": "2026-12-27",
+      "last_checked_at": "2026-12-27",
+      "last_review_date": "2026-12-27",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-27)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "stage_code_estimate": "s2",
+      "scientific_utility": {
+        "novelty": 55,
+        "usefulness": 52,
+        "reproducibility": 72,
+        "adoption": 45,
+        "score": 56,
+        "confidence": "Medium"
+      },
+      "commercial_potential": {
+        "novelty": 30,
+        "customer_need": 20,
+        "feasibility": 70,
+        "market": 15,
+        "scalability": 40,
+        "score": 35,
+        "confidence": "Low"
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public source: Examining Strategic Monitoring in a Novel Multi-Faceted Item Sorting Task (Preprint (Research Square Dec 2026); data and code on Zenodo (Dec 2026)). Participants monitored strategically in response to directly instructed stimulus-based cues; the authors also report experience-guided monitoring.",
+      "inferences": "Could be adapted for cognitive assessment or experiments on prospective memory; no clinical validation is reported.",
+      "translational_pathway": "Could be adapted for cognitive assessment or experiments on prospective memory; no clinical validation is reported.",
+      "next_action": "Monitor subsequent publications, independent validation and reuse.",
+      "neurotech_hub_relevant": true,
+      "participating_department_ids": [],
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Psychological & Brain Sciences",
+      "lead_flags": [],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        }
+      ],
+      "lead_department_id": "pbs",
+      "image_url": "images/don-2026-115.jpg"
+    },
+    {
+      "innovation_id": "DON-2026-116",
+      "name": "Structural basis of the HCN1-selective modulator RO-832",
+      "description": "Structural and functional characterization of RO-832, an HCN1-selective channel modulator that binds a cryptic pore-fenestration pocket. RO-832 restored wild-type-like currents in constitutively open epilepsy-associated HCN1 variants.",
+      "investigators": [
+        {
+          "name": "Baron Chanda",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Anesthesiology)",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Jun Chen",
+          "affiliation": "Genentech",
+          "don_role": "external",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Ziao Fu",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Cell Biology & Physiology)",
+          "authorship_role": "corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Bethan A. Cole",
+          "affiliation": "Genentech",
+          "don_role": "external",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Chanda lab (Anesthesiology) with Genentech",
+      "category": "molecular probe/compound",
+      "domain": "research-tool",
+      "source_evidence": [
+        "https://doi.org/10.1038/s41467-026-80353-7",
+        "https://doi.org/10.5281/zenodo.23749379"
+      ],
+      "problem_solved": "Existing HCN channel agents lack isoform specificity, limiting selective modulation relevant to epilepsy and pain.",
+      "technical_advantage": "Selective for HCN1 over other HCN subtypes; identifies a cryptic binding pocket; restores currents in epilepsy-associated variants",
+      "difference_from_prior": "Defines a subtype-selective binding mechanism in which Val390 controls formation of the binding pocket.",
+      "maturity": "Peer-reviewed (Nature Communications Dec 2026); simulation data on Zenodo (Oct 2026)",
+      "first_public_date": "2026-10-28",
+      "date_precision": "day",
+      "publication_date": "2026-12-09",
+      "discovery_date": "2026-12-27",
+      "first_seen_at": "2026-12-27",
+      "last_checked_at": "2026-12-27",
+      "last_review_date": "2026-12-27",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-27)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 75,
+        "usefulness": 70,
+        "reproducibility": 65,
+        "adoption": 58,
+        "score": 67,
+        "confidence": "High"
+      },
+      "commercial_potential": {
+        "novelty": 70,
+        "customer_need": 60,
+        "feasibility": 45,
+        "market": 60,
+        "scalability": 50,
+        "score": 57,
+        "confidence": "Medium"
+      },
+      "confidence": "High",
+      "observations_validated": "Public source: Structural basis of subtype-selective modulation of HCN1 channels (Peer-reviewed (Nature Communications Dec 2026); simulation data on Zenodo (Oct 2026)). The authors report structural and functional evidence for RO-832 binding and selectivity, and restoration of wild-type-like currents in epilepsy-associated HCN1 variants.",
+      "inferences": "The binding pocket could inform development of other HCN1-selective compounds; no clinical effects are reported.",
+      "translational_pathway": "The binding pocket could inform development of other HCN1-selective compounds; no clinical effects are reported.",
+      "next_action": "Monitor subsequent publications, independent validation and reuse.",
+      "neurotech_hub_relevant": true,
+      "participating_department_ids": [],
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Anesthesiology",
+      "lead_flags": [
+        "Shared senior correspondence between Baron Chanda (WashU Anesthesiology) and Jun Chen (Genentech); Anesthesiology recorded for the WashU senior corresponding author."
+      ],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        }
+      ],
+      "lead_department_id": "anesthesiology"
+    },
+    {
+      "innovation_id": "DON-2026-117",
+      "name": "Simulation-validated attribution maps for brain-age MRI models",
+      "description": "Benchmark of seven explainable-AI methods for a deep-learning model that predicts brain age from structural MRI. Semi-synthetic removal of brain tissue was used to test attribution maps, and gradient maps were then applied to normal aging and Alzheimer's disease.",
+      "investigators": [
+        {
+          "name": "Ganesh B. Chand",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Radiology)",
+          "authorship_role": "senior author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Hoang Nam Le",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (WashU)",
+          "authorship_role": "first/corresponding",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Chand lab (Radiology)",
+      "category": "imaging software/algorithm",
+      "domain": "software",
+      "source_evidence": [
+        "https://doi.org/10.64898/2026.12.22.26371258"
+      ],
+      "problem_solved": "Explainable-AI maps for brain-age prediction models are rarely validated against known signals.",
+      "technical_advantage": "Tests attribution maps against simulated lesions; compares seven explanation methods; includes model-randomization checks",
+      "difference_from_prior": "Evaluates brain-age explanations with semi-synthetic ground truth and null maps instead of interpreting attribution maps directly.",
+      "maturity": "Preprint (medRxiv Dec 2026)",
+      "first_public_date": "2026-12-23",
+      "date_precision": "day",
+      "publication_date": "2026-12-23",
+      "discovery_date": "2026-12-27",
+      "first_seen_at": "2026-12-27",
+      "last_checked_at": "2026-12-27",
+      "last_review_date": "2026-12-27",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-27)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "stage_code_estimate": "s2",
+      "scientific_utility": {
+        "novelty": 62,
+        "usefulness": 65,
+        "reproducibility": 65,
+        "adoption": 55,
+        "score": 62,
+        "confidence": "Medium"
+      },
+      "commercial_potential": {
+        "novelty": 40,
+        "customer_need": 40,
+        "feasibility": 60,
+        "market": 30,
+        "scalability": 50,
+        "score": 44,
+        "confidence": "Low"
+      },
+      "confidence": "Medium",
+      "observations_validated": "Public source: Testing the explainers: simulation-validated attribution maps of brain age in normal aging and Alzheimer's disease (Preprint (medRxiv Dec 2026)). A 3D EfficientNet-B1 trained on 1,753 participants had a mean absolute error of 4.02 years. Gradient maps showed the largest model-dependent drop in ground-truth attribution for regional removals; no method resolved 1 mm structure.",
+      "inferences": "The benchmark could be used to audit explanation methods for other neuroimaging models.",
+      "translational_pathway": "The benchmark could be used to audit explanation methods for other neuroimaging models.",
+      "next_action": "Monitor subsequent publications, independent validation and reuse.",
+      "neurotech_hub_relevant": true,
+      "participating_department_ids": [],
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Radiology",
+      "lead_flags": [],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        }
+      ],
+      "lead_department_id": "radiology"
+    },
+    {
+      "innovation_id": "DON-2026-118",
+      "name": "GPND-AI cross-platform proteomic classification of neurodegenerative diseases",
+      "description": "Machine-learning framework that uses cerebrospinal fluid and plasma proteins to classify major neurodegenerative diseases and quantify co-pathologies. It was developed on more than 24,000 samples and evaluated in independent cohorts.",
+      "investigators": [
+        {
+          "name": "Carlos Cruchaga",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Psychiatry)",
+          "authorship_role": "first/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Ying Xu",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Psychiatry)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Tammie L. S. Benzinger",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Radiology)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        },
+        {
+          "name": "David M. Holtzman",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurology)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Cruchaga lab (Psychiatry)",
+      "category": "diagnostic/algorithm",
+      "domain": "diagnostic",
+      "source_evidence": [
+        "https://doi.org/10.1002/alz71971_012818"
+      ],
+      "problem_solved": "Neurodegenerative diseases have overlapping pathologies and clinical presentations, especially early in disease.",
+      "technical_advantage": "Distinguishes several neurodegenerative diseases; works across proteomic platforms; includes a reduced 15-protein panel",
+      "difference_from_prior": "Classifies multiple neurodegenerative diseases and mixed pathologies from fluid proteomics rather than measuring a single-disease biomarker.",
+      "maturity": "Conference abstract (Alzheimer's & Dementia Dec 2026)",
+      "first_public_date": "2026-12-21",
+      "date_precision": "day",
+      "publication_date": "2026-12-21",
+      "discovery_date": "2026-12-27",
+      "first_seen_at": "2026-12-27",
+      "last_checked_at": "2026-12-27",
+      "last_review_date": "2026-12-27",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-27)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": true,
+      "stage_code_estimate": "s2",
+      "scientific_utility": {
+        "novelty": 70,
+        "usefulness": 78,
+        "reproducibility": 55,
+        "adoption": 65,
+        "score": 67,
+        "confidence": "Low"
+      },
+      "commercial_potential": {
+        "novelty": 60,
+        "customer_need": 75,
+        "feasibility": 55,
+        "market": 70,
+        "scalability": 65,
+        "score": 65,
+        "confidence": "Low"
+      },
+      "confidence": "Low",
+      "observations_validated": "Public source: Development Of Models Focus On Capturing Co‐pathologies Of Alzheimer's Disease (Conference abstract (Alzheimer's & Dementia Dec 2026)). The conference abstract reports macro AUCs of 0.99 for CSF and 0.98 for plasma on SomaScan, 0.96 on NULISA, and AUCs above 0.80 in external cohorts.",
+      "inferences": "Could support differential diagnosis and trial stratification; only a conference abstract is available.",
+      "translational_pathway": "Could support differential diagnosis and trial stratification; only a conference abstract is available.",
+      "next_action": "Monitor subsequent publications, independent validation and reuse.",
+      "neurotech_hub_relevant": true,
+      "participating_department_ids": [
+        "radiology",
+        "neurology"
+      ],
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Psychiatry",
+      "lead_flags": [],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        }
+      ],
+      "lead_department_id": "psychiatry"
+    },
+    {
+      "innovation_id": "DON-2026-119",
+      "name": "CAVE classification for cranial dural arteriovenous fistula risk",
+      "description": "Classification combining cortical venous drainage, aggressive presentation and venous ectasia to stratify the risk of aggressive events in cranial dural arteriovenous fistulas. It was developed using a multicenter registry of 1,599 patients.",
+      "investigators": [
+        {
+          "name": "Gregory J. Zipfel",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurosurgery)",
+          "authorship_role": "senior author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Hana Hallak",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurosurgery)",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Joshua W. Osbun",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurosurgery)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Zipfel lab (Neurosurgery)",
+      "category": "clinical risk score",
+      "domain": "diagnostic",
+      "source_evidence": [
+        "https://doi.org/10.1161/strokeaha.126.057894"
+      ],
+      "problem_solved": "Risk among cranial dural arteriovenous fistulas varies even within categories defined by venous drainage.",
+      "technical_advantage": "Combines three clinical and imaging features; clinically interpretable; derived from a large multicenter cohort",
+      "difference_from_prior": "Adds aggressive presentation and venous ectasia to classification based on venous drainage.",
+      "maturity": "Peer-reviewed (Stroke Dec 2026)",
+      "first_public_date": "2026-12-23",
+      "date_precision": "day",
+      "publication_date": "2026-12-23",
+      "discovery_date": "2026-12-27",
+      "first_seen_at": "2026-12-27",
+      "last_checked_at": "2026-12-27",
+      "last_review_date": "2026-12-27",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-27)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "stage_code_estimate": "s4",
+      "scientific_utility": {
+        "novelty": 50,
+        "usefulness": 65,
+        "reproducibility": 60,
+        "adoption": 60,
+        "score": 59,
+        "confidence": "High"
+      },
+      "commercial_potential": {
+        "novelty": 35,
+        "customer_need": 50,
+        "feasibility": 70,
+        "market": 30,
+        "scalability": 50,
+        "score": 47,
+        "confidence": "Low"
+      },
+      "confidence": "High",
+      "observations_validated": "Public source: CAVE Classification Predicts Risk of Aggressive Natural History in Cranial Dural Arteriovenous Fistulas: A CONDOR Study (Peer-reviewed (Stroke Dec 2026)). In retrospective registry data, 58 of 1,599 patients experienced aggressive events before treatment. Each increase in CAVE category was associated with a 40% increase in hazard.",
+      "inferences": "Could help clinicians prioritize monitoring or treatment; prospective validation is not reported.",
+      "translational_pathway": "Could help clinicians prioritize monitoring or treatment; prospective validation is not reported.",
+      "next_action": "Monitor subsequent publications, independent validation and reuse.",
+      "neurotech_hub_relevant": true,
+      "participating_department_ids": [],
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Neurosurgery",
+      "lead_flags": [],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        }
+      ],
+      "lead_department_id": "neurosurgery"
+    },
+    {
+      "innovation_id": "DON-2026-120",
+      "name": "DELSSOME deep-learning optimization of large-scale brain circuit models",
+      "description": "Deep-learning surrogate that predicts whether biophysical model parameters generate realistic brain dynamics, avoiding repeated numerical integration. The authors applied it to estimate individual cortical excitation/inhibition ratios in 12,005 people.",
+      "investigators": [
+        {
+          "name": "B.T. Thomas Yeo",
+          "affiliation": "National University of Singapore",
+          "don_role": "external",
+          "authorship_role": "corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Tianchu Zeng",
+          "affiliation": "National University of Singapore",
+          "don_role": "external",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Richard J. Perrin",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Pathology & Immunology)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Yeo lab (National University of Singapore)",
+      "category": "modeling software/algorithm",
+      "domain": "software",
+      "source_evidence": [
+        "https://doi.org/10.1038/s41592-026-03292-7",
+        "https://doi.org/10.1101/2025.04.07.647497"
+      ],
+      "problem_solved": "Fitting biophysical brain circuit models requires repeated numerical integration, which is computationally prohibitive at population scale.",
+      "technical_advantage": "1,500 to 8,000 times faster prediction of model realism; 50 to 100 times faster parameter estimation; enables individual-level estimates",
+      "difference_from_prior": "Replaces repeated numerical integration with a learned predictor of whether parameters produce realistic dynamics.",
+      "maturity": "Peer-reviewed (Nature Methods Dec 2026); preprint (bioRxiv Apr 2025)",
+      "first_public_date": "2025-04-07",
+      "date_precision": "day",
+      "publication_date": "2026-12-07",
+      "discovery_date": "2026-12-27",
+      "first_seen_at": "2026-12-27",
+      "last_checked_at": "2026-12-27",
+      "last_review_date": "2026-12-27",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-27)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": true,
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 80,
+        "usefulness": 82,
+        "reproducibility": 70,
+        "adoption": 70,
+        "score": 76,
+        "confidence": "High"
+      },
+      "commercial_potential": {
+        "novelty": 60,
+        "customer_need": 45,
+        "feasibility": 55,
+        "market": 40,
+        "scalability": 65,
+        "score": 53,
+        "confidence": "Low"
+      },
+      "confidence": "High",
+      "observations_validated": "Public source: Optimizing biophysical large-scale brain circuit models with deep neural networks (Peer-reviewed (Nature Methods Dec 2026); preprint (bioRxiv Apr 2025)). Across three large-scale circuit models, the authors report substantial speedups without sacrificing agreement with numerical integration, and derived normative lifespan trajectories from 14 datasets.",
+      "inferences": "Could support large-scale studies of excitation/inhibition balance in neurological and psychiatric disorders.",
+      "translational_pathway": "Could support large-scale studies of excitation/inhibition balance in neurological and psychiatric disorders.",
+      "next_action": "Monitor subsequent publications, independent validation and reuse.",
+      "neurotech_hub_relevant": true,
+      "participating_department_ids": [
+        "pathology"
+      ],
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "External (National University of Singapore)",
+      "lead_flags": [],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        }
+      ],
+      "image_url": "images/don-2026-120.jpg"
+    },
+    {
+      "innovation_id": "DON-2026-121",
+      "name": "Sham PET protocol for blinded Alzheimer's prevention trials",
+      "description": "Sham positron emission tomography protocol for the DIAN-TU primary prevention trial that avoids radiation exposure in non-carriers while preserving double blinding. It uses indistinguishable placebo injections and separation of blinded and unblinded staff.",
+      "investigators": [
+        {
+          "name": "Johannes Levin",
+          "affiliation": "LMU University Hospital",
+          "don_role": "external",
+          "authorship_role": "senior/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Jonathan Vöglein",
+          "affiliation": "LMU University Hospital",
+          "don_role": "external",
+          "authorship_role": "first/corresponding",
+          "atlas_verified": false
+        },
+        {
+          "name": "Eric McDade",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Neurology)",
+          "authorship_role": "co-author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "DIAN-TU (WashU Neurology) with German DIAN study sites",
+      "category": "protocol/method",
+      "domain": "research-tool",
+      "source_evidence": [
+        "https://doi.org/10.3389/fmed.2026.2021549"
+      ],
+      "problem_solved": "Radiation exposure limits can exclude healthy non-carriers from PET imaging in prevention trials.",
+      "technical_advantage": "Avoids radiation exposure in non-carriers; preserves blinding about genetic status; adaptable to other PET trials",
+      "difference_from_prior": "Standardizes a placebo PET procedure for genetically at-risk prevention-trial cohorts.",
+      "maturity": "Peer-reviewed protocol (Frontiers in Medicine Dec 2026)",
+      "first_public_date": "2026-12-15",
+      "date_precision": "day",
+      "publication_date": "2026-12-15",
+      "discovery_date": "2026-12-27",
+      "first_seen_at": "2026-12-27",
+      "last_checked_at": "2026-12-27",
+      "last_review_date": "2026-12-27",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-27)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 50,
+        "usefulness": 60,
+        "reproducibility": 60,
+        "adoption": 50,
+        "score": 55,
+        "confidence": "High"
+      },
+      "commercial_potential": {
+        "novelty": 25,
+        "customer_need": 30,
+        "feasibility": 65,
+        "market": 15,
+        "scalability": 35,
+        "score": 34,
+        "confidence": "Low"
+      },
+      "confidence": "High",
+      "observations_validated": "Public source: Sham PET for the Dominantly Inherited Alzheimer Network Trials Unit: a framework for clinical trials utilizing PET imaging (Peer-reviewed protocol (Frontiers in Medicine Dec 2026)). The protocol was approved for optional use in the DIAN-TU primary prevention trial. The authors state that feasibility and effectiveness in maintaining blinding remain to be evaluated.",
+      "inferences": "Other imaging trials with similar radiation constraints could adapt the protocol.",
+      "translational_pathway": "Other imaging trials with similar radiation constraints could adapt the protocol.",
+      "next_action": "Monitor subsequent publications, independent validation and reuse.",
+      "neurotech_hub_relevant": true,
+      "participating_department_ids": [
+        "neurology"
+      ],
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "External (LMU University Hospital)",
+      "lead_flags": [],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        }
+      ]
+    },
+    {
+      "innovation_id": "DON-2026-122",
+      "name": "Brain cell-type-informed protein QTL summary statistics from human CSF",
+      "description": "Public Zenodo dataset of summary statistics from a deconvolved, brain cell-type-signature-informed protein quantitative trait locus study of human cerebrospinal fluid.",
+      "investigators": [
+        {
+          "name": "Carlos Cruchaga",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (Psychiatry)",
+          "authorship_role": "senior author",
+          "atlas_verified": false
+        },
+        {
+          "name": "Chengran Yang",
+          "affiliation": "Washington University in St. Louis",
+          "don_role": "none (WashU)",
+          "authorship_role": "first author",
+          "atlas_verified": false
+        }
+      ],
+      "originating_lab": "Cruchaga lab (Psychiatry)",
+      "category": "dataset",
+      "domain": "research-tool",
+      "source_evidence": [
+        "https://doi.org/10.5281/zenodo.25314196"
+      ],
+      "problem_solved": "Bulk cerebrospinal fluid measurements mix protein signals associated with different brain cell types.",
+      "technical_advantage": "Public summary statistics; brain cell-type-informed analysis; human CSF data",
+      "difference_from_prior": "Provides protein QTL results informed by deconvolved brain cell-type signatures.",
+      "maturity": "Public dataset (Zenodo Dec 2026)",
+      "first_public_date": "2026-12-17",
+      "date_precision": "day",
+      "publication_date": "2026-12-17",
+      "discovery_date": "2026-12-27",
+      "first_seen_at": "2026-12-27",
+      "last_checked_at": "2026-12-27",
+      "last_review_date": "2026-12-27",
+      "reviewed_by": "Innovation Scout (weekly run 2026-12-27)",
+      "human_confirmed": false,
+      "scope": [
+        "DoN"
+      ],
+      "status": "identified",
+      "top10": false,
+      "stage_code_estimate": "s3",
+      "scientific_utility": {
+        "novelty": 55,
+        "usefulness": 65,
+        "reproducibility": 55,
+        "adoption": 50,
+        "score": 56,
+        "confidence": "Low"
+      },
+      "commercial_potential": {
+        "novelty": 30,
+        "customer_need": 30,
+        "feasibility": 55,
+        "market": 25,
+        "scalability": 40,
+        "score": 36,
+        "confidence": "Low"
+      },
+      "confidence": "Low",
+      "observations_validated": "Public source: summary statistics of a deconvolved brain cell-type-signature-informed proteinQTL study from human cerebralspinal fluid (Public dataset (Zenodo Dec 2026)). Zenodo lists the dataset, released 2026-12-17 under CC BY 4.0, with Chengran Yang and Carlos Cruchaga as creators. The repository record contains no descriptive abstract.",
+      "inferences": "Could be reused to investigate cell-type-specific genetic regulation of CSF proteins; the dataset contents were not independently analyzed.",
+      "translational_pathway": "Could be reused to investigate cell-type-specific genetic regulation of CSF proteins; the dataset contents were not independently analyzed.",
+      "next_action": "Monitor subsequent publications, independent validation and reuse.",
+      "neurotech_hub_relevant": true,
+      "participating_department_ids": [],
+      "lead_don_status": "external/co-author only",
+      "lead_home_department": "Psychiatry",
+      "lead_flags": [],
+      "recommended_resources": [],
+      "related_innovations": [],
+      "investigator_brief": "",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "created",
+          "by": "Innovation Scout (weekly run 2026-12-27)"
+        }
+      ],
+      "lead_department_id": "psychiatry"
     }
   ],
   "changelog": [
@@ -12589,6 +14137,11 @@
       "date": "2026-12-22",
       "version": "1.3",
       "note": "Combined DoN faculty rule audit + weekly run 2026-12-22 (interrupted Dec 20 run; window 2026-11-29..2026-12-22). DoN faculty rule applied per Matt Gaidica (2026-12-22): only Primary DoN (38) and Emeritus DoN (7) faculty count as DoN; joint faculty on the DoN Affiliate Faculty page count under their home department only. Recategorized 21 existing records: DON-2026-098 flipped core->affiliate (lead_department_id don->ophthalmology, Kerschensteiner; participating don retained for Primary DoN co-author Bagnall); 20 records flipped affiliate->external/co-author only (DON-2026-019..030, 041, 044, 045, 057, 068, 081, 092, 095; home departments retained/added in participating_department_ids); cleaned joint-faculty don_role labels on 12 additional records (003, 004, 040, 043, 046..050, 064, 073, 099) plus stale Hengen/Herzog DoN affiliate flags on 046, 047, 049; Autio (033, 034, 099) kept affiliate and Rosa-Molinar (005, 036) kept core; DON-2026-091 kept flagged as medicine (Butt; Watson in Emergency Medicine). Updated existing record: DON-2026-025 (Cortisol Sine Score) published peer-reviewed in Journal of Biological Rhythms (2026-12-18, doi:10.1177/07487304261511226; first_public_date retained as 2026-02-24). New records (7): DON-2026-102 in vivo two-photon cochlear IHC calcium imaging (lead otolaryngology, Kim; Primary DoN Han & Holy -> affiliate; CC BY figure pending browser), 103 Sonogenetic-PET neuromodulation/metabolic mapping (lead bme, Chen; participating neurosurgery; CC BY Fig. 1 added), 104 CoordConv/OOD-aware pediatric cranial synthetic CT (lead radiology, An; participating neurology; CC BY figure pending browser), 105 YX84 nonclassical dual GABA_A/NMDA neuroactive steroid (lead psychiatry, Mennerick; participating devbio, anesthesiology; CC BY Fig. 1 added), 106 eVLP adenine base editing for Wolfram syndrome (lead medicine, Urano; participating pathology, psychiatry; two companion bioRxiv preprints; CC BY figure pending browser), 107 PFM-guided LIFU neuromodulation of SCAN-defined CM thalamus for chronic pain (lead external, Attune Neurosciences; participating neurology, radiology, bme; CC BY-NC-ND, no figure), 108 neural-network image enhancement for HD-DOT human retinotopy (lead external, Univ. of Macau; participating radiology; CC BY Fig. 1 added). Refreshed scout roster to 560 investigators (45 DoN Primary+Emeritus). last_checked_at set to 2026-12-22 on all 108 records. No top10 changes. lead_don_status counts now: core=16, affiliate=22, external/co-author only=70. lead_department_id counts now: anesthesiology=4, biology=4, bme=5, devbio=2, don=16, ese=1, genetics=4, medicine=3, neurology=5, neurosurgery=2, ophthalmology=2, otolaryngology=2, pathology=1, psychiatry=4, radiology=10; omitted on 43. Images: 49/108."
+    },
+    {
+      "date": "2026-12-27",
+      "version": "1.3",
+      "note": "Weekly run 2026-12-27 (window 2026-12-06..2026-12-27). New records (14): 109 Task-similarity theory for data selection in continual learning (lead don), 110 Efficient Coding Regularizer for continual learning in small networks (lead External (Johns Hopkins University)), 111 Surface vision transformer translating resting-brain topography to connectomes (lead radiology), 112 Spline-based dataset supplementation for fitting ion channel kinetic models (lead bme), 113 CSF cell-free DNA and RNA profiling for central nervous system malignancies (lead medicine), 114 Public pediatric precision functional neuroimaging dataset (lead External (University of California San Diego)), 115 Multi-faceted item sorting task for strategic monitoring (lead pbs), 116 Structural basis of the HCN1-selective modulator RO-832 (lead anesthesiology), 117 Simulation-validated attribution maps for brain-age MRI models (lead radiology), 118 GPND-AI cross-platform proteomic classification of neurodegenerative diseases (lead psychiatry), 119 CAVE classification for cranial dural arteriovenous fistula risk (lead neurosurgery), 120 DELSSOME deep-learning optimization of large-scale brain circuit models (lead External (National University of Singapore)), 121 Sham PET protocol for blinded Alzheimer's prevention trials (lead External (LMU University Hospital)), 122 Brain cell-type-informed protein QTL summary statistics from human CSF (lead psychiatry). Updated: DON-2026-095 now has a public abstract; description, observations, inferences and scores revised. DON-2026-091 Medicine lead confirmed (Omar Butt). DON-2026-097 external UT Southwestern lead confirmed. No new journal versions found for existing preprints. Added 9 CC BY 4.0 figures: DON-2026-015, DON-2026-071, DON-2026-072, DON-2026-102, DON-2026-106, DON-2026-110, DON-2026-111, DON-2026-115, DON-2026-120. Unregistered departments seen: Cell Biology & Physiology. lead_department_id counts now: anesthesiology=5, biology=4, bme=6, devbio=2, don=17, ese=1, genetics=4, medicine=4, neurology=5, neurosurgery=3, ophthalmology=2, otolaryngology=2, pathology=1, pbs=1, psychiatry=6, radiology=12; omitted on 47."
     }
   ]
 }
